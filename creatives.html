@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Emberline Creatives — Design &amp; Branding</title>
+<link rel="canonical" href="https://emberlinestudios.ink/creatives.html">
 <meta name="description" content="Emberline Creatives is the design and branding arm of Emberline Studios — branding, print collateral, motion design, document design and internal communications for Zambian businesses.">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -297,25 +298,24 @@
     height: 160px;
     background-size: cover;
     background-position: center;
-    /* Placeholder gradients below — swap each for
-       background-image: url("images/<slug>.png") once uploaded */
+
   }
-  .work-thumb.tone-a { background-image: url("w-images/axis-profile.png"); }
-  .work-thumb.tone-b { background-image: url("w-images/lsk.png"); }
-  .work-thumb.tone-c { background-image: url("w-images/richkay.png"); }
-  .work-thumb.tone-d { background-image: url("w-images/line.png"); }
-  .work-thumb.tone-e { background-image: url("w-images/cyn.png"); }
-  .work-thumb.tone-f { background-image: url("w-images/glam.png"); }
-  .work-thumb.tone-g { background-image: url("w-images/decode.png"); }
-  .work-thumb.tone-h { background-image: url("w-images/crisp.png"); }
-  .work-thumb.tone-i { background-image: url("w-images/mba.png"); }
-  .work-thumb.tone-j { background-image: url("w-images/farm.png"); }
-  .work-thumb.tone-k { background-image: url("w-images/countdown.png"); }
-  .work-thumb.tone-l { background-image: url("w-images/covid.png"); }
-  .work-thumb.tone-m { background-image: url("w-images/moon.png"); }
-  .work-thumb.tone-n { background-image: url("w-images/one.png"); }
-  .work-thumb.tone-o { background-image: url("w-images/nfound.png"); }
-  .work-thumb.tone-p { background-image: url("w-images/net.png"); }
+  .work-thumb.tone-a { background-image: url("assets/portfolio/axis-profile-thumb.webp"); }
+  .work-thumb.tone-b { background-image: url("assets/portfolio/lsk-thumb.webp"); }
+  .work-thumb.tone-c { background-image: url("assets/portfolio/richkay-thumb.webp"); }
+  .work-thumb.tone-d { background-image: url("assets/portfolio/line-thumb.webp"); }
+  .work-thumb.tone-e { background-image: url("assets/portfolio/cyn-thumb.webp"); }
+  .work-thumb.tone-f { background-image: url("assets/portfolio/glam-thumb.webp"); }
+  .work-thumb.tone-g { background-image: url("assets/portfolio/decode-thumb.webp"); }
+  .work-thumb.tone-h { background-image: url("assets/portfolio/crisp-thumb.webp"); }
+  .work-thumb.tone-i { background-image: url("assets/portfolio/mba-thumb.webp"); }
+  .work-thumb.tone-j { background-image: url("assets/portfolio/farm-thumb.webp"); }
+  .work-thumb.tone-k { background-image: url("assets/portfolio/countdown-thumb.webp"); }
+  .work-thumb.tone-l { background-image: url("assets/portfolio/covid-thumb.webp"); }
+  .work-thumb.tone-m { background-image: url("assets/portfolio/moon-thumb.webp"); }
+  .work-thumb.tone-n { background-image: url("assets/portfolio/one-thumb.webp"); }
+  .work-thumb.tone-o { background-image: url("assets/portfolio/nfound-thumb.webp"); }
+  .work-thumb.tone-p { background-image: url("assets/portfolio/net-thumb.webp"); }
   .work-body { padding: 1.25rem 1.5rem 1.5rem; }
   .work-body h3 {
     font-family: 'Bebas Neue', sans-serif;
@@ -391,6 +391,25 @@
 }
 
   
+
+  section { scroll-margin-top: 90px; }
+  a.work-card { display:block; color:inherit; text-decoration:none; transition: border-color .2s, transform .2s; }
+  a.work-card:hover { border-color:var(--gold-light); transform:translateY(-3px); }
+  a:focus-visible, button:focus-visible { outline:3px solid var(--gold-light); outline-offset:5px; }
+  .work-thumb { height:240px; background-size:contain; background-repeat:no-repeat; background-color:#15171b; }
+  .view-project { display:block; margin-top:1rem; color:var(--gold-light); font:12px 'Space Mono',monospace; }
+  .logo-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; }
+  .logo-tile { text-decoration:none; color:var(--off-white); background:var(--gray-mid); border:1px solid #393939; }
+  .logo-tile img { width:100%; height:125px; object-fit:contain; background:#fff; display:block; }
+  .logo-tile span { display:block; padding:12px; font-size:15px; }
+  .featured-case { display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;margin:32px 0 56px;padding:24px;background:var(--gray);border:1px solid #54412b; }
+  .featured-image img { display:block;width:100%;height:340px;object-fit:contain; }
+  .featured-case h3 { font:48px 'Bebas Neue',sans-serif; }
+  .featured-case p { margin:16px 0 24px; }
+  @media(max-width:900px){nav{flex-wrap:wrap;gap:12px}.nav-links{display:flex;order:4;width:100%;justify-content:center;gap:18px}.nav-links a{font-size:10px;letter-spacing:.04em}.hub-link{margin-right:0}.logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}section{scroll-margin-top:130px}.hero{padding-top:11rem}}
+  @media(max-width:600px){.featured-case{grid-template-columns:1fr;padding:16px;gap:18px}.featured-image img{height:270px}.logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-logo{font-size:17px}.nav-cta{font-size:9px;padding:8px}.hub-link{font-size:8px}.work-grid{grid-template-columns:1fr}.price-row-value{white-space:normal;min-width:95px;text-align:right}.featured-case h3{font-size:36px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:600px){nav{display:grid;grid-template-columns:1fr auto;gap:10px}.hub-link{grid-column:1/-1;font-size:9px}.nav-logo{font-size:17px;white-space:nowrap}.nav-links{grid-column:1/-1;margin:0}.nav-cta{font-size:9px;padding:8px 12px}}
 </style>
 </head>
 <body>
@@ -402,6 +421,7 @@
     <li><a href="#services">Services</a></li>
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="#work">Work</a></li>
+    <li><a href="#logos">Logos</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Get in touch</a>
@@ -466,17 +486,31 @@
       <div class="pricing-card-title">Design</div>
 
       <div class="price-row">
-        <div class="price-row-label">General Design
-          <span class="price-row-note">Flyers, posters, banners, social media graphics</span>
+        <div class="price-row-label">Print &amp; Promotional Design
+          <span class="price-row-note">Single flyer, poster or banner design. Printing is quoted separately.</span>
         </div>
         <div class="price-row-value">K500</div>
       </div>
 
       <div class="price-row">
-        <div class="price-row-label">Social Media Post
-          <span class="price-row-note">Or 5 posts for K1,200</span>
+        <div class="price-row-label">Single Social Media Post
+          <span class="price-row-note">One static graphic using your supplied copy, logo and images.</span>
         </div>
         <div class="price-row-value">K300 <span style="font-size:0.7rem;color:var(--gray-text);">each</span></div>
+      </div>
+
+      <div class="price-row">
+        <div class="price-row-label">Five-Post Social Bundle
+          <span class="price-row-note">Five static graphics for one brand, one agreed size per graphic and two consolidated revision rounds. Supply your copy, logo and images. Copywriting, extra sizes, animation and account management are quoted separately.</span>
+        </div>
+        <div class="price-row-value">K1,200</div>
+      </div>
+
+      <div class="price-row">
+        <div class="price-row-label">Company Profiles &amp; Document Design
+          <span class="price-row-note">Quoted by page count, supplied content and layout complexity. Writing, editing, charts and additional formats are scoped in your quote.</span>
+        </div>
+        <div class="price-row-value">Custom quote</div>
       </div>
 
       <div style="padding: 0.85rem 0; border-bottom: 1px solid rgba(255,255,255,0.06);">
@@ -554,179 +588,195 @@
     </div>
   </div>
 
-  <p class="pricing-footnote">Prices in Zambian Kwacha (ZMW). "From" pricing reflects project scope and complexity — final quotes are confirmed after a short brief.</p>
+  <p class="pricing-footnote">Listed prices are in Zambian Kwacha (ZMW). Starting rates depend on project scope and complexity. Deliverables, revision allowances, delivery dates and payment terms are confirmed in your quote before work begins.</p>
+  <p class="pricing-footnote">International clients: request a project quote in USD or GBP, or ask about your preferred currency. The quotation confirms the agreed currency, price, validity period and payment arrangements.</p>
 </section>
 
+<section id="logos" aria-labelledby="logos-heading">
+  <div class="section-eyebrow">Identity design</div><h2 id="logos-heading">Selected logo designs</h2>
+  <p class="section-intro">A selection from Jeremiah’s design portfolio. Choose a logo to explore the work.</p>
+  <div class="logo-grid"><a class="logo-tile" href="work/axis-pro.html"><img src="assets/portfolio/axis-logo-thumb.webp" alt="Axis Pro Services logo design" loading="lazy" width="240" height="150"><span>Axis Pro Services</span></a>
+<a class="logo-tile" href="work/lsk-clothing.html"><img src="assets/portfolio/lsk-thumb.webp" alt="LSK Clothing logo design" loading="lazy" width="240" height="150"><span>LSK Clothing</span></a>
+<a class="logo-tile" href="work/richkay.html"><img src="assets/portfolio/richkay-thumb.webp" alt="RichKay Innovations &amp; Services logo design" loading="lazy" width="240" height="150"><span>RichKay Innovations &amp; Services</span></a>
+<a class="logo-tile" href="work/line-linary.html"><img src="assets/portfolio/line-thumb.webp" alt="Line Linary logo design" loading="lazy" width="240" height="150"><span>Line Linary</span></a>
+<a class="logo-tile" href="work/euannas-pride.html"><img src="assets/portfolio/cyn-thumb.webp" alt="Euanna’s Pride logo design" loading="lazy" width="240" height="150"><span>Euanna’s Pride</span></a>
+<a class="logo-tile" href="work/glam-dynasty.html"><img src="assets/portfolio/glam-thumb.webp" alt="Glam Dynasty logo design" loading="lazy" width="240" height="150"><span>Glam Dynasty</span></a>
+</div>
+</section>
 <section id="work">
   <div class="section-eyebrow">Selected projects</div>
   <h2>Highlighted work</h2>
-  <p class="section-intro">A cross-section of branding, campaign and document work — for corporate clients, small businesses and internal programmes alike.</p>
+  <p class="section-intro">Client projects, logo design and selected in-house work by Jeremiah Chiedza. Each project identifies its context. Open a project to view the artwork.</p>
 
+<div class="featured-case">
+ <a class="featured-image" href="work/axis-pro.html"><img src="assets/portfolio/axis-collateral.webp" alt="Axis Pro branded collateral mockups" width="900" height="900" loading="lazy"></a>
+ <div><div class="section-eyebrow">Featured client project</div><h3>Axis Pro Services</h3><p>A company profile, visual identity and coordinated collateral. Explore three examples from the project.</p><a class="btn-primary" href="work/axis-pro.html">Explore Axis Pro &#8599;</a></div>
+</div>
   <div class="work-category">
     <div class="work-category-title">Branding &amp; Identity</div>
     <div class="work-grid">
-      <div class="work-card">
-        <!-- images/axis-pro-services.png -->
+      <a class="work-card" href="work/axis-pro.html">
+        <!-- Original artwork reference: images/axis-pro-services.png -->
         <div class="work-thumb tone-a"></div>
         <div class="work-body">
           <h3>Axis Pro Services</h3>
-          <p>Full brand foundation and company profile for an integrated automotive solutions company.</p>
-          <div class="work-tag">Branding · Stationery · Company Profile</div>
+          <p>A coordinated visual identity, company profile and branded collateral for an integrated automotive solutions business.</p>
+          <div class="work-tag">Company profile, identity and collateral</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/lsk-clothing.png -->
+      </a>
+      <a class="work-card" href="work/lsk-clothing.html">
+        <!-- Original artwork reference: images/lsk-clothing.png -->
         <div class="work-thumb tone-b"></div>
         <div class="work-body">
           <h3>LSK Clothing</h3>
-          <p>Logo and brand identity for a Lusaka-rooted clothing label.</p>
-          <div class="work-tag">Logo · Brand Identity</div>
+          <p>A logo and visual identity for a Lusaka-rooted clothing label.</p>
+          <div class="work-tag">Logo and brand identity</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/richkay-innovations.png -->
+      </a>
+      <a class="work-card" href="work/richkay.html">
+        <!-- Original artwork reference: images/richkay-innovations.png -->
         <div class="work-thumb tone-c"></div>
         <div class="work-body">
           <h3>RichKay Innovations &amp; Services</h3>
-          <p>Logo design for a business services and innovation company.</p>
-          <div class="work-tag">Logo Design</div>
+          <p>A logo for a business services and innovation company.</p>
+          <div class="work-tag">Logo design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/line-linary.png -->
+      </a>
+      <a class="work-card" href="work/line-linary.html">
+        <!-- Original artwork reference: images/line-linary.png -->
         <div class="work-thumb tone-d"></div>
         <div class="work-body">
           <h3>Line Linary</h3>
-          <p>Logo design built around a clean monogram mark.</p>
-          <div class="work-tag">Logo Design</div>
+          <p>A visual identity centred on a monogram.</p>
+          <div class="work-tag">Logo design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/euannas-pride.png -->
+      </a>
+      <a class="work-card" href="work/euannas-pride.html">
+        <!-- Original artwork reference: images/euannas-pride.png -->
         <div class="work-thumb tone-e"></div>
         <div class="work-body">
-          <h3>Euanna's Pride</h3>
-          <p>Logo and brand identity design.</p>
-          <div class="work-tag">Logo · Brand Identity</div>
+          <h3>Euanna’s Pride</h3>
+          <p>A logo combining lettering with a butterfly motif.</p>
+          <div class="work-tag">Logo and brand identity</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/glam-dynasty.png -->
+      </a>
+      <a class="work-card" href="work/glam-dynasty.html">
+        <!-- Original artwork reference: images/glam-dynasty.png -->
         <div class="work-thumb tone-f"></div>
         <div class="work-body">
           <h3>Glam Dynasty</h3>
-          <p>Logo design for a beauty and fashion retail brand.</p>
-          <div class="work-tag">Logo Design</div>
+          <p>A logo for a beauty and fashion retail brand.</p>
+          <div class="work-tag">Logo design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 
   <div class="work-category">
     <div class="work-category-title">Campaigns &amp; Print</div>
     <div class="work-grid">
-      <div class="work-card">
-        <!-- images/muvi-satellite-decoder-campaign.png -->
+      <a class="work-card" href="work/muvi-decoder.html">
+        <!-- Original artwork reference: images/muvi-satellite-decoder-campaign.png -->
         <div class="work-thumb tone-g"></div>
         <div class="work-body">
           <h3>Muvi Satellite Decoder Campaign</h3>
-          <p>Flyers, banners and print materials for a major decoder promotional campaign, plus ongoing print work for sister brand Fresh View Cinemas.</p>
-          <div class="work-tag">Print Design · Campaign</div>
+          <p>Promotional creative for a satellite decoder campaign.</p>
+          <div class="work-tag">Print and campaign design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/crispy-fresh-foods.png -->
+      </a>
+      <a class="work-card" href="work/crispy-fresh.html">
+        <!-- Original artwork reference: images/crispy-fresh-foods.png -->
         <div class="work-thumb tone-h"></div>
         <div class="work-body">
           <h3>Crispy Fresh Foods &amp; Smokes</h3>
-          <p>Print design for a fast-food brand.</p>
-          <div class="work-tag">Print Design</div>
+          <p>Food-led promotional design for a fast-food brand.</p>
+          <div class="work-tag">Print design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/mba-collateral-loans.png -->
+      </a>
+      <a class="work-card" href="work/mba-loans.html">
+        <!-- Original artwork reference: images/mba-collateral-loans.png -->
         <div class="work-thumb tone-i"></div>
         <div class="work-body">
           <h3>MBA Collateral Loans</h3>
-          <p>Flyer design for a financial services provider.</p>
-          <div class="work-tag">Print Design</div>
+          <p>A service promotion designed for print and digital use.</p>
+          <div class="work-tag">Flyer design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/seedco-ku-farm.png -->
+      </a>
+      <a class="work-card" href="work/seed-co.html">
+        <!-- Original artwork reference: images/seedco-ku-farm.png -->
         <div class="work-thumb tone-j"></div>
         <div class="work-body">
           <h3>Seed Co — Ku Farm</h3>
-          <p>Social and print campaign design for an agricultural brand.</p>
-          <div class="work-tag">Social &amp; Print Design</div>
+          <p>Agricultural campaign creative for Ku Farm.</p>
+          <div class="work-tag">Campaign design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 
   <div class="work-category">
     <div class="work-category-title">Social &amp; Advertising Campaigns</div>
     <div class="work-grid">
-      <div class="work-card">
-        <!-- images/muvi-satellite-world-cup.png -->
+      <a class="work-card" href="work/world-cup.html">
+        <!-- Original artwork reference: images/muvi-satellite-world-cup.png -->
         <div class="work-thumb tone-k"></div>
         <div class="work-body">
           <h3>World Cup Countdown Campaign</h3>
-          <p>A 10-day social media countdown campaign built for the Qatar World Cup.</p>
-          <div class="work-tag">Social Media Ads</div>
+          <p>Selected graphics from a ten-day countdown campaign for the Qatar World Cup.</p>
+          <div class="work-tag">Social campaign design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/covid-19-awareness.png -->
+      </a>
+      <a class="work-card" href="work/covid-awareness.html">
+        <!-- Original artwork reference: images/covid-19-awareness.png -->
         <div class="work-thumb tone-l"></div>
         <div class="work-body">
           <h3>COVID-19 Public Health Campaign</h3>
-          <p>Dual-purpose social and print awareness content produced during the pandemic.</p>
-          <div class="work-tag">Social &amp; Print Design</div>
+          <p>Public health awareness creative for social and print use.</p>
+          <div class="work-tag">Awareness campaign design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/moonlight-social-ads.png -->
+      </a>
+      <a class="work-card" href="work/moonlight-promotion.html">
+        <!-- Original artwork reference: images/moonlight-social-ads.png -->
         <div class="work-thumb tone-m"></div>
         <div class="work-body">
           <h3>Moonlight — Social Ads</h3>
-          <p>Social media ad creative for our own comic, Moonlight.</p>
-          <div class="work-tag">Social Media Ads</div>
+          <p>Promotional creative for Emberline’s own comic, Moonlight.</p>
+          <div class="work-tag">Comic promotion</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 
   <div class="work-category">
-    <div class="work-category-title">Corporate &amp; Internal Communications</div>
+    <div class="work-category-title">In-house Work · NetOne</div>
     <div class="work-grid">
-      <div class="work-card">
-        <!-- images/netone-newsletter.png -->
+      <a class="work-card" href="work/netone-newsletter.html">
+        <!-- Original artwork reference: images/netone-newsletter.png -->
         <div class="work-thumb tone-n"></div>
         <div class="work-body">
           <h3>NetOne Monthly Newsletter</h3>
-          <p>Ongoing design and production of a recurring company-wide internal newsletter.</p>
-          <div class="work-tag">Internal Comms · Document Design</div>
+          <p>Editorial cover design for NetOne’s internal newsletter. Created by Jeremiah in his in-house role at NetOne.</p>
+          <div class="work-tag">Newsletter and document design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/netone-foundation-safeguarding.png -->
+      </a>
+      <a class="work-card" href="work/netone-foundation.html">
+        <!-- Original artwork reference: images/netone-foundation-safeguarding.png -->
         <div class="work-thumb tone-o"></div>
         <div class="work-body">
-          <h3>NetOne Foundation Safeguarding Suite</h3>
-          <p>A full branded document suite — frameworks, policies, SOPs and training materials — built around a consistent visual system.</p>
-          <div class="work-tag">Document Design · Brand System</div>
+          <h3>NetOne Foundation Vehicle Branding</h3>
+          <p>A branded vehicle presentation for NetOne Foundation. Created by Jeremiah in his in-house role at NetOne.</p>
+          <div class="work-tag">Vehicle branding</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
-      <div class="work-card">
-        <!-- images/netone-group-branding.png -->
+      </a>
+      <a class="work-card" href="work/netone-group.html">
+        <!-- Original artwork reference: images/netone-group-branding.png -->
         <div class="work-thumb tone-p"></div>
         <div class="work-body">
-          <h3>NetOne Group Branded Materials</h3>
-          <p>Branded letterheads and presentation decks across NetOne Foundation, DigiFin, Swish, NData and Project Digitize.</p>
-          <div class="work-tag">Document Design · Presentations</div>
+          <h3>NetOne Group Communications</h3>
+          <p>Corporate and occasion-based graphics. Created by Jeremiah in his in-house role at NetOne.</p>
+          <div class="work-tag">Corporate communication design</div><span class="view-project">View project &#8599;</span>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 </section>
