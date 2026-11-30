@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "copy_comic_one_shot_of_gods_and_of_monsters_universe": "Comic · One Shot · Of Gods and Of Monsters Universe",
+    "heading_escaping": "Escaping",
+    "heading_lusaka": "Lusaka",
+    "copy_an_ancient_zambian_deity_rises_two_people_stand_between_w": "An ancient Zambian deity rises. Two people stand between worlds."
+  },
+  "project_details": {
+    "text_type": "Type",
+    "text_one_shot_comic": "One Shot Comic",
+    "text_style": "Style",
+    "text_black_white_manga": "Black & White Manga",
+    "text_status": "Status",
+    "text_universe": "Universe",
+    "text_of_gods_monsters": "Of Gods & Monsters",
+    "text_creator": "Creator",
+    "text_jeremiah_chiedza": "Jeremiah Chiedza"
+  },
+  "the_story": {
+    "copy_the_story": "The Story",
+    "heading_the_chikishikishi_has_come_to_take_back_what_is_his": "The Chikishikishi Has Come to Take Back What Is His.",
+    "copy_escaping_lusaka_is_a_black_and_white_manga_style_one_shot": "Escaping Lusaka is a black and white manga-style one shot with a colour cover. It is the flagship entry point into the Of Gods and Of Monsters universe — a world of African mythology colliding with modern life.",
+    "copy_production_notes": "Production Notes",
+    "copy_script": "Script",
+    "copy_complete": "Complete",
+    "copy_distribution": "Distribution",
+    "copy_bookworld_zambia_digiprint_gumroad_flutterwave": "Bookworld Zambia · Digiprint · Gumroad · Flutterwave",
+    "copy_format": "Format",
+    "copy_a5_perfect_bound_colour_cover_b_w_interior": "A5 Perfect Bound · Colour Cover · B&W Interior"
+  },
+  "the_characters": {
+    "copy_the_characters": "The Characters",
+    "heading_two_people_one_city_one_god": "Two People. One City. One God."
+  },
+  "character_or_segment_maya": {
+    "copy_journalist": "Journalist",
+    "heading_maya": "Maya",
+    "copy_she_s_been_chasing_stories_her_whole_career_she_never_exp": "She's been chasing stories her whole career. She never expected a story would chase her back. Maya is sharp, relentless, and completely unprepared for what Lusaka is about to reveal."
+  },
+  "character_or_segment_chola": {
+    "copy_ex_engineer": "Ex-Engineer",
+    "heading_chola": "Chola",
+    "copy_he_left_his_career_for_reasons_he_doesn_t_talk_about_now_": "He left his career for reasons he doesn't talk about. Now those reasons are standing in front of him. Chola knows more about what's happening than he's letting on — and that knowledge has a price."
+  },
+  "character_or_segment_the_chikishikishi": {
+    "copy_the_deity": "The Deity",
+    "heading_the_chikishikishi": "The Chikishikishi",
+    "copy_ancient_patient_angry_the_chikishikishi_is_not_a_villain_": "Ancient. Patient. Angry. The Chikishikishi is not a villain — it is something older than that category. It has watched Zambia change for centuries, and now it has decided to stop watching."
+  },
+  "the_universe": {
+    "copy_the_universe": "The Universe",
+    "heading_of_gods_monsters": "Of Gods & Monsters",
+    "copy_escaping_lusaka_is_the_entry_point_into_a_larger_universe": "Escaping Lusaka is the entry point into a larger universe of standalone one-shot comics rooted in African mythology. Each story in the Of Gods and Of Monsters universe stands alone — but every story connects.",
+    "copy_episodes_are_either_of_gods_or_of_monsters_two_sides_of_t": "Episodes are either \"of gods\" or \"of monsters\" — two sides of the same world, told through different lenses. Two full seasons were written in 2023. Escaping Lusaka opens the door.",
+    "copy_standout_upcoming_episodes_include_he_who_has_no_name_and": "Standout upcoming episodes include He Who Has No Name and Of Monsters: Man.",
+    "copy_the_of_gods_and_of_monsters_universe_african_stories_for_": "The Of Gods and Of Monsters universe — African stories for the world.",
+    "emberline_studios_characters_replace_image": "",
+    "emberline_studios_characters_image_description": "Emberline Studios characters"
+  },
+  "call_to_action": {
+    "copy_coming_soon": "Coming Soon",
+    "heading_follow_the": "Follow the",
+    "heading_journey": "Journey.",
+    "copy_behind_the_scenes_on_instagram_every_page_every_hour": "Behind the scenes on Instagram. Every page. Every hour.",
+    "follow_on_instagram_link": "https://www.instagram.com/emberlinestudios_comics",
+    "link_label_follow_on_instagram": "Follow on Instagram",
+    "get_notified_link": "contact.html",
+    "link_label_get_notified": "Get Notified"
+  },
+  "footer_and_social_links": {
+    "text_2026_emberline_studios_limited_all_rights_reserved": "© 2026 Emberline Studios Limited. All rights reserved.",
+    "text_registered_in_zambia": "Registered in Zambia"
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "artwork_link": "studio.html",
+    "link_label_projects": "Projects",
+    "link_label_about": "About",
+    "link_label_store": "Store",
+    "link_label_contact": "Contact",
+    "link_label_get_moonlight": "Get Moonlight",
+    "home_link": "studio.html",
+    "link_label_home": "Home",
+    "link_label_projects_2": "Projects",
+    "link_label_contact_2": "Contact"
+  },
+  "page_copy": {
+    "link_label_back_to_projects": "← Back to Projects"
+  }
+}

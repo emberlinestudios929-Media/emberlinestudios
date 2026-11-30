@@ -1,0 +1,29 @@
+{
+  "page_copy": {
+    "copy_logo_design_portfolio": "Logo design portfolio",
+    "heading_richkay_innovations_services": "RichKay Innovations & Services",
+    "copy_a_logo_for_a_business_services_and_innovation_company": "A logo for a business services and innovation company.",
+    "copy_logo_design": "Logo design",
+    "emberline_creatives_link": "../creatives.html",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "all_work_link": "../creatives.html#work",
+    "link_label_all_work": "← All work"
+  },
+  "gallery_richkay_logo": {
+    "text_richkay_logo": "RichKay logo",
+    "richkay_innovations_services_richkay_logo_replace_image": "",
+    "richkay_innovations_services_richkay_logo_image_description": "RichKay Innovations & Services: RichKay logo"
+  },
+  "call_to_action": {
+    "heading_have_a_similar_project_in_mind": "Have a similar project in mind?",
+    "copy_tell_us_what_you_need_your_timeline_and_the_materials_you": "Tell us what you need, your timeline and the materials you already have.",
+    "discuss_your_project_link": "https://wa.me/260963091467",
+    "link_label_discuss_your_project": "Discuss your project",
+    "view_starting_rates_link": "../creatives.html#pricing",
+    "link_label_view_starting_rates": "View starting rates"
+  },
+  "footer_and_social_links": {
+    "contact_link": "../contact.html",
+    "link_label_contact": "Contact"
+  }
+}

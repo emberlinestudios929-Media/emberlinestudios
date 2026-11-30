@@ -1,0 +1,29 @@
+{
+  "page_copy": {
+    "copy_design_portfolio": "Design portfolio",
+    "heading_muvi_satellite_decoder_campaign": "Muvi Satellite Decoder Campaign",
+    "copy_promotional_creative_for_a_satellite_decoder_campaign": "Promotional creative for a satellite decoder campaign.",
+    "copy_print_and_campaign_design": "Print and campaign design",
+    "emberline_creatives_link": "../creatives.html",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "all_work_link": "../creatives.html#work",
+    "link_label_all_work": "← All work"
+  },
+  "gallery_decoder_promotional_creative": {
+    "text_decoder_promotional_creative": "Decoder promotional creative",
+    "muvi_satellite_decoder_campaign_decoder_promotional_creative_r": "",
+    "muvi_satellite_decoder_campaign_decoder_promotional_creative_i": "Muvi Satellite Decoder Campaign: Decoder promotional creative"
+  },
+  "call_to_action": {
+    "heading_have_a_similar_project_in_mind": "Have a similar project in mind?",
+    "copy_tell_us_what_you_need_your_timeline_and_the_materials_you": "Tell us what you need, your timeline and the materials you already have.",
+    "discuss_your_project_link": "https://wa.me/260963091467",
+    "link_label_discuss_your_project": "Discuss your project",
+    "view_starting_rates_link": "../creatives.html#pricing",
+    "link_label_view_starting_rates": "View starting rates"
+  },
+  "footer_and_social_links": {
+    "contact_link": "../contact.html",
+    "link_label_contact": "Contact"
+  }
+}

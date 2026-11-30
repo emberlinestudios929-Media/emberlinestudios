@@ -1,35 +1,4082 @@
 media:
+- name: escaping-lusaka
+  label: Escaping Lusaka cover images
   input: assets/cms/escaping-lusaka
   output: /assets/cms/escaping-lusaka
-  extensions: [png, jpg, jpeg, webp, avif]
+  extensions:
+  - png
+  - jpg
+  - jpeg
+  - webp
+  - avif
   rename: safe
+- name: website
+  label: Website and portfolio images
+  input: assets/cms/site-media
+  output: /assets/cms/site-media
+  extensions:
+  - png
+  - jpg
+  - jpeg
+  - webp
+  - avif
+  - gif
+  rename: random
+- name: news
+  label: News & Blog images
+  input: assets/cms/news
+  output: /assets/cms/news
+  extensions:
+  - png
+  - jpg
+  - jpeg
+  - webp
+  - avif
+  rename: random
 content:
-  - name: escaping-lusaka
-    label: Escaping Lusaka
+- name: escaping-lusaka
+  label: Escaping Lusaka
+  type: file
+  path: cms-content/escaping-lusaka.json
+  fields:
+  - name: cover
+    label: Cover image (optional override)
+    type: image
+    options:
+      media: escaping-lusaka
+  - name: synopsis
+    label: Public synopsis
+    type: text
+    required: true
+  - name: status
+    label: Public status
+    type: string
+    required: true
+  - name: readerUrl
+    label: Reader link (HTTPS, blank until ready)
+    type: string
+  - name: pagesDrawn
+    label: Pages drawn (optional)
+    type: number
+    options:
+      min: 0
+  - name: totalPages
+    label: Final total pages (leave blank until locked)
+    type: number
+    options:
+      min: 1
+- name: website-pages
+  label: Website pages
+  type: group
+  items:
+  - name: index
+    label: Home
     type: file
-    path: cms-content/escaping-lusaka.json
+    path: cms-content/pages/index.json
+    operations: false
     fields:
-      - name: cover
-        label: Cover image (optional override)
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: heading_emberline_studios
+        label: Heading · Emberline Studios
+        type: string
+    - name: studio
+      label: Studio
+      type: object
+      fields:
+      - name: text_original_worlds
+        label: Text · Original Worlds
+        type: string
+      - name: heading_studio
+        label: Heading · Studio
+        type: string
+      - name: copy_comics_animation_film
+        label: Copy · Comics · Animation · Film
+        type: string
+      - name: text_enter_studio
+        label: Text · Enter Studio →
+        type: string
+      - name: studio_link
+        label: Studio · link
+        type: string
+    - name: creatives
+      label: Creatives
+      type: object
+      fields:
+      - name: text_design_services
+        label: Text · Design Services
+        type: string
+      - name: heading_creatives
+        label: Heading · Creatives
+        type: string
+      - name: copy_branding_design_print
+        label: Copy · Branding · Design · Print
+        type: string
+      - name: text_enter_creatives
+        label: Text · Enter Creatives →
+        type: string
+      - name: creatives_link
+        label: Creatives · link
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: whatsapp_link
+        label: WhatsApp · link
+        type: string
+      - name: link_label_whatsapp
+        label: Link label · WhatsApp
+        type: string
+      - name: instagram_link
+        label: Instagram · link
+        type: string
+      - name: link_label_instagram
+        label: Link label · Instagram
+        type: string
+  - name: studio
+    label: Studio
+    type: file
+    path: cms-content/pages/studio.json
+    operations: false
+    fields:
+    - name: hero
+      label: Hero
+      type: object
+      fields:
+      - name: copy_lusaka_zambia_est_2026
+        label: Copy · Lusaka, Zambia · Est. 2026
+        type: string
+      - name: heading_building
+        label: Heading · Building
+        type: string
+      - name: heading_stories
+        label: Heading · Stories
+        type: string
+      - name: heading_for_the
+        label: Heading · For The
+        type: string
+      - name: heading_emberline_studios
+        label: Heading · Emberline Studios
+        type: string
+      - name: heading_world
+        label: Heading · World.
+        type: string
+      - name: copy_comics_animation_film_merch_protecting_artists_and_buildi
+        label: Copy · Comics. Animation. Film. Merch. Protecting artists and building w
+        type: string
+      - name: read_moonlight_link
+        label: Read Moonlight · link
+        type: string
+      - name: link_label_read_moonlight
+        label: Link label · Read Moonlight
+        type: string
+      - name: explore_projects_link
+        label: Explore Projects · link
+        type: string
+      - name: link_label_explore_projects
+        label: Link label · Explore Projects
+        type: string
+      - name: hero_carousel_slide_1_replace_image
+        label: Hero carousel · slide 1 · replace image
         type: image
-      - name: synopsis
-        label: Public synopsis
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: hero_carousel_slide_2_replace_image
+        label: Hero carousel · slide 2 · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: hero_carousel_slide_3_replace_image
+        label: Hero carousel · slide 3 · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: hero_carousel_slide_4_replace_image
+        label: Hero carousel · slide 4 · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: hero_carousel_slide_5_replace_image
+        label: Hero carousel · slide 5 · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: hero_carousel_slide_6_replace_image
+        label: Hero carousel · slide 6 · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: escaping_lusaka
+      label: Escaping Lusaka
+      type: object
+      fields:
+      - name: copy_featured_release
+        label: Copy · Featured Release
+        type: string
+      - name: heading_escaping
+        label: Heading · Escaping
+        type: string
+      - name: heading_usaka
+        label: Heading · usaka
+        type: string
+      - name: heading_l
+        label: Heading · L
+        type: string
+      - name: text_in_progress
+        label: Text · In Progress
+        type: string
+      - name: text_on_shot_comic
+        label: Text · On-Shot Comic
+        type: string
+      - name: text_coming_soon
+        label: Text · Coming Soon
+        type: string
+      - name: copy_an_of_gods_and_of_monsters_story_an_ancient_zambian_deity
+        label: Copy · An Of Gods and Of Monsters Story. An ancient Zambian deity, the C
         type: text
-        required: true
-      - name: status
-        label: Public status
+      - name: text_format
+        label: Text · Format
         type: string
-        required: true
-      - name: readerUrl
-        label: Reader link (HTTPS, blank until ready)
+      - name: text_print_digital
+        label: Text · Print + Digital
         type: string
-      - name: pagesDrawn
-        label: Pages drawn (optional)
-        type: number
+      - name: text_status
+        label: Text · Status
+        type: string
+      - name: text_in_production
+        label: Text · In Production
+        type: string
+      - name: follow_the_project_link
+        label: Follow the Project · link
+        type: string
+      - name: link_label_follow_the_project
+        label: Link label · Follow the Project
+        type: string
+      - name: get_updates_link
+        label: Get Updates · link
+        type: string
+      - name: link_label_get_updates
+        label: Link label · Get Updates
+        type: string
+      - name: escaping_lusaka_cover_replace_image
+        label: Escaping Lusaka Cover · replace image
+        type: image
         options:
-          min: 0
-      - name: totalPages
-        label: Final total pages (leave blank until locked)
-        type: number
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: escaping_lusaka_cover_image_description
+        label: Escaping Lusaka Cover · image description
+        type: string
+    - name: active_projects
+      label: Active Projects
+      type: object
+      fields:
+      - name: copy_active_projects
+        label: Copy · Active Projects
+        type: string
+      - name: heading_the_universe
+        label: Heading · The Universe
+        type: string
+    - name: project_escaping_lusaka
+      label: Project · Escaping Lusaka
+      type: object
+      fields:
+      - name: copy_escaping_lusaka
+        label: Copy · Escaping Lusaka
+        type: string
+      - name: copy_comic_one_shot
+        label: Copy · Comic · One Shot
+        type: string
+      - name: heading_escaping_lusaka
+        label: Heading · Escaping Lusaka
+        type: string
+      - name: copy_an_ancient_zambian_deity_the_chikishikishi_rises_to_recla
+        label: Copy · An ancient Zambian deity, the Chikishikishi, rises to reclaim its
+        type: text
+      - name: text_view_project
+        label: Text · View Project →
+        type: string
+      - name: escaping_lusaka_link
+        label: Escaping Lusaka · link
+        type: string
+      - name: escaping_lusaka_replace_image
+        label: Escaping Lusaka · replace image
+        type: image
         options:
-          min: 1
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_great_expectations
+      label: Project · Great Expectations
+      type: object
+      fields:
+      - name: copy_great_expectations
+        label: Copy · Great Expectations
+        type: string
+      - name: copy_short_film
+        label: Copy · Short Film
+        type: string
+      - name: heading_great_expectations
+        label: Heading · Great Expectations
+        type: string
+      - name: copy_mukuka_is_a_musician_drowning_in_the_rat_race_15_minutes_
+        label: Copy · Mukuka is a musician drowning in the rat race — 15 minutes on pas
+        type: string
+      - name: text_view_project
+        label: Text · View Project →
+        type: string
+      - name: great_expectations_link
+        label: Great Expectations · link
+        type: string
+      - name: great_expectations_replace_image
+        label: Great Expectations · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_moonlight
+      label: Project · Moonlight
+      type: object
+      fields:
+      - name: copy_moonlight
+        label: Copy · Moonlight
+        type: string
+      - name: copy_comic_series_universe
+        label: Copy · Comic Series · Universe
+        type: string
+      - name: heading_moonlight
+        label: Heading · Moonlight
+        type: string
+      - name: copy_a_cursed_warrior_a_bounty_hunter_with_blood_on_her_hands_
+        label: Copy · A cursed warrior. A bounty hunter with blood on her hands. A sold
+        type: text
+      - name: moonlight_link
+        label: Moonlight · link
+        type: string
+      - name: moonlight_replace_image
+        label: Moonlight · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_tapped_in
+      label: Project · Tapped In
+      type: object
+      fields:
+      - name: copy_tapped_in
+        label: Copy · Tapped In
+        type: string
+      - name: copy_tv_youtube
+        label: Copy · TV / YouTube
+        type: string
+      - name: heading_tapped_in
+        label: Heading · Tapped In
+        type: string
+      - name: copy_film_music_fashion_tech_and_gaming_co_created_with_spacep
+        label: Copy · Film, music, fashion, tech and gaming. Co-created with Spaceprogr
+        type: string
+      - name: tapped_in_replace_image
+        label: Tapped In · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_black_corvette
+      label: Project · Black Corvette
+      type: object
+      fields:
+      - name: copy_black_corvette
+        label: Copy · Black Corvette
+        type: string
+      - name: copy_short_film
+        label: Copy · Short Film
+        type: string
+      - name: heading_black_corvette
+        label: Heading · Black Corvette
+        type: string
+      - name: copy_aaron_starts_a_youtube_channel_sparks_a_youth_movement_ge
+        label: Copy · Aaron starts a YouTube channel, sparks a youth movement, gets too
+        type: string
+      - name: black_corvette_replace_image
+        label: Black Corvette · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_adams_world
+      label: Project · Adams World
+      type: object
+      fields:
+      - name: copy_adams_world
+        label: Copy · Adams World
+        type: string
+      - name: copy_animated_series
+        label: Copy · Animated Series
+        type: string
+      - name: heading_adams_world
+        label: Heading · Adams World
+        type: string
+      - name: copy_a_narcissistic_but_witty_kid_in_avondale_lusaka_finds_a_r
+        label: Copy · A narcissistic but witty kid in Avondale, Lusaka finds a remote t
+        type: string
+      - name: adams_world_replace_image
+        label: Adams World · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_blazing_red
+      label: Project · Blazing Red
+      type: object
+      fields:
+      - name: copy_blazing_red
+        label: Copy · Blazing Red
+        type: string
+      - name: copy_comic_series
+        label: Copy · Comic Series
+        type: string
+      - name: heading_blazing_red
+        label: Heading · Blazing Red
+        type: string
+      - name: copy_a_high_energy_superhero_story_where_power_attitude_and_th
+        label: Copy · A high-energy superhero story where power, attitude and the super
+        type: text
+      - name: blazing_red_replace_image
+        label: Blazing Red · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_fantasia
+      label: Project · Fantasia
+      type: object
+      fields:
+      - name: copy_fantasia
+        label: Copy · Fantasia
+        type: string
+      - name: copy_comic_series
+        label: Copy · Comic Series
+        type: string
+      - name: heading_fantasia
+        label: Heading · Fantasia
+        type: string
+      - name: copy_a_dreamlike_journey_where_reality_bends_imagination_takes
+        label: Copy · A dreamlike journey where reality bends, imagination takes over,
+        type: text
+      - name: fantasia_replace_image
+        label: Fantasia · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: jeremiah_chiedza
+      label: Jeremiah Chiedza
+      type: object
+      fields:
+      - name: heading_jeremiah_chiedza
+        label: Heading · Jeremiah Chiedza
+        type: string
+      - name: copy_founder_emberline_studios
+        label: Copy · Founder · Emberline Studios
+        type: string
+      - name: copy_writer_illustrator_filmmaker_actor_singer_jeremiah_chiedz
+        label: Copy · Writer. Illustrator. Filmmaker. Actor. Singer. Jeremiah Chiedza i
+        type: text
+      - name: copy_he_founded_emberline_studios_limited_with_a_vision_rooted
+        label: Copy · He founded Emberline Studios Limited with a vision rooted in Shon
+        type: text
+      - name: copy_the_difference_between_me_and_future_me_is_just_knowledge
+        label: Copy · "The difference between me and future me is just knowledge and th
+        type: string
+      - name: heading_phase_1
+        label: Heading · Phase 1
+        type: string
+      - name: copy_finish_escaping_lusaka_launch_it_build_the_audience
+        label: Copy · Finish Escaping Lusaka. Launch it. Build the audience.
+        type: string
+      - name: heading_phase_2
+        label: Heading · Phase 2
+        type: string
+      - name: copy_first_external_artist_webtoon_short_films_in_festivals
+        label: Copy · First external artist. Webtoon. Short films in festivals.
+        type: string
+      - name: heading_phase_3
+        label: Heading · Phase 3
+        type: string
+      - name: copy_emberline_app_sign_artists_international_press
+        label: Copy · Emberline app. Sign artists. International press.
+        type: string
+      - name: heading_the_vision
+        label: Heading · The Vision
+        type: string
+      - name: copy_african_stories_global_stage_generational_impact
+        label: Copy · African stories. Global stage. Generational impact.
+        type: string
+      - name: instagram_link
+        label: Instagram · link
+        type: string
+      - name: link_label_instagram
+        label: Link label · Instagram
+        type: string
+      - name: store_link
+        label: Store · link
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+    - name: available_now
+      label: Available Now
+      type: object
+      fields:
+      - name: copy_available_now
+        label: Copy · Available Now
+        type: string
+      - name: heading_own_a_piece_of
+        label: Heading · Own a Piece of
+        type: string
+      - name: heading_moonlight
+        label: Heading · Moonlight
+        type: string
+      - name: copy_issue_1_3_the_complete_opening_arc_print_or_digital_story
+        label: Copy · Issue 1–3. The complete opening arc. Print or digital. Story and
+        type: string
+    - name: digital_selar
+      label: Digital — Selar
+      type: object
+      fields:
+      - name: heading_digital_selar
+        label: Heading · Digital — Selar
+        type: string
+      - name: copy_instant_access_read_on_any_device
+        label: Copy · Instant access. Read on any device.
+        type: string
+      - name: digital_selar_link
+        label: Digital — Selar · link
+        type: string
+    - name: print_edition
+      label: Print Edition
+      type: object
+      fields:
+      - name: heading_print_edition
+        label: Heading · Print Edition
+        type: string
+      - name: copy_physical_copy_contact_us_directly
+        label: Copy · Physical copy. Contact us directly.
+        type: string
+      - name: print_edition_link
+        label: Print Edition · link
+        type: string
+    - name: follow_emberline
+      label: Follow Emberline
+      type: object
+      fields:
+      - name: heading_follow_emberline
+        label: Heading · Follow Emberline
+        type: string
+      - name: copy_behind_the_scenes_first_to_know
+        label: Copy · Behind the scenes. First to know.
+        type: string
+      - name: follow_emberline_link
+        label: Follow Emberline · link
+        type: string
+    - name: stories_built_in_zambia
+      label: Stories Built in Zambia.
+      type: object
+      fields:
+      - name: copy_creative_studio_lusaka_zambia
+        label: Copy · Creative Studio · Lusaka, Zambia
+        type: string
+      - name: heading_stories_built_in_zambia
+        label: Heading · Stories Built in Zambia.
+        type: string
+      - name: copy_emberline_studios_is_a_zambian_creative_studio_producing_
+        label: Copy · Emberline Studios is a Zambian creative studio producing original
+        type: text
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: text_2026_emberline_studios_limited_all_rights_reserved
+        label: Text · © 2026 Emberline Studios Limited. All rights reserved.
+        type: string
+      - name: text_registered_in_zambia
+        label: Text · Registered in Zambia
+        type: string
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: link_label_projects
+        label: Link label · Projects
+        type: string
+      - name: link_label_about
+        label: Link label · About
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_moonlight
+        label: Link label · Get Moonlight
+        type: string
+  - name: creatives
+    label: Creatives
+    type: file
+    path: cms-content/pages/creatives.json
+    operations: false
+    fields:
+    - name: hero
+      label: Hero
+      type: object
+      fields:
+      - name: text_design_branding
+        label: Text · Design & Branding
+        type: string
+      - name: heading_design_that_carries_your_name_well
+        label: Heading · Design that carries your name well.
+        type: string
+      - name: copy_the_client_facing_design_arm_of_emberline_studios_brandin
+        label: Copy · The client-facing design arm of Emberline Studios — branding, pri
+        type: text
+      - name: see_the_work_link
+        label: See the work · link
+        type: string
+      - name: link_label_see_the_work
+        label: Link label · See the work
+        type: string
+      - name: start_a_project_link
+        label: Start a project · link
+        type: string
+      - name: link_label_start_a_project
+        label: Link label · Start a project
+        type: string
+    - name: services
+      label: Services
+      type: object
+      fields:
+      - name: heading_services
+        label: Heading · Services
+        type: string
+    - name: service_branding
+      label: Service · Branding
+      type: object
+      fields:
+      - name: heading_branding
+        label: Heading · Branding
+        type: string
+      - name: copy_logos_brand_guidelines_and_visual_identity_systems_built_
+        label: Copy · Logos, brand guidelines and visual identity systems built to hold
+        type: string
+    - name: service_print_collateral
+      label: Service · Print collateral
+      type: object
+      fields:
+      - name: heading_print_collateral
+        label: Heading · Print collateral
+        type: string
+      - name: copy_stationery_brochures_banners_flyers_and_event_materials_d
+        label: Copy · Stationery, brochures, banners, flyers and event materials, desig
+        type: string
+    - name: service_social_digital_design
+      label: Service · Social & digital design
+      type: object
+      fields:
+      - name: heading_social_digital_design
+        label: Heading · Social & digital design
+        type: string
+      - name: copy_posters_ad_creative_and_campaign_assets_built_for_the_fee
+        label: Copy · Posters, ad creative and campaign assets built for the feed, from
+        type: string
+    - name: service_motion_animation
+      label: Service · Motion & animation
+      type: object
+      fields:
+      - name: heading_motion_animation
+        label: Heading · Motion & animation
+        type: string
+      - name: copy_logo_animations_motion_graphics_and_3d_work_that_bring_a_
+        label: Copy · Logo animations, motion graphics and 3D work that bring a brand t
+        type: string
+    - name: service_explainer_product_video
+      label: Service · Explainer & product video
+      type: object
+      fields:
+      - name: heading_explainer_product_video
+        label: Heading · Explainer & product video
+        type: string
+      - name: copy_short_form_explainer_videos_and_video_editing_that_turn_a
+        label: Copy · Short-form explainer videos and video editing that turn a concept
+        type: string
+    - name: service_document_design
+      label: Service · Document design
+      type: object
+      fields:
+      - name: heading_document_design
+        label: Heading · Document design
+        type: string
+      - name: copy_reports_policy_documents_and_internal_programme_materials
+        label: Copy · Reports, policy documents and internal programme materials that r
+        type: string
+    - name: service_internal_comms
+      label: Service · Internal comms
+      type: object
+      fields:
+      - name: heading_internal_comms
+        label: Heading · Internal comms
+        type: string
+      - name: copy_newsletters_announcements_and_campaign_materials_for_team
+        label: Copy · Newsletters, announcements and campaign materials for teams and o
+        type: string
+    - name: service_illustration_art_commissions
+      label: Service · Illustration & art commissions
+      type: object
+      fields:
+      - name: heading_illustration_art_commissions
+        label: Heading · Illustration & art commissions
+        type: string
+      - name: copy_custom_illustration_work_from_single_pieces_to_fuller_com
+        label: Copy · Custom illustration work, from single pieces to fuller commission
+        type: string
+    - name: pricing
+      label: Pricing
+      type: object
+      fields:
+      - name: heading_pricing
+        label: Heading · Pricing
+        type: string
+      - name: copy_starting_rates_for_our_most_requested_work_every_project_
+        label: Copy · Starting rates for our most-requested work. Every project is scop
+        type: text
+      - name: text_design
+        label: Text · Design
+        type: string
+      - name: name_logo_design
+        label: Name · Logo Design
+        type: string
+      - name: text_basic
+        label: Text · Basic
+        type: string
+      - name: price_k800
+        label: Price · K800
+        type: string
+      - name: text_complex
+        label: Text · Complex
+        type: string
+      - name: price_k1_500
+        label: Price · K1,500
+        type: string
+      - name: text_illustrated
+        label: Text · Illustrated
+        type: string
+      - name: price_k2_500
+        label: Price · K2,500
+        type: string
+      - name: text_motion_video
+        label: Text · Motion & Video
+        type: string
+      - name: name_explainer_videos
+        label: Name · Explainer Videos
+        type: string
+      - name: text_30_sec
+        label: Text · 30 sec
+        type: string
+      - name: price_k2_500_2
+        label: Price · K2,500
+        type: string
+      - name: text_60_sec
+        label: Text · 60 sec
+        type: string
+      - name: price_k4_000
+        label: Price · K4,000
+        type: string
+      - name: copy_listed_prices_are_in_zambian_kwacha_zmw_starting_rates_de
+        label: Copy · Listed prices are in Zambian Kwacha (ZMW). Starting rates depend
+        type: text
+      - name: copy_international_clients_request_a_project_quote_in_usd_or_g
+        label: 'Copy · International clients: request a project quote in USD or GBP, or'
+        type: text
+    - name: price_print_promotional_design
+      label: Price · Print & Promotional Design
+      type: object
+      fields:
+      - name: name_print_promotional_design
+        label: Name · Print & Promotional Design
+        type: string
+      - name: price_notes_single_flyer_poster_or_banner_design_printing_is_q
+        label: Price notes · Single flyer, poster or banner design. Printing is quoted separat
+        type: string
+      - name: price_k500
+        label: Price · K500
+        type: string
+    - name: price_single_social_media_post
+      label: Price · Single Social Media Post
+      type: object
+      fields:
+      - name: name_single_social_media_post
+        label: Name · Single Social Media Post
+        type: string
+      - name: price_notes_one_static_graphic_using_your_supplied_copy_logo_a
+        label: Price notes · One static graphic using your supplied copy, logo and images.
+        type: string
+      - name: price_k300
+        label: Price · K300
+        type: string
+      - name: text_each
+        label: Text · each
+        type: string
+    - name: price_five_post_social_bundle
+      label: Price · Five-Post Social Bundle
+      type: object
+      fields:
+      - name: name_five_post_social_bundle
+        label: Name · Five-Post Social Bundle
+        type: string
+      - name: price_notes_five_static_graphics_for_one_brand_one_agreed_size
+        label: Price notes · Five static graphics for one brand, one agreed size per graphic a
+        type: text
+      - name: price_k1_200
+        label: Price · K1,200
+        type: string
+    - name: price_company_profiles_document_design
+      label: Price · Company Profiles & Document Design
+      type: object
+      fields:
+      - name: name_company_profiles_document_design
+        label: Name · Company Profiles & Document Design
+        type: string
+      - name: price_notes_quoted_by_page_count_supplied_content_and_layout_c
+        label: Price notes · Quoted by page count, supplied content and layout complexity. Wri
+        type: text
+      - name: price_custom_quote
+        label: Price · Custom quote
+        type: string
+    - name: price_brand_manual
+      label: Price · Brand Manual
+      type: object
+      fields:
+      - name: name_brand_manual
+        label: Name · Brand Manual
+        type: string
+      - name: price_k4_000
+        label: Price · K4,000
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_illustration
+      label: Price · Illustration
+      type: object
+      fields:
+      - name: name_illustration
+        label: Name · Illustration
+        type: string
+      - name: price_k800
+        label: Price · K800
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_art_commission
+      label: Price · Art Commission
+      type: object
+      fields:
+      - name: name_art_commission
+        label: Name · Art Commission
+        type: string
+      - name: price_k1_500
+        label: Price · K1,500
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_motion_graphic
+      label: Price · Motion Graphic
+      type: object
+      fields:
+      - name: name_motion_graphic
+        label: Name · Motion Graphic
+        type: string
+      - name: price_notes_text_image_based
+        label: Price notes · Text / image-based
+        type: string
+      - name: price_k800
+        label: Price · K800
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_logo_animation
+      label: Price · Logo Animation
+      type: object
+      fields:
+      - name: name_logo_animation
+        label: Name · Logo Animation
+        type: string
+      - name: price_k1_200
+        label: Price · K1,200
+        type: string
+    - name: price_3d_logo_animation
+      label: Price · 3D Logo Animation
+      type: object
+      fields:
+      - name: name_3d_logo_animation
+        label: Name · 3D Logo Animation
+        type: string
+      - name: price_k2_000
+        label: Price · K2,000
+        type: string
+    - name: price_video_editing
+      label: Price · Video Editing
+      type: object
+      fields:
+      - name: name_video_editing
+        label: Name · Video Editing
+        type: string
+      - name: price_k2_000
+        label: Price · K2,000
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_3d_product_model
+      label: Price · 3D Product Model
+      type: object
+      fields:
+      - name: name_3d_product_model
+        label: Name · 3D Product Model
+        type: string
+      - name: price_k7_000
+        label: Price · K7,000
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_character_animation
+      label: Price · Character Animation
+      type: object
+      fields:
+      - name: name_character_animation
+        label: Name · Character Animation
+        type: string
+      - name: price_k7_000
+        label: Price · K7,000
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: price_3d_animation
+      label: Price · 3D Animation
+      type: object
+      fields:
+      - name: name_3d_animation
+        label: Name · 3D Animation
+        type: string
+      - name: price_k7_000
+        label: Price · K7,000
+        type: string
+      - name: text_from
+        label: Text · From
+        type: string
+    - name: selected_logo_designs
+      label: Selected logo designs
+      type: object
+      fields:
+      - name: heading_selected_logo_designs
+        label: Heading · Selected logo designs
+        type: string
+      - name: copy_a_selection_from_jeremiah_s_design_portfolio_choose_a_log
+        label: Copy · A selection from Jeremiah’s design portfolio. Choose a logo to ex
+        type: string
+    - name: logo_axis_pro_services_logo_design
+      label: Logo · Axis Pro Services logo design
+      type: object
+      fields:
+      - name: text_axis_pro_services
+        label: Text · Axis Pro Services
+        type: string
+      - name: axis_pro_services_link
+        label: Axis Pro Services · link
+        type: string
+      - name: axis_pro_services_logo_design_replace_image
+        label: Axis Pro Services logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: axis_pro_services_logo_design_image_description
+        label: Axis Pro Services logo design · image description
+        type: string
+    - name: logo_lsk_clothing_logo_design
+      label: Logo · LSK Clothing logo design
+      type: object
+      fields:
+      - name: text_lsk_clothing
+        label: Text · LSK Clothing
+        type: string
+      - name: lsk_clothing_link
+        label: LSK Clothing · link
+        type: string
+      - name: lsk_clothing_logo_design_replace_image
+        label: LSK Clothing logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: lsk_clothing_logo_design_image_description
+        label: LSK Clothing logo design · image description
+        type: string
+    - name: logo_richkay_innovations_services_logo_design
+      label: Logo · RichKay Innovations & Services logo design
+      type: object
+      fields:
+      - name: text_richkay_innovations_services
+        label: Text · RichKay Innovations & Services
+        type: string
+      - name: richkay_innovations_services_link
+        label: RichKay Innovations & Services · link
+        type: string
+      - name: richkay_innovations_services_logo_design_replace_image
+        label: RichKay Innovations & Services logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: richkay_innovations_services_logo_design_image_description
+        label: RichKay Innovations & Services logo design · image description
+        type: string
+    - name: logo_line_linary_logo_design
+      label: Logo · Line Linary logo design
+      type: object
+      fields:
+      - name: text_line_linary
+        label: Text · Line Linary
+        type: string
+      - name: line_linary_link
+        label: Line Linary · link
+        type: string
+      - name: line_linary_logo_design_replace_image
+        label: Line Linary logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: line_linary_logo_design_image_description
+        label: Line Linary logo design · image description
+        type: string
+    - name: logo_euanna_s_pride_logo_design
+      label: Logo · Euanna’s Pride logo design
+      type: object
+      fields:
+      - name: text_euanna_s_pride
+        label: Text · Euanna’s Pride
+        type: string
+      - name: euanna_s_pride_link
+        label: Euanna’s Pride · link
+        type: string
+      - name: euanna_s_pride_logo_design_replace_image
+        label: Euanna’s Pride logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: euanna_s_pride_logo_design_image_description
+        label: Euanna’s Pride logo design · image description
+        type: string
+    - name: logo_glam_dynasty_logo_design
+      label: Logo · Glam Dynasty logo design
+      type: object
+      fields:
+      - name: text_glam_dynasty
+        label: Text · Glam Dynasty
+        type: string
+      - name: glam_dynasty_link
+        label: Glam Dynasty · link
+        type: string
+      - name: glam_dynasty_logo_design_replace_image
+        label: Glam Dynasty logo design · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: glam_dynasty_logo_design_image_description
+        label: Glam Dynasty logo design · image description
+        type: string
+    - name: highlighted_work
+      label: Highlighted work
+      type: object
+      fields:
+      - name: heading_highlighted_work
+        label: Heading · Highlighted work
+        type: string
+      - name: copy_client_projects_logo_design_and_selected_in_house_work_by
+        label: Copy · Client projects, logo design and selected in-house work by Jeremi
+        type: text
+      - name: heading_axis_pro_services
+        label: Heading · Axis Pro Services
+        type: string
+      - name: copy_a_company_profile_visual_identity_and_coordinated_collate
+        label: Copy · A company profile, visual identity and coordinated collateral. Ex
+        type: string
+      - name: text_branding_identity
+        label: Text · Branding & Identity
+        type: string
+      - name: text_campaigns_print
+        label: Text · Campaigns & Print
+        type: string
+      - name: text_social_advertising_campaigns
+        label: Text · Social & Advertising Campaigns
+        type: string
+      - name: text_in_house_work_netone
+        label: Text · In-house Work · NetOne
+        type: string
+      - name: explore_axis_pro_link
+        label: Explore Axis Pro ↗ · link
+        type: string
+      - name: link_label_explore_axis_pro
+        label: Link label · Explore Axis Pro ↗
+        type: string
+    - name: portfolio_card_axis_pro_services
+      label: Portfolio card · Axis Pro Services
+      type: object
+      fields:
+      - name: heading_axis_pro_services
+        label: Heading · Axis Pro Services
+        type: string
+      - name: copy_a_coordinated_visual_identity_company_profile_and_branded
+        label: Copy · A coordinated visual identity, company profile and branded collat
+        type: string
+      - name: text_company_profile_identity_and_collateral
+        label: Text · Company profile, identity and collateral
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: axis_pro_services_link
+        label: Axis Pro Services · link
+        type: string
+      - name: axis_pro_services_replace_image
+        label: Axis Pro Services · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_lsk_clothing
+      label: Portfolio card · LSK Clothing
+      type: object
+      fields:
+      - name: heading_lsk_clothing
+        label: Heading · LSK Clothing
+        type: string
+      - name: copy_a_logo_and_visual_identity_for_a_lusaka_rooted_clothing_l
+        label: Copy · A logo and visual identity for a Lusaka-rooted clothing label.
+        type: string
+      - name: text_logo_and_brand_identity
+        label: Text · Logo and brand identity
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: lsk_clothing_link
+        label: LSK Clothing · link
+        type: string
+      - name: lsk_clothing_replace_image
+        label: LSK Clothing · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_richkay_innovations_services
+      label: Portfolio card · RichKay Innovations & Services
+      type: object
+      fields:
+      - name: heading_richkay_innovations_services
+        label: Heading · RichKay Innovations & Services
+        type: string
+      - name: copy_a_logo_for_a_business_services_and_innovation_company
+        label: Copy · A logo for a business services and innovation company.
+        type: string
+      - name: text_logo_design
+        label: Text · Logo design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: richkay_innovations_services_link
+        label: RichKay Innovations & Services · link
+        type: string
+      - name: richkay_innovations_services_replace_image
+        label: RichKay Innovations & Services · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_line_linary
+      label: Portfolio card · Line Linary
+      type: object
+      fields:
+      - name: heading_line_linary
+        label: Heading · Line Linary
+        type: string
+      - name: copy_a_visual_identity_centred_on_a_monogram
+        label: Copy · A visual identity centred on a monogram.
+        type: string
+      - name: text_logo_design
+        label: Text · Logo design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: line_linary_link
+        label: Line Linary · link
+        type: string
+      - name: line_linary_replace_image
+        label: Line Linary · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_euanna_s_pride
+      label: Portfolio card · Euanna’s Pride
+      type: object
+      fields:
+      - name: heading_euanna_s_pride
+        label: Heading · Euanna’s Pride
+        type: string
+      - name: copy_a_logo_combining_lettering_with_a_butterfly_motif
+        label: Copy · A logo combining lettering with a butterfly motif.
+        type: string
+      - name: text_logo_and_brand_identity
+        label: Text · Logo and brand identity
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: euanna_s_pride_link
+        label: Euanna’s Pride · link
+        type: string
+      - name: euanna_s_pride_replace_image
+        label: Euanna’s Pride · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_glam_dynasty
+      label: Portfolio card · Glam Dynasty
+      type: object
+      fields:
+      - name: heading_glam_dynasty
+        label: Heading · Glam Dynasty
+        type: string
+      - name: copy_a_logo_for_a_beauty_and_fashion_retail_brand
+        label: Copy · A logo for a beauty and fashion retail brand.
+        type: string
+      - name: text_logo_design
+        label: Text · Logo design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: glam_dynasty_link
+        label: Glam Dynasty · link
+        type: string
+      - name: glam_dynasty_replace_image
+        label: Glam Dynasty · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_muvi_satellite_decoder_campaign
+      label: Portfolio card · Muvi Satellite Decoder Campaign
+      type: object
+      fields:
+      - name: heading_muvi_satellite_decoder_campaign
+        label: Heading · Muvi Satellite Decoder Campaign
+        type: string
+      - name: copy_promotional_creative_for_a_satellite_decoder_campaign
+        label: Copy · Promotional creative for a satellite decoder campaign.
+        type: string
+      - name: text_print_and_campaign_design
+        label: Text · Print and campaign design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: muvi_satellite_decoder_campaign_link
+        label: Muvi Satellite Decoder Campaign · link
+        type: string
+      - name: muvi_satellite_decoder_campaign_replace_image
+        label: Muvi Satellite Decoder Campaign · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_crispy_fresh_foods_smokes
+      label: Portfolio card · Crispy Fresh Foods & Smokes
+      type: object
+      fields:
+      - name: heading_crispy_fresh_foods_smokes
+        label: Heading · Crispy Fresh Foods & Smokes
+        type: string
+      - name: copy_food_led_promotional_design_for_a_fast_food_brand
+        label: Copy · Food-led promotional design for a fast-food brand.
+        type: string
+      - name: text_print_design
+        label: Text · Print design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: crispy_fresh_foods_smokes_link
+        label: Crispy Fresh Foods & Smokes · link
+        type: string
+      - name: crispy_fresh_foods_smokes_replace_image
+        label: Crispy Fresh Foods & Smokes · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_mba_collateral_loans
+      label: Portfolio card · MBA Collateral Loans
+      type: object
+      fields:
+      - name: heading_mba_collateral_loans
+        label: Heading · MBA Collateral Loans
+        type: string
+      - name: copy_a_service_promotion_designed_for_print_and_digital_use
+        label: Copy · A service promotion designed for print and digital use.
+        type: string
+      - name: text_flyer_design
+        label: Text · Flyer design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: mba_collateral_loans_link
+        label: MBA Collateral Loans · link
+        type: string
+      - name: mba_collateral_loans_replace_image
+        label: MBA Collateral Loans · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_seed_co_ku_farm
+      label: Portfolio card · Seed Co — Ku Farm
+      type: object
+      fields:
+      - name: heading_seed_co_ku_farm
+        label: Heading · Seed Co — Ku Farm
+        type: string
+      - name: copy_agricultural_campaign_creative_for_ku_farm
+        label: Copy · Agricultural campaign creative for Ku Farm.
+        type: string
+      - name: text_campaign_design
+        label: Text · Campaign design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: seed_co_ku_farm_link
+        label: Seed Co — Ku Farm · link
+        type: string
+      - name: seed_co_ku_farm_replace_image
+        label: Seed Co — Ku Farm · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_world_cup_countdown_campaign
+      label: Portfolio card · World Cup Countdown Campaign
+      type: object
+      fields:
+      - name: heading_world_cup_countdown_campaign
+        label: Heading · World Cup Countdown Campaign
+        type: string
+      - name: copy_selected_graphics_from_a_ten_day_countdown_campaign_for_t
+        label: Copy · Selected graphics from a ten-day countdown campaign for the Qatar
+        type: string
+      - name: text_social_campaign_design
+        label: Text · Social campaign design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: world_cup_countdown_campaign_link
+        label: World Cup Countdown Campaign · link
+        type: string
+      - name: world_cup_countdown_campaign_replace_image
+        label: World Cup Countdown Campaign · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_covid_19_public_health_campaign
+      label: Portfolio card · COVID-19 Public Health Campaign
+      type: object
+      fields:
+      - name: heading_covid_19_public_health_campaign
+        label: Heading · COVID-19 Public Health Campaign
+        type: string
+      - name: copy_public_health_awareness_creative_for_social_and_print_use
+        label: Copy · Public health awareness creative for social and print use.
+        type: string
+      - name: text_awareness_campaign_design
+        label: Text · Awareness campaign design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: covid_19_public_health_campaign_link
+        label: COVID-19 Public Health Campaign · link
+        type: string
+      - name: covid_19_public_health_campaign_replace_image
+        label: COVID-19 Public Health Campaign · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_moonlight_social_ads
+      label: Portfolio card · Moonlight — Social Ads
+      type: object
+      fields:
+      - name: heading_moonlight_social_ads
+        label: Heading · Moonlight — Social Ads
+        type: string
+      - name: copy_promotional_creative_for_emberline_s_own_comic_moonlight
+        label: Copy · Promotional creative for Emberline’s own comic, Moonlight.
+        type: string
+      - name: text_comic_promotion
+        label: Text · Comic promotion
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: moonlight_social_ads_link
+        label: Moonlight — Social Ads · link
+        type: string
+      - name: moonlight_social_ads_replace_image
+        label: Moonlight — Social Ads · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_netone_monthly_newsletter
+      label: Portfolio card · NetOne Monthly Newsletter
+      type: object
+      fields:
+      - name: heading_netone_monthly_newsletter
+        label: Heading · NetOne Monthly Newsletter
+        type: string
+      - name: copy_editorial_cover_design_for_netone_s_internal_newsletter_c
+        label: Copy · Editorial cover design for NetOne’s internal newsletter. Created
+        type: string
+      - name: text_newsletter_and_document_design
+        label: Text · Newsletter and document design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: netone_monthly_newsletter_link
+        label: NetOne Monthly Newsletter · link
+        type: string
+      - name: netone_monthly_newsletter_replace_image
+        label: NetOne Monthly Newsletter · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_netone_foundation_vehicle_branding
+      label: Portfolio card · NetOne Foundation Vehicle Branding
+      type: object
+      fields:
+      - name: heading_netone_foundation_vehicle_branding
+        label: Heading · NetOne Foundation Vehicle Branding
+        type: string
+      - name: copy_a_branded_vehicle_presentation_for_netone_foundation_crea
+        label: Copy · A branded vehicle presentation for NetOne Foundation. Created by
+        type: string
+      - name: text_vehicle_branding
+        label: Text · Vehicle branding
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: netone_foundation_vehicle_branding_link
+        label: NetOne Foundation Vehicle Branding · link
+        type: string
+      - name: netone_foundation_vehicle_branding_replace_image
+        label: NetOne Foundation Vehicle Branding · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: portfolio_card_netone_group_communications
+      label: Portfolio card · NetOne Group Communications
+      type: object
+      fields:
+      - name: heading_netone_group_communications
+        label: Heading · NetOne Group Communications
+        type: string
+      - name: copy_corporate_and_occasion_based_graphics_created_by_jeremiah
+        label: Copy · Corporate and occasion-based graphics. Created by Jeremiah in his
+        type: string
+      - name: text_corporate_communication_design
+        label: Text · Corporate communication design
+        type: string
+      - name: text_view_project
+        label: Text · View project ↗
+        type: string
+      - name: netone_group_communications_link
+        label: NetOne Group Communications · link
+        type: string
+      - name: netone_group_communications_replace_image
+        label: NetOne Group Communications · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: start_a_project
+      label: Start a project
+      type: object
+      fields:
+      - name: heading_start_a_project
+        label: Heading · Start a project
+        type: string
+      - name: copy_tell_us_what_you_re_building_and_we_ll_get_back_to_you
+        label: Copy · Tell us what you're building and we'll get back to you.
+        type: string
+      - name: copy_260_963_091_467
+        label: Copy · +260 963 091 467
+        type: string
+      - name: whatsapp_us_link
+        label: WhatsApp us · link
+        type: string
+      - name: link_label_whatsapp_us
+        label: Link label · WhatsApp us
+        type: string
+      - name: email_us_link
+        label: Email us · link
+        type: string
+      - name: link_label_email_us
+        label: Link label · Email us
+        type: string
+    - name: stories_built_in_zambia
+      label: Stories Built in Zambia.
+      type: object
+      fields:
+      - name: copy_creative_studio_lusaka_zambia
+        label: Copy · Creative Studio · Lusaka, Zambia
+        type: string
+      - name: heading_stories_built_in_zambia
+        label: Heading · Stories Built in Zambia.
+        type: string
+      - name: copy_emberline_studios_is_a_zambian_creative_studio_producing_
+        label: Copy · Emberline Studios is a Zambian creative studio producing original
+        type: text
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: link_label_services
+        label: Link label · Services
+        type: string
+      - name: link_label_pricing
+        label: Link label · Pricing
+        type: string
+      - name: link_label_work
+        label: Link label · Work
+        type: string
+      - name: link_label_logos
+        label: Link label · Logos
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_in_touch
+        label: Link label · Get in touch
+        type: string
+    - name: featured_release_or_work
+      label: Featured release or work
+      type: object
+      fields:
+      - name: artwork_link
+        label: Artwork · link
+        type: string
+      - name: axis_pro_branded_collateral_mockups_replace_image
+        label: Axis Pro branded collateral mockups · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: axis_pro_branded_collateral_mockups_image_description
+        label: Axis Pro branded collateral mockups · image description
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: whatsapp_link
+        label: WhatsApp · link
+        type: string
+      - name: link_label_whatsapp
+        label: Link label · WhatsApp
+        type: string
+      - name: instagram_link
+        label: Instagram · link
+        type: string
+      - name: link_label_instagram
+        label: Link label · Instagram
+        type: string
+  - name: contact
+    label: Contact
+    type: file
+    path: cms-content/pages/contact.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_get_in_touch
+        label: Copy · Get In Touch
+        type: string
+      - name: heading_let_s_build
+        label: Heading · Let's Build
+        type: string
+      - name: heading_something
+        label: Heading · Something
+        type: string
+      - name: heading_real
+        label: Heading · Real.
+        type: string
+      - name: copy_whether_you_re_an_artist_a_journalist_or_someone_who_want
+        label: Copy · Whether you're an artist, a journalist, or someone who wants a ph
+        type: string
+      - name: heading_reach_us
+        label: Heading · Reach Us
+        type: string
+      - name: heading_email
+        label: Heading · Email
+        type: string
+      - name: heading_instagram
+        label: Heading · Instagram
+        type: string
+      - name: heading_store
+        label: Heading · Store
+        type: string
+      - name: heading_for_artists
+        label: Heading · For Artists
+        type: string
+      - name: copy_emberline_protects_and_distributes_creators_if_you_have_a
+        label: Copy · Emberline protects and distributes creators. If you have a story
+        type: string
+      - name: heading_for_press
+        label: Heading · For Press
+        type: string
+      - name: copy_media_enquiries_interviews_and_review_copies_reach_out_an
+        label: Copy · Media enquiries, interviews, and review copies — reach out and we
+        type: string
+      - name: heading_based_in
+        label: Heading · Based In
+        type: string
+      - name: copy_lusaka_zambia
+        label: Copy · Lusaka, Zambia
+        type: string
+      - name: emberlinestudios929_gmail_com_link
+        label: emberlinestudios929@gmail.com · link
+        type: string
+      - name: link_label_emberlinestudios929_gmail_com
+        label: Link label · emberlinestudios929@gmail.com
+        type: string
+      - name: emberlinestudios_comics_link
+        label: '@emberlinestudios_comics · link'
+        type: string
+      - name: link_label_emberlinestudios_comics
+        label: Link label · @emberlinestudios_comics
+        type: string
+      - name: selar_com_moonlight_digital_link
+        label: selar.com — Moonlight Digital · link
+        type: string
+      - name: link_label_selar_com_moonlight_digital
+        label: Link label · selar.com — Moonlight Digital
+        type: string
+    - name: contact_form_labels
+      label: Contact form labels
+      type: object
+      fields:
+      - name: text_name
+        label: Text · Name
+        type: string
+      - name: text_email
+        label: Text · Email
+        type: string
+      - name: text_reason_for_contact
+        label: Text · Reason for Contact
+        type: string
+      - name: text_i_m_an_artist_i_want_to_work_with_emberline
+        label: Text · I'm an artist — I want to work with Emberline
+        type: string
+      - name: text_press_media_enquiry
+        label: Text · Press / Media enquiry
+        type: string
+      - name: text_i_want_a_print_copy_of_moonlight
+        label: Text · I want a print copy of Moonlight
+        type: string
+      - name: text_general_enquiry
+        label: Text · General enquiry
+        type: string
+      - name: text_subject
+        label: Text · Subject
+        type: string
+      - name: text_message
+        label: Text · Message
+        type: string
+    - name: contact_form_confirmation
+      label: Contact form confirmation
+      type: object
+      fields:
+      - name: heading_message_sent
+        label: Heading · Message Sent 🔥
+        type: string
+      - name: copy_we_ll_get_back_to_you_within_48_hours
+        label: Copy · We'll get back to you within 48 hours.
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: text_2026_emberline_studios_limited_all_rights_reserved
+        label: Text · © 2026 Emberline Studios Limited. All rights reserved.
+        type: string
+      - name: text_registered_in_zambia
+        label: Text · Registered in Zambia
+        type: string
+      - name: whatsapp_link
+        label: WhatsApp · link
+        type: string
+      - name: link_label_whatsapp
+        label: Link label · WhatsApp
+        type: string
+      - name: instagram_link
+        label: Instagram · link
+        type: string
+      - name: link_label_instagram
+        label: Link label · Instagram
+        type: string
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: artwork_link
+        label: Artwork · link
+        type: string
+      - name: link_label_projects
+        label: Link label · Projects
+        type: string
+      - name: link_label_about
+        label: Link label · About
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_moonlight
+        label: Link label · Get Moonlight
+        type: string
+      - name: home_link
+        label: Home · link
+        type: string
+      - name: link_label_home
+        label: Link label · Home
+        type: string
+      - name: link_label_projects_2
+        label: Link label · Projects
+        type: string
+      - name: link_label_store_2
+        label: Link label · Store
+        type: string
+      - name: link_label_contact_2
+        label: Link label · Contact
+        type: string
+  - name: escaping-lusaka-page
+    label: Escaping Lusaka · Page copy
+    type: file
+    path: cms-content/pages/escaping-lusaka.json
+    operations: false
+    fields:
+    - name: hero
+      label: Hero
+      type: object
+      fields:
+      - name: copy_comic_one_shot_of_gods_and_of_monsters_universe
+        label: Copy · Comic · One Shot · Of Gods and Of Monsters Universe
+        type: string
+      - name: heading_escaping
+        label: Heading · Escaping
+        type: string
+      - name: heading_lusaka
+        label: Heading · Lusaka
+        type: string
+      - name: copy_an_ancient_zambian_deity_rises_two_people_stand_between_w
+        label: Copy · An ancient Zambian deity rises. Two people stand between worlds.
+        type: string
+    - name: project_details
+      label: Project details
+      type: object
+      fields:
+      - name: text_type
+        label: Text · Type
+        type: string
+      - name: text_one_shot_comic
+        label: Text · One Shot Comic
+        type: string
+      - name: text_style
+        label: Text · Style
+        type: string
+      - name: text_black_white_manga
+        label: Text · Black & White Manga
+        type: string
+      - name: text_status
+        label: Text · Status
+        type: string
+      - name: text_universe
+        label: Text · Universe
+        type: string
+      - name: text_of_gods_monsters
+        label: Text · Of Gods & Monsters
+        type: string
+      - name: text_creator
+        label: Text · Creator
+        type: string
+      - name: text_jeremiah_chiedza
+        label: Text · Jeremiah Chiedza
+        type: string
+    - name: the_story
+      label: The Story
+      type: object
+      fields:
+      - name: copy_the_story
+        label: Copy · The Story
+        type: string
+      - name: heading_the_chikishikishi_has_come_to_take_back_what_is_his
+        label: Heading · The Chikishikishi Has Come to Take Back What Is His.
+        type: string
+      - name: copy_escaping_lusaka_is_a_black_and_white_manga_style_one_shot
+        label: Copy · Escaping Lusaka is a black and white manga-style one shot with a
+        type: text
+      - name: copy_production_notes
+        label: Copy · Production Notes
+        type: string
+      - name: copy_script
+        label: Copy · Script
+        type: string
+      - name: copy_complete
+        label: Copy · Complete
+        type: string
+      - name: copy_distribution
+        label: Copy · Distribution
+        type: string
+      - name: copy_bookworld_zambia_digiprint_gumroad_flutterwave
+        label: Copy · Bookworld Zambia · Digiprint · Gumroad · Flutterwave
+        type: string
+      - name: copy_format
+        label: Copy · Format
+        type: string
+      - name: copy_a5_perfect_bound_colour_cover_b_w_interior
+        label: Copy · A5 Perfect Bound · Colour Cover · B&W Interior
+        type: string
+    - name: the_characters
+      label: The Characters
+      type: object
+      fields:
+      - name: copy_the_characters
+        label: Copy · The Characters
+        type: string
+      - name: heading_two_people_one_city_one_god
+        label: Heading · Two People. One City. One God.
+        type: string
+    - name: character_or_segment_maya
+      label: Character or segment · Maya
+      type: object
+      fields:
+      - name: copy_journalist
+        label: Copy · Journalist
+        type: string
+      - name: heading_maya
+        label: Heading · Maya
+        type: string
+      - name: copy_she_s_been_chasing_stories_her_whole_career_she_never_exp
+        label: Copy · She's been chasing stories her whole career. She never expected a
+        type: text
+    - name: character_or_segment_chola
+      label: Character or segment · Chola
+      type: object
+      fields:
+      - name: copy_ex_engineer
+        label: Copy · Ex-Engineer
+        type: string
+      - name: heading_chola
+        label: Heading · Chola
+        type: string
+      - name: copy_he_left_his_career_for_reasons_he_doesn_t_talk_about_now_
+        label: Copy · He left his career for reasons he doesn't talk about. Now those r
+        type: text
+    - name: character_or_segment_the_chikishikishi
+      label: Character or segment · The Chikishikishi
+      type: object
+      fields:
+      - name: copy_the_deity
+        label: Copy · The Deity
+        type: string
+      - name: heading_the_chikishikishi
+        label: Heading · The Chikishikishi
+        type: string
+      - name: copy_ancient_patient_angry_the_chikishikishi_is_not_a_villain_
+        label: Copy · Ancient. Patient. Angry. The Chikishikishi is not a villain — it
+        type: text
+    - name: the_universe
+      label: The Universe
+      type: object
+      fields:
+      - name: copy_the_universe
+        label: Copy · The Universe
+        type: string
+      - name: heading_of_gods_monsters
+        label: Heading · Of Gods & Monsters
+        type: string
+      - name: copy_escaping_lusaka_is_the_entry_point_into_a_larger_universe
+        label: Copy · Escaping Lusaka is the entry point into a larger universe of stan
+        type: text
+      - name: copy_episodes_are_either_of_gods_or_of_monsters_two_sides_of_t
+        label: Copy · Episodes are either "of gods" or "of monsters" — two sides of the
+        type: text
+      - name: copy_standout_upcoming_episodes_include_he_who_has_no_name_and
+        label: Copy · Standout upcoming episodes include He Who Has No Name and Of Mons
+        type: string
+      - name: copy_the_of_gods_and_of_monsters_universe_african_stories_for_
+        label: Copy · The Of Gods and Of Monsters universe — African stories for the wo
+        type: string
+      - name: emberline_studios_characters_replace_image
+        label: Emberline Studios characters · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: emberline_studios_characters_image_description
+        label: Emberline Studios characters · image description
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: copy_coming_soon
+        label: Copy · Coming Soon
+        type: string
+      - name: heading_follow_the
+        label: Heading · Follow the
+        type: string
+      - name: heading_journey
+        label: Heading · Journey.
+        type: string
+      - name: copy_behind_the_scenes_on_instagram_every_page_every_hour
+        label: Copy · Behind the scenes on Instagram. Every page. Every hour.
+        type: string
+      - name: follow_on_instagram_link
+        label: Follow on Instagram · link
+        type: string
+      - name: link_label_follow_on_instagram
+        label: Link label · Follow on Instagram
+        type: string
+      - name: get_notified_link
+        label: Get Notified · link
+        type: string
+      - name: link_label_get_notified
+        label: Link label · Get Notified
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: text_2026_emberline_studios_limited_all_rights_reserved
+        label: Text · © 2026 Emberline Studios Limited. All rights reserved.
+        type: string
+      - name: text_registered_in_zambia
+        label: Text · Registered in Zambia
+        type: string
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: artwork_link
+        label: Artwork · link
+        type: string
+      - name: link_label_projects
+        label: Link label · Projects
+        type: string
+      - name: link_label_about
+        label: Link label · About
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_moonlight
+        label: Link label · Get Moonlight
+        type: string
+      - name: home_link
+        label: Home · link
+        type: string
+      - name: link_label_home
+        label: Link label · Home
+        type: string
+      - name: link_label_projects_2
+        label: Link label · Projects
+        type: string
+      - name: link_label_contact_2
+        label: Link label · Contact
+        type: string
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: link_label_back_to_projects
+        label: Link label · ← Back to Projects
+        type: string
+  - name: moonlight
+    label: Moonlight
+    type: file
+    path: cms-content/pages/moonlight.json
+    operations: false
+    fields:
+    - name: hero
+      label: Hero
+      type: object
+      fields:
+      - name: copy_comic_series_issue_1_3_available
+        label: Copy · Comic Series · Issue 1–3 Available
+        type: string
+      - name: heading_m
+        label: Heading · M
+        type: string
+      - name: heading_onlight
+        label: Heading · onlight
+        type: string
+      - name: heading_o
+        label: Heading · o
+        type: string
+      - name: copy_a_dark_future_a_broken_system_four_survivors_and_one_dead
+        label: Copy · A dark future. A broken system. Four survivors and one deadly wor
+        type: string
+      - name: hero_artwork_replace_image
+        label: Hero artwork · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_details
+      label: Project details
+      type: object
+      fields:
+      - name: text_type
+        label: Text · Type
+        type: string
+      - name: text_comic_series
+        label: Text · Comic Series
+        type: string
+      - name: text_issues
+        label: Text · Issues
+        type: string
+      - name: text_1_3_complete
+        label: Text · 1–3 Complete
+        type: string
+      - name: text_format
+        label: Text · Format
+        type: string
+      - name: text_print_digital
+        label: Text · Print + Digital
+        type: string
+      - name: text_status
+        label: Text · Status
+        type: string
+      - name: text_available_now
+        label: Text · Available Now
+        type: string
+      - name: text_publisher
+        label: Text · Publisher
+        type: string
+      - name: text_emberline_studios
+        label: Text · Emberline Studios
+        type: string
+      - name: text_creator
+        label: Text · Creator
+        type: string
+      - name: text_jeremiah_chiedza
+        label: Text · Jeremiah Chiedza
+        type: string
+    - name: the_story
+      label: The Story
+      type: object
+      fields:
+      - name: copy_the_story
+        label: Copy · The Story
+        type: string
+      - name: heading_a_world_that_ended_something_worse_moved_in
+        label: Heading · A World That Ended. Something Worse Moved In.
+        type: string
+      - name: copy_moonlight_is_a_post_apocalyptic_comic_series_set_in_a_sha
+        label: Copy · Moonlight is a post-apocalyptic comic series set in a shattered w
+        type: text
+      - name: copy_deadly_monsters_dark_secrets_unlikely_allies_the_starter_
+        label: Copy · Deadly monsters. Dark secrets. Unlikely allies. The Starter Pack
+        type: text
+      - name: copy_this_is_not_a_story_about_heroes_it_s_a_story_about_peopl
+        label: Copy · This is not a story about heroes. It's a story about people who r
+        type: string
+      - name: copy_moonlight_starter_pack_issue_1_3_story_and_art_by_jeremia
+        label: Copy · Moonlight Starter Pack — Issue 1–3. Story and Art by Jeremiah Chi
+        type: string
+      - name: moonlight_starter_pack_cover_replace_image
+        label: Moonlight Starter Pack Cover · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: moonlight_starter_pack_cover_image_description
+        label: Moonlight Starter Pack Cover · image description
+        type: string
+    - name: meet_the_team
+      label: Meet the Team
+      type: object
+      fields:
+      - name: copy_meet_the_team
+        label: Copy · Meet the Team
+        type: string
+      - name: heading_four_survivors_one_deadly_world
+        label: Heading · Four Survivors. One Deadly World.
+        type: string
+    - name: character_or_segment_takeo
+      label: Character or segment · Takeo
+      type: object
+      fields:
+      - name: copy_lead
+        label: Copy · Lead
+        type: string
+      - name: heading_takeo
+        label: Heading · Takeo
+        type: string
+      - name: copy_hardened_focused_and_carrying_more_than_a_sword_takeo_mov
+        label: Copy · Hardened, focused, and carrying more than a sword. Takeo moves li
+        type: string
+    - name: character_or_segment_luna
+      label: Character or segment · Luna
+      type: object
+      fields:
+      - name: copy_fighter
+        label: Copy · Fighter
+        type: string
+      - name: heading_luna
+        label: Heading · Luna
+        type: string
+      - name: copy_sharp_tongued_and_sharper_in_a_fight_luna_doesn_t_trust_e
+        label: Copy · Sharp-tongued and sharper in a fight. Luna doesn't trust easily
+        type: string
+    - name: character_or_segment_emi
+      label: Character or segment · Emi
+      type: object
+      fields:
+      - name: copy_the_quiet_one
+        label: Copy · The Quiet One
+        type: string
+      - name: heading_emi
+        label: Heading · Emi
+        type: string
+      - name: copy_she_watches_more_than_she_speaks_when_she_does_speak_ever
+        label: Copy · She watches more than she speaks. When she does speak, everyone l
+        type: string
+    - name: character_or_segment_jonas
+      label: Character or segment · Jonas
+      type: object
+      fields:
+      - name: copy_wildcard
+        label: Copy · Wildcard
+        type: string
+      - name: heading_jonas
+        label: Heading · Jonas
+        type: string
+      - name: copy_nobody_s_sure_whose_side_jonas_is_really_on_including_jon
+        label: Copy · Nobody's sure whose side Jonas is really on — including Jonas.
+        type: string
+    - name: the_collection
+      label: The Collection
+      type: object
+      fields:
+      - name: copy_issue_1_3_read_the_opening_arc_in_print_or_digital
+        label: Copy · Issue 1–3 — Read the opening arc in print or digital.
+        type: string
+      - name: copy_the_collection
+        label: Copy · The Collection
+        type: string
+      - name: heading_3_issues_1_epic_beginning
+        label: Heading · 3 Issues. 1 Epic Beginning.
+        type: string
+      - name: copy_the_starter_pack_is_the_complete_introductory_arc_the_wor
+        label: Copy · The Starter Pack is the complete introductory arc — the world, th
+        type: text
+      - name: copy_available_in_print_for_collectors_and_digital_for_instant
+        label: Copy · Available in print for collectors and digital for instant access
+        type: string
+      - name: buy_digital_link
+        label: Buy Digital · link
+        type: string
+      - name: link_label_buy_digital
+        label: Link label · Buy Digital
+        type: string
+      - name: get_print_copy_link
+        label: Get Print Copy · link
+        type: string
+      - name: link_label_get_print_copy
+        label: Link label · Get Print Copy
+        type: string
+      - name: moonlight_cinematic_spread_replace_image
+        label: Moonlight cinematic spread · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: moonlight_cinematic_spread_image_description
+        label: Moonlight cinematic spread · image description
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: copy_available_now
+        label: Copy · Available Now
+        type: string
+      - name: heading_read
+        label: Heading · Read
+        type: string
+      - name: heading_today
+        label: Heading · Today.
+        type: string
+      - name: heading_moonlight
+        label: Heading · Moonlight
+        type: string
+      - name: buy_digital_selar_link
+        label: Buy Digital — Selar · link
+        type: string
+      - name: link_label_buy_digital_selar
+        label: Link label · Buy Digital — Selar
+        type: string
+      - name: order_print_link
+        label: Order Print · link
+        type: string
+      - name: link_label_order_print
+        label: Link label · Order Print
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: text_2026_emberline_studios_limited_all_rights_reserved
+        label: Text · © 2026 Emberline Studios Limited. All rights reserved.
+        type: string
+      - name: text_registered_in_zambia
+        label: Text · Registered in Zambia
+        type: string
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: artwork_link
+        label: Artwork · link
+        type: string
+      - name: link_label_projects
+        label: Link label · Projects
+        type: string
+      - name: link_label_about
+        label: Link label · About
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_moonlight
+        label: Link label · Get Moonlight
+        type: string
+      - name: home_link
+        label: Home · link
+        type: string
+      - name: link_label_home
+        label: Link label · Home
+        type: string
+      - name: link_label_projects_2
+        label: Link label · Projects
+        type: string
+      - name: link_label_store_2
+        label: Link label · Store
+        type: string
+      - name: link_label_contact_2
+        label: Link label · Contact
+        type: string
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: link_label_back_to_projects
+        label: Link label · ← Back to Projects
+        type: string
+  - name: great-expectations
+    label: Great Expectations
+    type: file
+    path: cms-content/pages/great-expectations.json
+    operations: false
+    fields:
+    - name: hero
+      label: Hero
+      type: object
+      fields:
+      - name: copy_short_film_15_minutes_3_acts
+        label: Copy · Short Film · 15 Minutes · 3 Acts
+        type: string
+      - name: heading_great
+        label: Heading · Great
+        type: string
+      - name: heading_expectations
+        label: Heading · Expectations
+        type: string
+      - name: copy_a_musician_drowning_in_the_rat_race_a_film_about_what_it_
+        label: Copy · A musician drowning in the rat race. A film about what it costs t
+        type: string
+      - name: hero_artwork_replace_image
+        label: Hero artwork · replace image
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+    - name: project_details
+      label: Project details
+      type: object
+      fields:
+      - name: text_type
+        label: Text · Type
+        type: string
+      - name: text_short_film
+        label: Text · Short Film
+        type: string
+      - name: text_runtime
+        label: Text · Runtime
+        type: string
+      - name: text_15_minutes
+        label: Text · 15 Minutes
+        type: string
+      - name: text_format
+        label: Text · Format
+        type: string
+      - name: text_iphone_12_pro_max
+        label: Text · iPhone 12 Pro Max
+        type: string
+      - name: text_status
+        label: Text · Status
+        type: string
+      - name: text_in_production
+        label: Text · In Production
+        type: string
+      - name: text_director
+        label: Text · Director
+        type: string
+      - name: text_jeremiah_chiedza
+        label: Text · Jeremiah Chiedza
+        type: string
+      - name: text_lead
+        label: Text · Lead
+        type: string
+      - name: text_jeremiah_chiedza_as_mukuka
+        label: Text · Jeremiah Chiedza as Mukuka
+        type: string
+    - name: the_story
+      label: The Story
+      type: object
+      fields:
+      - name: copy_the_story
+        label: Copy · The Story
+        type: string
+      - name: heading_he_had_a_dream_then_he_got_a_job
+        label: Heading · He Had a Dream. Then He Got a Job.
+        type: string
+      - name: copy_mukuka_was_a_musician_then_life_got_in_the_way_bills_resp
+        label: Copy · Mukuka was a musician. Then life got in the way — bills, responsi
+        type: text
+      - name: copy_great_expectations_is_a_15_minute_short_film_in_three_act
+        label: Copy · Great Expectations is a 15-minute short film in three acts, explo
+        type: text
+      - name: copy_the_film_features_two_original_songs_written_for_the_proj
+        label: 'Copy · The film features two original songs written for the project: Sti'
+        type: string
+      - name: copy_production_notes
+        label: Copy · Production Notes
+        type: string
+      - name: copy_script
+        label: Copy · Script
+        type: string
+      - name: copy_acts_1_2_complete_act_3_nearly_done
+        label: Copy · Acts 1 & 2 complete · Act 3 nearly done
+        type: string
+      - name: copy_camera
+        label: Copy · Camera
+        type: string
+      - name: copy_iphone_12_pro_max
+        label: Copy · iPhone 12 Pro Max
+        type: string
+      - name: copy_crew
+        label: Copy · Crew
+        type: string
+      - name: copy_director_writer_lead_jeremiah_chiedza
+        label: Copy · Director / Writer / Lead — Jeremiah Chiedza
+        type: string
+      - name: copy_camera_cousin
+        label: Copy · Camera — Cousin
+        type: string
+      - name: copy_original_songs
+        label: Copy · Original Songs
+        type: string
+      - name: copy_still_me_burn
+        label: Copy · Still Me · Burn
+        type: string
+      - name: copy_festival_targets
+        label: Copy · Festival Targets
+        type: string
+      - name: copy_zafft_afriff_durban_iff
+        label: Copy · ZAFFT · AFRIFF · Durban IFF
+        type: string
+      - name: copy_clermont_ferrand_sundance_shorts
+        label: Copy · Clermont-Ferrand · Sundance Shorts
+        type: string
+    - name: structure
+      label: Structure
+      type: object
+      fields:
+      - name: copy_structure
+        label: Copy · Structure
+        type: string
+      - name: heading_three_acts_five_minutes_each
+        label: Heading · Three Acts. Five Minutes Each.
+        type: string
+    - name: character_or_segment_the_grind
+      label: Character or segment · The Grind
+      type: object
+      fields:
+      - name: copy_act_one
+        label: Copy · Act One
+        type: string
+      - name: heading_the_grind
+        label: Heading · The Grind
+        type: string
+      - name: copy_we_meet_mukuka_where_the_dream_used_to_be_the_music_is_go
+        label: Copy · We meet Mukuka where the dream used to be. The music is gone. The
+        type: text
+    - name: character_or_segment_the_crack
+      label: Character or segment · The Crack
+      type: object
+      fields:
+      - name: copy_act_two
+        label: Copy · Act Two
+        type: string
+      - name: heading_the_crack
+        label: Heading · The Crack
+        type: string
+      - name: copy_something_breaks_through_a_moment_a_sound_a_memory_someth
+        label: Copy · Something breaks through. A moment, a sound, a memory — something
+        type: text
+    - name: character_or_segment_the_return
+      label: Character or segment · The Return
+      type: object
+      fields:
+      - name: copy_act_three
+        label: Copy · Act Three
+        type: string
+      - name: heading_the_return
+        label: Heading · The Return
+        type: string
+      - name: copy_not_a_fairy_tale_ending_a_real_one_mukuka_has_to_decide_w
+        label: Copy · Not a fairy tale ending. A real one. Mukuka has to decide what he
+        type: text
+    - name: character_or_segment_mukuka
+      label: Character or segment · Mukuka
+      type: object
+      fields:
+      - name: copy_the_lead
+        label: Copy · The Lead
+        type: string
+      - name: heading_mukuka
+        label: Heading · Mukuka
+        type: string
+      - name: copy_played_by_jeremiah_chiedza_a_musician_who_traded_his_pass
+        label: Copy · Played by Jeremiah Chiedza. A musician who traded his passion for
+        type: text
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: copy_follow_the_production
+        label: Copy · Follow the Production
+        type: string
+      - name: heading_behind_the
+        label: Heading · Behind the
+        type: string
+      - name: heading_scenes
+        label: Heading · Scenes.
+        type: string
+      - name: copy_production_updates_on_instagram_as_we_shoot
+        label: Copy · Production updates on Instagram as we shoot.
+        type: string
+      - name: follow_on_instagram_link
+        label: Follow on Instagram · link
+        type: string
+      - name: link_label_follow_on_instagram
+        label: Link label · Follow on Instagram
+        type: string
+      - name: press_enquiries_link
+        label: Press Enquiries · link
+        type: string
+      - name: link_label_press_enquiries
+        label: Link label · Press Enquiries
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: text_2026_emberline_studios_limited_all_rights_reserved
+        label: Text · © 2026 Emberline Studios Limited. All rights reserved.
+        type: string
+      - name: text_registered_in_zambia
+        label: Text · Registered in Zambia
+        type: string
+    - name: navigation_links
+      label: Navigation links
+      type: object
+      fields:
+      - name: link_label_emberline
+        label: Link label · ← Emberline
+        type: string
+      - name: artwork_link
+        label: Artwork · link
+        type: string
+      - name: link_label_projects
+        label: Link label · Projects
+        type: string
+      - name: link_label_about
+        label: Link label · About
+        type: string
+      - name: link_label_store
+        label: Link label · Store
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+      - name: link_label_get_moonlight
+        label: Link label · Get Moonlight
+        type: string
+      - name: home_link
+        label: Home · link
+        type: string
+      - name: link_label_home
+        label: Link label · Home
+        type: string
+      - name: link_label_projects_2
+        label: Link label · Projects
+        type: string
+      - name: link_label_contact_2
+        label: Link label · Contact
+        type: string
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: link_label_back_to_projects
+        label: Link label · ← Back to Projects
+        type: string
+- name: portfolio-case-studies
+  label: Portfolio case studies
+  type: group
+  items:
+  - name: work-axis-pro
+    label: Axis Pro Services
+    type: file
+    path: cms-content/pages/work-axis-pro.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_emberline_client_project
+        label: Copy · Emberline client project
+        type: string
+      - name: heading_axis_pro_services
+        label: Heading · Axis Pro Services
+        type: string
+      - name: copy_a_coordinated_visual_identity_company_profile_and_branded
+        label: Copy · A coordinated visual identity, company profile and branded collat
+        type: string
+      - name: copy_company_profile_identity_and_collateral
+        label: Copy · Company profile, identity and collateral
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_company_profile_cover
+      label: Gallery · Company profile cover
+      type: object
+      fields:
+      - name: text_company_profile_cover
+        label: Text · Company profile cover
+        type: string
+      - name: axis_pro_services_company_profile_cover_replace_image
+        label: 'Axis Pro Services: Company profile cover · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: axis_pro_services_company_profile_cover_image_description
+        label: 'Axis Pro Services: Company profile cover · image description'
+        type: string
+    - name: gallery_logo_variations_and_colour_palette
+      label: Gallery · Logo variations and colour palette
+      type: object
+      fields:
+      - name: text_logo_variations_and_colour_palette
+        label: Text · Logo variations and colour palette
+        type: string
+      - name: axis_pro_services_logo_variations_and_colour_palette_replace_i
+        label: 'Axis Pro Services: Logo variations and colour palette · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: axis_pro_services_logo_variations_and_colour_palette_image_des
+        label: 'Axis Pro Services: Logo variations and colour palette · image description'
+        type: string
+    - name: gallery_branded_collateral_mockups
+      label: Gallery · Branded collateral mockups
+      type: object
+      fields:
+      - name: text_branded_collateral_mockups
+        label: Text · Branded collateral mockups
+        type: string
+      - name: axis_pro_services_branded_collateral_mockups_replace_image
+        label: 'Axis Pro Services: Branded collateral mockups · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: axis_pro_services_branded_collateral_mockups_image_description
+        label: 'Axis Pro Services: Branded collateral mockups · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-covid-awareness
+    label: COVID-19 Public Health Campaign
+    type: file
+    path: cms-content/pages/work-covid-awareness.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_covid_19_public_health_campaign
+        label: Heading · COVID-19 Public Health Campaign
+        type: string
+      - name: copy_public_health_awareness_creative_for_social_and_print_use
+        label: Copy · Public health awareness creative for social and print use.
+        type: string
+      - name: copy_awareness_campaign_design
+        label: Copy · Awareness campaign design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_covid_19_awareness_graphic
+      label: Gallery · COVID-19 awareness graphic
+      type: object
+      fields:
+      - name: text_covid_19_awareness_graphic
+        label: Text · COVID-19 awareness graphic
+        type: string
+      - name: covid_19_public_health_campaign_covid_19_awareness_graphic_rep
+        label: 'COVID-19 Public Health Campaign: COVID-19 awareness graphic · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: covid_19_public_health_campaign_covid_19_awareness_graphic_ima
+        label: 'COVID-19 Public Health Campaign: COVID-19 awareness graphic · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-crispy-fresh
+    label: Crispy Fresh Foods & Smokes
+    type: file
+    path: cms-content/pages/work-crispy-fresh.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_crispy_fresh_foods_smokes
+        label: Heading · Crispy Fresh Foods & Smokes
+        type: string
+      - name: copy_food_led_promotional_design_for_a_fast_food_brand
+        label: Copy · Food-led promotional design for a fast-food brand.
+        type: string
+      - name: copy_print_design
+        label: Copy · Print design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_crispy_fresh_promotional_design
+      label: Gallery · Crispy Fresh promotional design
+      type: object
+      fields:
+      - name: text_crispy_fresh_promotional_design
+        label: Text · Crispy Fresh promotional design
+        type: string
+      - name: crispy_fresh_foods_smokes_crispy_fresh_promotional_design_repl
+        label: 'Crispy Fresh Foods & Smokes: Crispy Fresh promotional design · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: crispy_fresh_foods_smokes_crispy_fresh_promotional_design_imag
+        label: 'Crispy Fresh Foods & Smokes: Crispy Fresh promotional design · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-euannas-pride
+    label: Euanna’s Pride
+    type: file
+    path: cms-content/pages/work-euannas-pride.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_logo_design_portfolio
+        label: Copy · Logo design portfolio
+        type: string
+      - name: heading_euanna_s_pride
+        label: Heading · Euanna’s Pride
+        type: string
+      - name: copy_a_logo_combining_lettering_with_a_butterfly_motif
+        label: Copy · A logo combining lettering with a butterfly motif.
+        type: string
+      - name: copy_logo_and_brand_identity
+        label: Copy · Logo and brand identity
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_euanna_s_pride_logo
+      label: Gallery · Euanna’s Pride logo
+      type: object
+      fields:
+      - name: text_euanna_s_pride_logo
+        label: Text · Euanna’s Pride logo
+        type: string
+      - name: euanna_s_pride_euanna_s_pride_logo_replace_image
+        label: 'Euanna’s Pride: Euanna’s Pride logo · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: euanna_s_pride_euanna_s_pride_logo_image_description
+        label: 'Euanna’s Pride: Euanna’s Pride logo · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-glam-dynasty
+    label: Glam Dynasty
+    type: file
+    path: cms-content/pages/work-glam-dynasty.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_logo_design_portfolio
+        label: Copy · Logo design portfolio
+        type: string
+      - name: heading_glam_dynasty
+        label: Heading · Glam Dynasty
+        type: string
+      - name: copy_a_logo_for_a_beauty_and_fashion_retail_brand
+        label: Copy · A logo for a beauty and fashion retail brand.
+        type: string
+      - name: copy_logo_design
+        label: Copy · Logo design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_glam_dynasty_logo
+      label: Gallery · Glam Dynasty logo
+      type: object
+      fields:
+      - name: text_glam_dynasty_logo
+        label: Text · Glam Dynasty logo
+        type: string
+      - name: glam_dynasty_glam_dynasty_logo_replace_image
+        label: 'Glam Dynasty: Glam Dynasty logo · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: glam_dynasty_glam_dynasty_logo_image_description
+        label: 'Glam Dynasty: Glam Dynasty logo · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-line-linary
+    label: Line Linary
+    type: file
+    path: cms-content/pages/work-line-linary.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_logo_design_portfolio
+        label: Copy · Logo design portfolio
+        type: string
+      - name: heading_line_linary
+        label: Heading · Line Linary
+        type: string
+      - name: copy_a_visual_identity_centred_on_a_monogram
+        label: Copy · A visual identity centred on a monogram.
+        type: string
+      - name: copy_logo_design
+        label: Copy · Logo design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_line_linary_monogram
+      label: Gallery · Line Linary monogram
+      type: object
+      fields:
+      - name: text_line_linary_monogram
+        label: Text · Line Linary monogram
+        type: string
+      - name: line_linary_line_linary_monogram_replace_image
+        label: 'Line Linary: Line Linary monogram · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: line_linary_line_linary_monogram_image_description
+        label: 'Line Linary: Line Linary monogram · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-lsk-clothing
+    label: LSK Clothing
+    type: file
+    path: cms-content/pages/work-lsk-clothing.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_logo_design_portfolio
+        label: Copy · Logo design portfolio
+        type: string
+      - name: heading_lsk_clothing
+        label: Heading · LSK Clothing
+        type: string
+      - name: copy_a_logo_and_visual_identity_for_a_lusaka_rooted_clothing_l
+        label: Copy · A logo and visual identity for a Lusaka-rooted clothing label.
+        type: string
+      - name: copy_logo_and_brand_identity
+        label: Copy · Logo and brand identity
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_lsk_clothing_logo
+      label: Gallery · LSK Clothing logo
+      type: object
+      fields:
+      - name: text_lsk_clothing_logo
+        label: Text · LSK Clothing logo
+        type: string
+      - name: lsk_clothing_lsk_clothing_logo_replace_image
+        label: 'LSK Clothing: LSK Clothing logo · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: lsk_clothing_lsk_clothing_logo_image_description
+        label: 'LSK Clothing: LSK Clothing logo · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-mba-loans
+    label: MBA Collateral Loans
+    type: file
+    path: cms-content/pages/work-mba-loans.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_mba_collateral_loans
+        label: Heading · MBA Collateral Loans
+        type: string
+      - name: copy_a_service_promotion_designed_for_print_and_digital_use
+        label: Copy · A service promotion designed for print and digital use.
+        type: string
+      - name: copy_flyer_design
+        label: Copy · Flyer design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_collateral_loans_flyer
+      label: Gallery · Collateral loans flyer
+      type: object
+      fields:
+      - name: text_collateral_loans_flyer
+        label: Text · Collateral loans flyer
+        type: string
+      - name: mba_collateral_loans_collateral_loans_flyer_replace_image
+        label: 'MBA Collateral Loans: Collateral loans flyer · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: mba_collateral_loans_collateral_loans_flyer_image_description
+        label: 'MBA Collateral Loans: Collateral loans flyer · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-moonlight-promotion
+    label: Moonlight — Social Ads
+    type: file
+    path: cms-content/pages/work-moonlight-promotion.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_emberline_original_ip
+        label: Copy · Emberline original IP
+        type: string
+      - name: heading_moonlight_social_ads
+        label: Heading · Moonlight — Social Ads
+        type: string
+      - name: copy_promotional_creative_for_emberline_s_own_comic_moonlight
+        label: Copy · Promotional creative for Emberline’s own comic, Moonlight.
+        type: string
+      - name: copy_comic_promotion
+        label: Copy · Comic promotion
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_moonlight_reading_promotion
+      label: Gallery · Moonlight reading promotion
+      type: object
+      fields:
+      - name: text_moonlight_reading_promotion
+        label: Text · Moonlight reading promotion
+        type: string
+      - name: moonlight_social_ads_moonlight_reading_promotion_replace_image
+        label: 'Moonlight — Social Ads: Moonlight reading promotion · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: moonlight_social_ads_moonlight_reading_promotion_image_descrip
+        label: 'Moonlight — Social Ads: Moonlight reading promotion · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-muvi-decoder
+    label: Muvi Satellite Decoder Campaign
+    type: file
+    path: cms-content/pages/work-muvi-decoder.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_muvi_satellite_decoder_campaign
+        label: Heading · Muvi Satellite Decoder Campaign
+        type: string
+      - name: copy_promotional_creative_for_a_satellite_decoder_campaign
+        label: Copy · Promotional creative for a satellite decoder campaign.
+        type: string
+      - name: copy_print_and_campaign_design
+        label: Copy · Print and campaign design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_decoder_promotional_creative
+      label: Gallery · Decoder promotional creative
+      type: object
+      fields:
+      - name: text_decoder_promotional_creative
+        label: Text · Decoder promotional creative
+        type: string
+      - name: muvi_satellite_decoder_campaign_decoder_promotional_creative_r
+        label: 'Muvi Satellite Decoder Campaign: Decoder promotional creative · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: muvi_satellite_decoder_campaign_decoder_promotional_creative_i
+        label: 'Muvi Satellite Decoder Campaign: Decoder promotional creative · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-netone-foundation
+    label: NetOne Foundation Vehicle Branding
+    type: file
+    path: cms-content/pages/work-netone-foundation.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_in_house_work_at_netone
+        label: Copy · In-house work at NetOne
+        type: string
+      - name: heading_netone_foundation_vehicle_branding
+        label: Heading · NetOne Foundation Vehicle Branding
+        type: string
+      - name: copy_a_branded_vehicle_presentation_for_netone_foundation_crea
+        label: Copy · A branded vehicle presentation for NetOne Foundation. Created by
+        type: string
+      - name: copy_vehicle_branding
+        label: Copy · Vehicle branding
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_netone_foundation_vehicle_branding_mockup
+      label: Gallery · NetOne Foundation vehicle branding mockup
+      type: object
+      fields:
+      - name: text_netone_foundation_vehicle_branding_mockup
+        label: Text · NetOne Foundation vehicle branding mockup
+        type: string
+      - name: netone_foundation_vehicle_branding_netone_foundation_vehicle_b
+        label: 'NetOne Foundation Vehicle Branding: NetOne Foundation vehicle bra · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: netone_foundation_vehicle_branding_netone_foundation_vehicle_b_2
+        label: 'NetOne Foundation Vehicle Branding: NetOne Foundation vehicle bra · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-netone-group
+    label: NetOne Group Communications
+    type: file
+    path: cms-content/pages/work-netone-group.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_in_house_work_at_netone
+        label: Copy · In-house work at NetOne
+        type: string
+      - name: heading_netone_group_communications
+        label: Heading · NetOne Group Communications
+        type: string
+      - name: copy_corporate_and_occasion_based_graphics_created_by_jeremiah
+        label: Copy · Corporate and occasion-based graphics. Created by Jeremiah in his
+        type: string
+      - name: copy_corporate_communication_design
+        label: Copy · Corporate communication design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_netone_group_introduction_graphic
+      label: Gallery · NetOne Group introduction graphic
+      type: object
+      fields:
+      - name: text_netone_group_introduction_graphic
+        label: Text · NetOne Group introduction graphic
+        type: string
+      - name: netone_group_communications_netone_group_introduction_graphic_
+        label: 'NetOne Group Communications: NetOne Group introduction graphic · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: netone_group_communications_netone_group_introduction_graphic__2
+        label: 'NetOne Group Communications: NetOne Group introduction graphic · image description'
+        type: string
+    - name: gallery_african_freedom_day_graphic
+      label: Gallery · African Freedom Day graphic
+      type: object
+      fields:
+      - name: text_african_freedom_day_graphic
+        label: Text · African Freedom Day graphic
+        type: string
+      - name: netone_group_communications_african_freedom_day_graphic_replac
+        label: 'NetOne Group Communications: African Freedom Day graphic · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: netone_group_communications_african_freedom_day_graphic_image_
+        label: 'NetOne Group Communications: African Freedom Day graphic · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-netone-newsletter
+    label: NetOne Monthly Newsletter
+    type: file
+    path: cms-content/pages/work-netone-newsletter.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_in_house_work_at_netone
+        label: Copy · In-house work at NetOne
+        type: string
+      - name: heading_netone_monthly_newsletter
+        label: Heading · NetOne Monthly Newsletter
+        type: string
+      - name: copy_editorial_cover_design_for_netone_s_internal_newsletter_c
+        label: Copy · Editorial cover design for NetOne’s internal newsletter. Created
+        type: string
+      - name: copy_newsletter_and_document_design
+        label: Copy · Newsletter and document design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_one_newsletter_cover
+      label: Gallery · ONE newsletter cover
+      type: object
+      fields:
+      - name: text_one_newsletter_cover
+        label: Text · ONE newsletter cover
+        type: string
+      - name: netone_monthly_newsletter_one_newsletter_cover_replace_image
+        label: 'NetOne Monthly Newsletter: ONE newsletter cover · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: netone_monthly_newsletter_one_newsletter_cover_image_descripti
+        label: 'NetOne Monthly Newsletter: ONE newsletter cover · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-richkay
+    label: RichKay Innovations & Services
+    type: file
+    path: cms-content/pages/work-richkay.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_logo_design_portfolio
+        label: Copy · Logo design portfolio
+        type: string
+      - name: heading_richkay_innovations_services
+        label: Heading · RichKay Innovations & Services
+        type: string
+      - name: copy_a_logo_for_a_business_services_and_innovation_company
+        label: Copy · A logo for a business services and innovation company.
+        type: string
+      - name: copy_logo_design
+        label: Copy · Logo design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_richkay_logo
+      label: Gallery · RichKay logo
+      type: object
+      fields:
+      - name: text_richkay_logo
+        label: Text · RichKay logo
+        type: string
+      - name: richkay_innovations_services_richkay_logo_replace_image
+        label: 'RichKay Innovations & Services: RichKay logo · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: richkay_innovations_services_richkay_logo_image_description
+        label: 'RichKay Innovations & Services: RichKay logo · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-seed-co
+    label: Seed Co — Ku Farm
+    type: file
+    path: cms-content/pages/work-seed-co.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_seed_co_ku_farm
+        label: Heading · Seed Co — Ku Farm
+        type: string
+      - name: copy_agricultural_campaign_creative_for_ku_farm
+        label: Copy · Agricultural campaign creative for Ku Farm.
+        type: string
+      - name: copy_campaign_design
+        label: Copy · Campaign design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_ku_farm_campaign_creative
+      label: Gallery · Ku Farm campaign creative
+      type: object
+      fields:
+      - name: text_ku_farm_campaign_creative
+        label: Text · Ku Farm campaign creative
+        type: string
+      - name: seed_co_ku_farm_ku_farm_campaign_creative_replace_image
+        label: 'Seed Co — Ku Farm: Ku Farm campaign creative · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: seed_co_ku_farm_ku_farm_campaign_creative_image_description
+        label: 'Seed Co — Ku Farm: Ku Farm campaign creative · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+  - name: work-world-cup
+    label: World Cup Countdown Campaign
+    type: file
+    path: cms-content/pages/work-world-cup.json
+    operations: false
+    fields:
+    - name: page_copy
+      label: Page copy
+      type: object
+      fields:
+      - name: copy_design_portfolio
+        label: Copy · Design portfolio
+        type: string
+      - name: heading_world_cup_countdown_campaign
+        label: Heading · World Cup Countdown Campaign
+        type: string
+      - name: copy_selected_graphics_from_a_ten_day_countdown_campaign_for_t
+        label: Copy · Selected graphics from a ten-day countdown campaign for the Qatar
+        type: string
+      - name: copy_social_campaign_design
+        label: Copy · Social campaign design
+        type: string
+      - name: emberline_creatives_link
+        label: Emberline Creatives · link
+        type: string
+      - name: link_label_emberline_creatives
+        label: Link label · Emberline Creatives
+        type: string
+      - name: all_work_link
+        label: ← All work · link
+        type: string
+      - name: link_label_all_work
+        label: Link label · ← All work
+        type: string
+    - name: gallery_one_day_countdown_graphic
+      label: Gallery · One-day countdown graphic
+      type: object
+      fields:
+      - name: text_one_day_countdown_graphic
+        label: Text · One-day countdown graphic
+        type: string
+      - name: world_cup_countdown_campaign_one_day_countdown_graphic_replace
+        label: 'World Cup Countdown Campaign: One-day countdown graphic · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: world_cup_countdown_campaign_one_day_countdown_graphic_image_d
+        label: 'World Cup Countdown Campaign: One-day countdown graphic · image description'
+        type: string
+    - name: gallery_two_day_countdown_graphic
+      label: Gallery · Two-day countdown graphic
+      type: object
+      fields:
+      - name: text_two_day_countdown_graphic
+        label: Text · Two-day countdown graphic
+        type: string
+      - name: world_cup_countdown_campaign_two_day_countdown_graphic_replace
+        label: 'World Cup Countdown Campaign: Two-day countdown graphic · replace image'
+        type: image
+        options:
+          media: website
+        description: Leave blank to keep the existing image.
+      - name: world_cup_countdown_campaign_two_day_countdown_graphic_image_d
+        label: 'World Cup Countdown Campaign: Two-day countdown graphic · image description'
+        type: string
+    - name: call_to_action
+      label: Call to action
+      type: object
+      fields:
+      - name: heading_have_a_similar_project_in_mind
+        label: Heading · Have a similar project in mind?
+        type: string
+      - name: copy_tell_us_what_you_need_your_timeline_and_the_materials_you
+        label: Copy · Tell us what you need, your timeline and the materials you alread
+        type: string
+      - name: discuss_your_project_link
+        label: Discuss your project · link
+        type: string
+      - name: link_label_discuss_your_project
+        label: Link label · Discuss your project
+        type: string
+      - name: view_starting_rates_link
+        label: View starting rates · link
+        type: string
+      - name: link_label_view_starting_rates
+        label: Link label · View starting rates
+        type: string
+    - name: footer_and_social_links
+      label: Footer and social links
+      type: object
+      fields:
+      - name: contact_link
+        label: Contact · link
+        type: string
+      - name: link_label_contact
+        label: Link label · Contact
+        type: string
+- name: emberline-news
+  label: News & Blog
+  type: file
+  path: _data/emberline_news.json
+  fields:
+  - name: posts
+    label: Posts
+    type: object
+    description: Saved posts are stored in a public GitHub repository, even if not shown on the site. Keep confidential drafts outside Pages CMS.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+      options:
+        maxlength: 120
+    - name: slug
+      label: Link slug
+      type: string
+      required: true
+      description: Unique lowercase link text such as studio-update-01. Keep it unchanged after publishing.
+      pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+      options:
+        maxlength: 80
+    - name: category
+      label: Category
+      type: select
+      required: true
+      default: news
+      options:
+        values:
+        - value: news
+          label: News
+        - value: blog
+          label: Blog
+    - name: date
+      label: Display date
+      type: date
+      required: true
+      description: This date is displayed on the post. It does not schedule publishing.
+      options:
+        format: yyyy-MM-dd
+    - name: excerpt
+      label: Summary
+      type: text
+      required: true
+      description: One or two sentences for the listing and RSS feed.
+    - name: body
+      label: Article body
+      type: text
+      required: true
+      description: Plain text. Add a blank line between paragraphs.
+    - name: cover
+      label: Cover image
+      type: image
+      options:
+        media: news
+    - name: cover_alt
+      label: Cover image description
+      type: string
+      description: Briefly describe the image when it adds information; leave blank if it is decorative.
+    - name: published
+      label: Publish on the website
+      type: boolean
+      default: false
+      description: Off keeps this post off the website and RSS feed, but the GitHub source remains public.

@@ -1,0 +1,98 @@
+---
+layout: null
+---
+{%- assign published_posts = site.data.emberline_news.posts | where: 'published', true | sort: 'date' | reverse -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Blog | Emberline Studios</title>
+  <meta name="description" content="Studio announcements and notes from behind the work at Emberline Studios.">
+  <link rel="canonical" href="https://emberlinestudios.ink/news.html">
+  <meta property="og:title" content="News &amp; Blog | Emberline Studios">
+  <meta property="og:description" content="Studio announcements and notes from behind the work.">
+  <meta property="og:image" content="https://emberlinestudios.ink/favicon-512x512.png">
+  <meta property="og:url" content="https://emberlinestudios.ink/news.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/rss+xml" title="Emberline Studios News &amp; Blog" href="news.xml">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Crimson+Pro:wght@400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/cms/news.css">
+  <script src="assets/cms/news.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell mast-inner">
+      <a class="brand" href="index.html"><img src="emberline-emblem.png" alt="" width="40" height="40"><span>Emberline Studios</span></a>
+      <nav aria-label="Main navigation">
+        <a href="studio.html">Studio</a>
+        <a href="creatives.html">Creatives</a>
+        <a href="news.html" aria-current="page">News &amp; Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="hero">
+      <div class="shell">
+        <p class="kicker">From Emberline Studios</p>
+        <h1>News <span>&amp; Blog</span></h1>
+        <p>Studio announcements and notes from behind the work.</p>
+        <a class="rss" href="news.xml">Subscribe via RSS <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <section class="shell latest" aria-labelledby="latest">
+      <div class="section-head">
+        <h2 id="latest">Latest posts</h2>
+        {% if published_posts.size > 0 %}
+        <div class="filters" role="group" aria-label="Filter posts" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="news" aria-pressed="false">News</button>
+          <button type="button" data-filter="blog" aria-pressed="false">Blog</button>
+        </div>
+        {% endif %}
+      </div>
+      {% if published_posts.size == 0 %}
+        <p class="empty">No posts yet. Check back for news and stories from Emberline.</p>
+      {% endif %}
+      <p class="empty" id="filter-empty" hidden>No posts in this category yet.</p>
+      <div class="entries">
+      {%- assign seen_slugs = '|' -%}
+      {% for post in published_posts %}
+        {%- assign slug = post.slug | slugify: 'ascii' -%}
+        {%- capture slug_key -%}|{{ slug }}|{%- endcapture -%}
+        {%- if slug == '' or seen_slugs contains slug_key -%}{%- continue -%}{%- endif -%}
+        {%- assign seen_slugs = seen_slugs | append: slug | append: '|' -%}
+        {%- assign category = 'news' -%}
+        {%- if post.category == 'blog' -%}{%- assign category = 'blog' -%}{%- endif -%}
+        {%- assign cover_prefix = post.cover | slice: 0, 17 -%}
+        {%- assign cover_type = post.cover | split: '.' | last | downcase -%}
+        {%- assign cover_extensions = 'png,jpg,jpeg,webp,avif' | split: ',' -%}
+        <article class="entry" id="{{ slug | escape }}" data-category="{{ category }}">
+          {% if cover_prefix == '/assets/cms/news/' and cover_extensions contains cover_type %}
+          <img class="cover" src="{{ post.cover | relative_url | escape }}" alt="{{ post.cover_alt | default: '' | escape }}" loading="lazy" decoding="async">
+          {% endif %}
+          <div class="entry-copy">
+            <p class="byline"><span>{{ category | capitalize }}</span> <time datetime="{{ post.date | escape }}">{{ post.date | date: "%-d %B %Y" | escape }}</time></p>
+            <h3>{{ post.title | escape }}</h3>
+            {% if post.excerpt and post.excerpt != '' %}<p class="excerpt">{{ post.excerpt | escape }}</p>{% endif %}
+            <details>
+              <summary>Read {{ category | capitalize }} <span class="sr-only">: {{ post.title | escape }}</span></summary>
+              <div class="article-body">{{ post.body | escape }}</div>
+            </details>
+            <a class="permalink" rel="bookmark" href="#{{ slug | escape }}">Link to this post <span class="sr-only">: {{ post.title | escape }}</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+      {% endfor %}
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell"><a href="index.html">Emberline Studios</a><span>Made in Zambia</span></div>
+  </footer>
+</body>
+</html>

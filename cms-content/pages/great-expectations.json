@@ -1,0 +1,97 @@
+{
+  "hero": {
+    "copy_short_film_15_minutes_3_acts": "Short Film · 15 Minutes · 3 Acts",
+    "heading_great": "Great",
+    "heading_expectations": "Expectations",
+    "copy_a_musician_drowning_in_the_rat_race_a_film_about_what_it_": "A musician drowning in the rat race. A film about what it costs to forget who you are.",
+    "hero_artwork_replace_image": ""
+  },
+  "project_details": {
+    "text_type": "Type",
+    "text_short_film": "Short Film",
+    "text_runtime": "Runtime",
+    "text_15_minutes": "15 Minutes",
+    "text_format": "Format",
+    "text_iphone_12_pro_max": "iPhone 12 Pro Max",
+    "text_status": "Status",
+    "text_in_production": "In Production",
+    "text_director": "Director",
+    "text_jeremiah_chiedza": "Jeremiah Chiedza",
+    "text_lead": "Lead",
+    "text_jeremiah_chiedza_as_mukuka": "Jeremiah Chiedza as Mukuka"
+  },
+  "the_story": {
+    "copy_the_story": "The Story",
+    "heading_he_had_a_dream_then_he_got_a_job": "He Had a Dream. Then He Got a Job.",
+    "copy_mukuka_was_a_musician_then_life_got_in_the_way_bills_resp": "Mukuka was a musician. Then life got in the way — bills, responsibilities, the grind. He traded the thing that made him who he was for the thing that pays the rent. Now he's drowning, and he doesn't even know it yet.",
+    "copy_great_expectations_is_a_15_minute_short_film_in_three_act": "Great Expectations is a 15-minute short film in three acts, exploring what it means to lose yourself to the rat race — and what it takes to find your way back. Written, directed by, and starring Jeremiah Chiedza.",
+    "copy_the_film_features_two_original_songs_written_for_the_proj": "The film features two original songs written for the project: Still Me and Burn.",
+    "copy_production_notes": "Production Notes",
+    "copy_script": "Script",
+    "copy_acts_1_2_complete_act_3_nearly_done": "Acts 1 & 2 complete · Act 3 nearly done",
+    "copy_camera": "Camera",
+    "copy_iphone_12_pro_max": "iPhone 12 Pro Max",
+    "copy_crew": "Crew",
+    "copy_director_writer_lead_jeremiah_chiedza": "Director / Writer / Lead — Jeremiah Chiedza",
+    "copy_camera_cousin": "Camera — Cousin",
+    "copy_original_songs": "Original Songs",
+    "copy_still_me_burn": "Still Me · Burn",
+    "copy_festival_targets": "Festival Targets",
+    "copy_zafft_afriff_durban_iff": "ZAFFT · AFRIFF · Durban IFF",
+    "copy_clermont_ferrand_sundance_shorts": "Clermont-Ferrand · Sundance Shorts"
+  },
+  "structure": {
+    "copy_structure": "Structure",
+    "heading_three_acts_five_minutes_each": "Three Acts. Five Minutes Each."
+  },
+  "character_or_segment_the_grind": {
+    "copy_act_one": "Act One",
+    "heading_the_grind": "The Grind",
+    "copy_we_meet_mukuka_where_the_dream_used_to_be_the_music_is_go": "We meet Mukuka where the dream used to be. The music is gone. The routine has replaced it. He's functional. He's fine. He's disappearing."
+  },
+  "character_or_segment_the_crack": {
+    "copy_act_two": "Act Two",
+    "heading_the_crack": "The Crack",
+    "copy_something_breaks_through_a_moment_a_sound_a_memory_someth": "Something breaks through. A moment, a sound, a memory — something reminds Mukuka of what he was before the world told him to grow up."
+  },
+  "character_or_segment_the_return": {
+    "copy_act_three": "Act Three",
+    "heading_the_return": "The Return",
+    "copy_not_a_fairy_tale_ending_a_real_one_mukuka_has_to_decide_w": "Not a fairy tale ending. A real one. Mukuka has to decide what he's willing to lose to get back what matters. The music plays."
+  },
+  "character_or_segment_mukuka": {
+    "copy_the_lead": "The Lead",
+    "heading_mukuka": "Mukuka",
+    "copy_played_by_jeremiah_chiedza_a_musician_who_traded_his_pass": "Played by Jeremiah Chiedza. A musician who traded his passion for stability — and is only now realising the true cost of that trade."
+  },
+  "call_to_action": {
+    "copy_follow_the_production": "Follow the Production",
+    "heading_behind_the": "Behind the",
+    "heading_scenes": "Scenes.",
+    "copy_production_updates_on_instagram_as_we_shoot": "Production updates on Instagram as we shoot.",
+    "follow_on_instagram_link": "https://www.instagram.com/emberlinestudios_comics",
+    "link_label_follow_on_instagram": "Follow on Instagram",
+    "press_enquiries_link": "contact.html",
+    "link_label_press_enquiries": "Press Enquiries"
+  },
+  "footer_and_social_links": {
+    "text_2026_emberline_studios_limited_all_rights_reserved": "© 2026 Emberline Studios Limited. All rights reserved.",
+    "text_registered_in_zambia": "Registered in Zambia"
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "artwork_link": "studio.html",
+    "link_label_projects": "Projects",
+    "link_label_about": "About",
+    "link_label_store": "Store",
+    "link_label_contact": "Contact",
+    "link_label_get_moonlight": "Get Moonlight",
+    "home_link": "studio.html",
+    "link_label_home": "Home",
+    "link_label_projects_2": "Projects",
+    "link_label_contact_2": "Contact"
+  },
+  "page_copy": {
+    "link_label_back_to_projects": "← Back to Projects"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "page_copy": {
+    "copy_get_in_touch": "Get In Touch",
+    "heading_let_s_build": "Let's Build",
+    "heading_something": "Something",
+    "heading_real": "Real.",
+    "copy_whether_you_re_an_artist_a_journalist_or_someone_who_want": "Whether you're an artist, a journalist, or someone who wants a physical copy of Moonlight — this is the door.",
+    "heading_reach_us": "Reach Us",
+    "heading_email": "Email",
+    "heading_instagram": "Instagram",
+    "heading_store": "Store",
+    "heading_for_artists": "For Artists",
+    "copy_emberline_protects_and_distributes_creators_if_you_have_a": "Emberline protects and distributes creators. If you have a story to tell, we want to hear it.",
+    "heading_for_press": "For Press",
+    "copy_media_enquiries_interviews_and_review_copies_reach_out_an": "Media enquiries, interviews, and review copies — reach out and we'll respond within 48 hours.",
+    "heading_based_in": "Based In",
+    "copy_lusaka_zambia": "Lusaka, Zambia",
+    "emberlinestudios929_gmail_com_link": "mailto:emberlinestudios929@gmail.com",
+    "link_label_emberlinestudios929_gmail_com": "emberlinestudios929@gmail.com",
+    "emberlinestudios_comics_link": "https://www.instagram.com/emberlinestudios_comics",
+    "link_label_emberlinestudios_comics": "@emberlinestudios_comics",
+    "selar_com_moonlight_digital_link": "https://selar.com/iy7iu94177",
+    "link_label_selar_com_moonlight_digital": "selar.com — Moonlight Digital"
+  },
+  "contact_form_labels": {
+    "text_name": "Name",
+    "text_email": "Email",
+    "text_reason_for_contact": "Reason for Contact",
+    "text_i_m_an_artist_i_want_to_work_with_emberline": "I'm an artist — I want to work with Emberline",
+    "text_press_media_enquiry": "Press / Media enquiry",
+    "text_i_want_a_print_copy_of_moonlight": "I want a print copy of Moonlight",
+    "text_general_enquiry": "General enquiry",
+    "text_subject": "Subject",
+    "text_message": "Message"
+  },
+  "contact_form_confirmation": {
+    "heading_message_sent": "Message Sent 🔥",
+    "copy_we_ll_get_back_to_you_within_48_hours": "We'll get back to you within 48 hours."
+  },
+  "footer_and_social_links": {
+    "text_2026_emberline_studios_limited_all_rights_reserved": "© 2026 Emberline Studios Limited. All rights reserved.",
+    "text_registered_in_zambia": "Registered in Zambia",
+    "whatsapp_link": "https://wa.me/260963091467",
+    "link_label_whatsapp": "WhatsApp",
+    "instagram_link": "https://www.instagram.com/emberlinestudios_comics/",
+    "link_label_instagram": "Instagram"
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "artwork_link": "studio.html",
+    "link_label_projects": "Projects",
+    "link_label_about": "About",
+    "link_label_store": "Store",
+    "link_label_contact": "Contact",
+    "link_label_get_moonlight": "Get Moonlight",
+    "home_link": "studio.html",
+    "link_label_home": "Home",
+    "link_label_projects_2": "Projects",
+    "link_label_store_2": "Store",
+    "link_label_contact_2": "Contact"
+  }
+}

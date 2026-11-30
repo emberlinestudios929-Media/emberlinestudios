@@ -1,0 +1,39 @@
+{
+  "page_copy": {
+    "copy_emberline_client_project": "Emberline client project",
+    "heading_axis_pro_services": "Axis Pro Services",
+    "copy_a_coordinated_visual_identity_company_profile_and_branded": "A coordinated visual identity, company profile and branded collateral for an integrated automotive solutions business.",
+    "copy_company_profile_identity_and_collateral": "Company profile, identity and collateral",
+    "emberline_creatives_link": "../creatives.html",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "all_work_link": "../creatives.html#work",
+    "link_label_all_work": "← All work"
+  },
+  "gallery_company_profile_cover": {
+    "text_company_profile_cover": "Company profile cover",
+    "axis_pro_services_company_profile_cover_replace_image": "",
+    "axis_pro_services_company_profile_cover_image_description": "Axis Pro Services: Company profile cover"
+  },
+  "gallery_logo_variations_and_colour_palette": {
+    "text_logo_variations_and_colour_palette": "Logo variations and colour palette",
+    "axis_pro_services_logo_variations_and_colour_palette_replace_i": "",
+    "axis_pro_services_logo_variations_and_colour_palette_image_des": "Axis Pro Services: Logo variations and colour palette"
+  },
+  "gallery_branded_collateral_mockups": {
+    "text_branded_collateral_mockups": "Branded collateral mockups",
+    "axis_pro_services_branded_collateral_mockups_replace_image": "",
+    "axis_pro_services_branded_collateral_mockups_image_description": "Axis Pro Services: Branded collateral mockups"
+  },
+  "call_to_action": {
+    "heading_have_a_similar_project_in_mind": "Have a similar project in mind?",
+    "copy_tell_us_what_you_need_your_timeline_and_the_materials_you": "Tell us what you need, your timeline and the materials you already have.",
+    "discuss_your_project_link": "https://wa.me/260963091467",
+    "link_label_discuss_your_project": "Discuss your project",
+    "view_starting_rates_link": "../creatives.html#pricing",
+    "link_label_view_starting_rates": "View starting rates"
+  },
+  "footer_and_social_links": {
+    "contact_link": "../contact.html",
+    "link_label_contact": "Contact"
+  }
+}

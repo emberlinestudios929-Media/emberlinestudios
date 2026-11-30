@@ -1,0 +1,29 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Emberline Studios News &amp; Blog</title>
+    <link>https://emberlinestudios.ink/news.html</link>
+    <description>Studio announcements and notes from behind the work.</description>
+    <language>en</language>
+    <atom:link href="https://emberlinestudios.ink/news.xml" rel="self" type="application/rss+xml"/>
+    {%- assign published_posts = site.data.emberline_news.posts | where: 'published', true | sort: 'date' | reverse -%}
+    {%- assign seen_slugs = '|' -%}
+    {% for post in published_posts %}
+    {%- assign slug = post.slug | slugify: 'ascii' -%}
+    {%- capture slug_key -%}|{{ slug }}|{%- endcapture -%}
+    {%- if slug == '' or seen_slugs contains slug_key -%}{%- continue -%}{%- endif -%}
+    {%- assign seen_slugs = seen_slugs | append: slug | append: '|' -%}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <link>https://emberlinestudios.ink/news.html#{{ slug | xml_escape }}</link>
+      <guid isPermaLink="true">https://emberlinestudios.ink/news.html#{{ slug | xml_escape }}</guid>
+      <pubDate>{{ post.date | date_to_rfc822 | xml_escape }}</pubDate>
+      <description>{{ post.excerpt | default: post.body | xml_escape }}</description>
+      <category>{% if post.category == 'blog' %}Blog{% else %}News{% endif %}</category>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

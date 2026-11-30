@@ -1,0 +1,102 @@
+{
+  "hero": {
+    "copy_comic_series_issue_1_3_available": "Comic Series · Issue 1–3 Available",
+    "heading_m": "M",
+    "heading_onlight": "onlight",
+    "heading_o": "o",
+    "copy_a_dark_future_a_broken_system_four_survivors_and_one_dead": "A dark future. A broken system. Four survivors and one deadly world.",
+    "hero_artwork_replace_image": ""
+  },
+  "project_details": {
+    "text_type": "Type",
+    "text_comic_series": "Comic Series",
+    "text_issues": "Issues",
+    "text_1_3_complete": "1–3 Complete",
+    "text_format": "Format",
+    "text_print_digital": "Print + Digital",
+    "text_status": "Status",
+    "text_available_now": "Available Now",
+    "text_publisher": "Publisher",
+    "text_emberline_studios": "Emberline Studios",
+    "text_creator": "Creator",
+    "text_jeremiah_chiedza": "Jeremiah Chiedza"
+  },
+  "the_story": {
+    "copy_the_story": "The Story",
+    "heading_a_world_that_ended_something_worse_moved_in": "A World That Ended. Something Worse Moved In.",
+    "copy_moonlight_is_a_post_apocalyptic_comic_series_set_in_a_sha": "Moonlight is a post-apocalyptic comic series set in a shattered world where the collapse of civilisation wasn't the end — it was just the beginning. Monsters patrol the ruins. Factions war over scraps. And somewhere in the dark, four survivors are trying to stay alive long enough to figure out why any of it happened.",
+    "copy_deadly_monsters_dark_secrets_unlikely_allies_the_starter_": "Deadly monsters. Dark secrets. Unlikely allies. The Starter Pack collects Issues 1–3 — the complete opening arc — plus creator notes and world-building insights from Jeremiah Chiedza.",
+    "copy_this_is_not_a_story_about_heroes_it_s_a_story_about_peopl": "This is not a story about heroes. It's a story about people who refuse to stop moving.",
+    "copy_moonlight_starter_pack_issue_1_3_story_and_art_by_jeremia": "Moonlight Starter Pack — Issue 1–3. Story and Art by Jeremiah Chiedza.",
+    "moonlight_starter_pack_cover_replace_image": "",
+    "moonlight_starter_pack_cover_image_description": "Moonlight Starter Pack Cover"
+  },
+  "meet_the_team": {
+    "copy_meet_the_team": "Meet the Team",
+    "heading_four_survivors_one_deadly_world": "Four Survivors. One Deadly World."
+  },
+  "character_or_segment_takeo": {
+    "copy_lead": "Lead",
+    "heading_takeo": "Takeo",
+    "copy_hardened_focused_and_carrying_more_than_a_sword_takeo_mov": "Hardened, focused, and carrying more than a sword. Takeo moves like someone who's already accepted the worst."
+  },
+  "character_or_segment_luna": {
+    "copy_fighter": "Fighter",
+    "heading_luna": "Luna",
+    "copy_sharp_tongued_and_sharper_in_a_fight_luna_doesn_t_trust_e": "Sharp-tongued and sharper in a fight. Luna doesn't trust easily — and she's usually right not to."
+  },
+  "character_or_segment_emi": {
+    "copy_the_quiet_one": "The Quiet One",
+    "heading_emi": "Emi",
+    "copy_she_watches_more_than_she_speaks_when_she_does_speak_ever": "She watches more than she speaks. When she does speak, everyone listens."
+  },
+  "character_or_segment_jonas": {
+    "copy_wildcard": "Wildcard",
+    "heading_jonas": "Jonas",
+    "copy_nobody_s_sure_whose_side_jonas_is_really_on_including_jon": "Nobody's sure whose side Jonas is really on — including Jonas."
+  },
+  "the_collection": {
+    "copy_issue_1_3_read_the_opening_arc_in_print_or_digital": "Issue 1–3 — Read the opening arc in print or digital.",
+    "copy_the_collection": "The Collection",
+    "heading_3_issues_1_epic_beginning": "3 Issues. 1 Epic Beginning.",
+    "copy_the_starter_pack_is_the_complete_introductory_arc_the_wor": "The Starter Pack is the complete introductory arc — the world, the team, the threat, all in one collection. It includes creator notes from Jeremiah Chiedza with behind-the-scenes details on the world-building and story decisions that shaped Moonlight.",
+    "copy_available_in_print_for_collectors_and_digital_for_instant": "Available in print for collectors and digital for instant access anywhere in the world.",
+    "buy_digital_link": "https://selar.com/iy7iu94177",
+    "link_label_buy_digital": "Buy Digital",
+    "get_print_copy_link": "contact.html",
+    "link_label_get_print_copy": "Get Print Copy",
+    "moonlight_cinematic_spread_replace_image": "",
+    "moonlight_cinematic_spread_image_description": "Moonlight cinematic spread"
+  },
+  "call_to_action": {
+    "copy_available_now": "Available Now",
+    "heading_read": "Read",
+    "heading_today": "Today.",
+    "heading_moonlight": "Moonlight",
+    "buy_digital_selar_link": "https://selar.com/iy7iu94177",
+    "link_label_buy_digital_selar": "Buy Digital — Selar",
+    "order_print_link": "contact.html",
+    "link_label_order_print": "Order Print"
+  },
+  "footer_and_social_links": {
+    "text_2026_emberline_studios_limited_all_rights_reserved": "© 2026 Emberline Studios Limited. All rights reserved.",
+    "text_registered_in_zambia": "Registered in Zambia"
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "artwork_link": "studio.html",
+    "link_label_projects": "Projects",
+    "link_label_about": "About",
+    "link_label_store": "Store",
+    "link_label_contact": "Contact",
+    "link_label_get_moonlight": "Get Moonlight",
+    "home_link": "studio.html",
+    "link_label_home": "Home",
+    "link_label_projects_2": "Projects",
+    "link_label_store_2": "Store",
+    "link_label_contact_2": "Contact"
+  },
+  "page_copy": {
+    "link_label_back_to_projects": "← Back to Projects"
+  }
+}

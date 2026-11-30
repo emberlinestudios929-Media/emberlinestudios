@@ -1,0 +1,163 @@
+{
+  "hero": {
+    "copy_lusaka_zambia_est_2026": "Lusaka, Zambia · Est. 2026",
+    "heading_building": "Building",
+    "heading_stories": "Stories",
+    "heading_for_the": "For The",
+    "heading_emberline_studios": "Emberline Studios",
+    "heading_world": "World.",
+    "copy_comics_animation_film_merch_protecting_artists_and_buildi": "Comics. Animation. Film. Merch. Protecting artists and building worlds that matter.",
+    "read_moonlight_link": "#store",
+    "link_label_read_moonlight": "Read Moonlight",
+    "explore_projects_link": "#projects",
+    "link_label_explore_projects": "Explore Projects",
+    "hero_carousel_slide_1_replace_image": "",
+    "hero_carousel_slide_2_replace_image": "",
+    "hero_carousel_slide_3_replace_image": "",
+    "hero_carousel_slide_4_replace_image": "",
+    "hero_carousel_slide_5_replace_image": "",
+    "hero_carousel_slide_6_replace_image": ""
+  },
+  "escaping_lusaka": {
+    "copy_featured_release": "Featured Release",
+    "heading_escaping": "Escaping",
+    "heading_usaka": "usaka",
+    "heading_l": "L",
+    "text_in_progress": "In Progress",
+    "text_on_shot_comic": "On-Shot Comic",
+    "text_coming_soon": "Coming Soon",
+    "copy_an_of_gods_and_of_monsters_story_an_ancient_zambian_deity": "An Of Gods and Of Monsters Story. An ancient Zambian deity, the Chikishikishi, rises to reclaim its land. Journalist Maya and ex-engineer Chola stand between two worlds.",
+    "text_format": "Format",
+    "text_print_digital": "Print + Digital",
+    "text_status": "Status",
+    "text_in_production": "In Production",
+    "follow_the_project_link": "escaping-lusaka.html",
+    "link_label_follow_the_project": "Follow the Project",
+    "get_updates_link": "mailto:emberlinestudios929@gmail.com",
+    "link_label_get_updates": "Get Updates",
+    "escaping_lusaka_cover_replace_image": "",
+    "escaping_lusaka_cover_image_description": "Escaping Lusaka Cover"
+  },
+  "active_projects": {
+    "copy_active_projects": "Active Projects",
+    "heading_the_universe": "The Universe"
+  },
+  "project_escaping_lusaka": {
+    "copy_escaping_lusaka": "Escaping Lusaka",
+    "copy_comic_one_shot": "Comic · One Shot",
+    "heading_escaping_lusaka": "Escaping Lusaka",
+    "copy_an_ancient_zambian_deity_the_chikishikishi_rises_to_recla": "An ancient Zambian deity, the Chikishikishi, rises to reclaim its land. Journalist Maya and ex-engineer Chola stand between two worlds.",
+    "text_view_project": "View Project →",
+    "escaping_lusaka_link": "escaping-lusaka.html",
+    "escaping_lusaka_replace_image": ""
+  },
+  "project_great_expectations": {
+    "copy_great_expectations": "Great Expectations",
+    "copy_short_film": "Short Film",
+    "heading_great_expectations": "Great Expectations",
+    "copy_mukuka_is_a_musician_drowning_in_the_rat_race_15_minutes_": "Mukuka is a musician drowning in the rat race — 15 minutes on passion, purpose, and the cost of forgetting who you are.",
+    "text_view_project": "View Project →",
+    "great_expectations_link": "great-expectations.html",
+    "great_expectations_replace_image": ""
+  },
+  "project_moonlight": {
+    "copy_moonlight": "Moonlight",
+    "copy_comic_series_universe": "Comic Series · Universe",
+    "heading_moonlight": "Moonlight",
+    "copy_a_cursed_warrior_a_bounty_hunter_with_blood_on_her_hands_": "A cursed warrior. A bounty hunter with blood on her hands. A soldier who quit. A girl with secrets she hasn't told anyone and a Phantom God that rules what's left of the world. Nobody fights back. Until now.",
+    "moonlight_link": "moonlight.html",
+    "moonlight_replace_image": ""
+  },
+  "project_tapped_in": {
+    "copy_tapped_in": "Tapped In",
+    "copy_tv_youtube": "TV / YouTube",
+    "heading_tapped_in": "Tapped In",
+    "copy_film_music_fashion_tech_and_gaming_co_created_with_spacep": "Film, music, fashion, tech and gaming. Co-created with Spaceprogram — launching on YouTube before going to broadcast.",
+    "tapped_in_replace_image": ""
+  },
+  "project_black_corvette": {
+    "copy_black_corvette": "Black Corvette",
+    "copy_short_film": "Short Film",
+    "heading_black_corvette": "Black Corvette",
+    "copy_aaron_starts_a_youtube_channel_sparks_a_youth_movement_ge": "Aaron starts a YouTube channel, sparks a youth movement, gets too radical — and realises all he ever wanted was purpose.",
+    "black_corvette_replace_image": ""
+  },
+  "project_adams_world": {
+    "copy_adams_world": "Adams World",
+    "copy_animated_series": "Animated Series",
+    "heading_adams_world": "Adams World",
+    "copy_a_narcissistic_but_witty_kid_in_avondale_lusaka_finds_a_r": "A narcissistic but witty kid in Avondale, Lusaka finds a remote that bends space and time. Chaos, heart, Zambian energy.",
+    "adams_world_replace_image": ""
+  },
+  "project_blazing_red": {
+    "copy_blazing_red": "Blazing Red",
+    "copy_comic_series": "Comic Series",
+    "heading_blazing_red": "Blazing Red",
+    "copy_a_high_energy_superhero_story_where_power_attitude_and_th": "A high-energy superhero story where power, attitude and the supernatural collide. Urban fantasy, explosive action, blazing red.",
+    "blazing_red_replace_image": ""
+  },
+  "project_fantasia": {
+    "copy_fantasia": "Fantasia",
+    "copy_comic_series": "Comic Series",
+    "heading_fantasia": "Fantasia",
+    "copy_a_dreamlike_journey_where_reality_bends_imagination_takes": "A dreamlike journey where reality bends, imagination takes over, and the line between wonder and danger begins to disappear. Surreal, strange, cinematic.",
+    "fantasia_replace_image": ""
+  },
+  "jeremiah_chiedza": {
+    "heading_jeremiah_chiedza": "Jeremiah Chiedza",
+    "copy_founder_emberline_studios": "Founder · Emberline Studios",
+    "copy_writer_illustrator_filmmaker_actor_singer_jeremiah_chiedz": "Writer. Illustrator. Filmmaker. Actor. Singer. Jeremiah Chiedza is a Zambian multi-talented creative who builds in silence and releases with intention.",
+    "copy_he_founded_emberline_studios_limited_with_a_vision_rooted": "He founded Emberline Studios Limited with a vision rooted in Shonen Jump's spirit, a full creative studio that protects artists, distributes their work, and builds African stories for a global audience.",
+    "copy_the_difference_between_me_and_future_me_is_just_knowledge": "\"The difference between me and future me is just knowledge and the application of it.\"",
+    "heading_phase_1": "Phase 1",
+    "copy_finish_escaping_lusaka_launch_it_build_the_audience": "Finish Escaping Lusaka. Launch it. Build the audience.",
+    "heading_phase_2": "Phase 2",
+    "copy_first_external_artist_webtoon_short_films_in_festivals": "First external artist. Webtoon. Short films in festivals.",
+    "heading_phase_3": "Phase 3",
+    "copy_emberline_app_sign_artists_international_press": "Emberline app. Sign artists. International press.",
+    "heading_the_vision": "The Vision",
+    "copy_african_stories_global_stage_generational_impact": "African stories. Global stage. Generational impact.",
+    "instagram_link": "https://www.instagram.com/emberlinestudios_comics",
+    "link_label_instagram": "Instagram",
+    "store_link": "https://selar.com/iy7iu94177",
+    "link_label_store": "Store"
+  },
+  "available_now": {
+    "copy_available_now": "Available Now",
+    "heading_own_a_piece_of": "Own a Piece of",
+    "heading_moonlight": "Moonlight",
+    "copy_issue_1_3_the_complete_opening_arc_print_or_digital_story": "Issue 1–3. The complete opening arc. Print or digital. Story and Art by Jeremiah Chiedza."
+  },
+  "digital_selar": {
+    "heading_digital_selar": "Digital — Selar",
+    "copy_instant_access_read_on_any_device": "Instant access. Read on any device.",
+    "digital_selar_link": "https://selar.com/iy7iu94177"
+  },
+  "print_edition": {
+    "heading_print_edition": "Print Edition",
+    "copy_physical_copy_contact_us_directly": "Physical copy. Contact us directly.",
+    "print_edition_link": "mailto:emberlinestudios929@gmail.com"
+  },
+  "follow_emberline": {
+    "heading_follow_emberline": "Follow Emberline",
+    "copy_behind_the_scenes_first_to_know": "Behind the scenes. First to know.",
+    "follow_emberline_link": "https://www.instagram.com/emberlinestudios_comics"
+  },
+  "stories_built_in_zambia": {
+    "copy_creative_studio_lusaka_zambia": "Creative Studio · Lusaka, Zambia",
+    "heading_stories_built_in_zambia": "Stories Built in Zambia.",
+    "copy_emberline_studios_is_a_zambian_creative_studio_producing_": "Emberline Studios is a Zambian creative studio producing original comics, animation and film, alongside branding and design for businesses and organisations. From projects like Escaping Lusaka and Moonlight to commercial creative work, we build bold ideas with a distinctly Zambian voice."
+  },
+  "footer_and_social_links": {
+    "text_2026_emberline_studios_limited_all_rights_reserved": "© 2026 Emberline Studios Limited. All rights reserved.",
+    "text_registered_in_zambia": "Registered in Zambia"
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "link_label_projects": "Projects",
+    "link_label_about": "About",
+    "link_label_store": "Store",
+    "link_label_contact": "Contact",
+    "link_label_get_moonlight": "Get Moonlight"
+  }
+}

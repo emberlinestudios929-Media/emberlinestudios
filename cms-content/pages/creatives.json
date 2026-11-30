@@ -1,0 +1,351 @@
+{
+  "hero": {
+    "text_design_branding": "Design & Branding",
+    "heading_design_that_carries_your_name_well": "Design that carries your name well.",
+    "copy_the_client_facing_design_arm_of_emberline_studios_brandin": "The client-facing design arm of Emberline Studios — branding, print collateral, motion design, document design and internal communications, built with the same craft that goes into our comics.",
+    "see_the_work_link": "#work",
+    "link_label_see_the_work": "See the work",
+    "start_a_project_link": "#contact",
+    "link_label_start_a_project": "Start a project"
+  },
+  "services": {
+    "heading_services": "Services"
+  },
+  "service_branding": {
+    "heading_branding": "Branding",
+    "copy_logos_brand_guidelines_and_visual_identity_systems_built_": "Logos, brand guidelines and visual identity systems built to hold up across every touchpoint."
+  },
+  "service_print_collateral": {
+    "heading_print_collateral": "Print collateral",
+    "copy_stationery_brochures_banners_flyers_and_event_materials_d": "Stationery, brochures, banners, flyers and event materials, designed and print-ready."
+  },
+  "service_social_digital_design": {
+    "heading_social_digital_design": "Social & digital design",
+    "copy_posters_ad_creative_and_campaign_assets_built_for_the_fee": "Posters, ad creative and campaign assets built for the feed, from single posts to full rollouts."
+  },
+  "service_motion_animation": {
+    "heading_motion_animation": "Motion & animation",
+    "copy_logo_animations_motion_graphics_and_3d_work_that_bring_a_": "Logo animations, motion graphics and 3D work that bring a brand to life beyond the still frame."
+  },
+  "service_explainer_product_video": {
+    "heading_explainer_product_video": "Explainer & product video",
+    "copy_short_form_explainer_videos_and_video_editing_that_turn_a": "Short-form explainer videos and video editing that turn a concept or a product into a clear story."
+  },
+  "service_document_design": {
+    "heading_document_design": "Document design",
+    "copy_reports_policy_documents_and_internal_programme_materials": "Reports, policy documents and internal programme materials that read as clearly as they look."
+  },
+  "service_internal_comms": {
+    "heading_internal_comms": "Internal comms",
+    "copy_newsletters_announcements_and_campaign_materials_for_team": "Newsletters, announcements and campaign materials for teams and organisations."
+  },
+  "service_illustration_art_commissions": {
+    "heading_illustration_art_commissions": "Illustration & art commissions",
+    "copy_custom_illustration_work_from_single_pieces_to_fuller_com": "Custom illustration work, from single pieces to fuller commissioned art."
+  },
+  "pricing": {
+    "heading_pricing": "Pricing",
+    "copy_starting_rates_for_our_most_requested_work_every_project_": "Starting rates for our most-requested work. Every project is scoped before we begin — get in touch for a quote tailored to what you need.",
+    "text_design": "Design",
+    "name_logo_design": "Logo Design",
+    "text_basic": "Basic",
+    "price_k800": "K800",
+    "text_complex": "Complex",
+    "price_k1_500": "K1,500",
+    "text_illustrated": "Illustrated",
+    "price_k2_500": "K2,500",
+    "text_motion_video": "Motion & Video",
+    "name_explainer_videos": "Explainer Videos",
+    "text_30_sec": "30 sec",
+    "price_k2_500_2": "K2,500",
+    "text_60_sec": "60 sec",
+    "price_k4_000": "K4,000",
+    "copy_listed_prices_are_in_zambian_kwacha_zmw_starting_rates_de": "Listed prices are in Zambian Kwacha (ZMW). Starting rates depend on project scope and complexity. Deliverables, revision allowances, delivery dates and payment terms are confirmed in your quote before work begins.",
+    "copy_international_clients_request_a_project_quote_in_usd_or_g": "International clients: request a project quote in USD or GBP, or ask about your preferred currency. The quotation confirms the agreed currency, price, validity period and payment arrangements."
+  },
+  "price_print_promotional_design": {
+    "name_print_promotional_design": "Print & Promotional Design",
+    "price_notes_single_flyer_poster_or_banner_design_printing_is_q": "Single flyer, poster or banner design. Printing is quoted separately.",
+    "price_k500": "K500"
+  },
+  "price_single_social_media_post": {
+    "name_single_social_media_post": "Single Social Media Post",
+    "price_notes_one_static_graphic_using_your_supplied_copy_logo_a": "One static graphic using your supplied copy, logo and images.",
+    "price_k300": "K300",
+    "text_each": "each"
+  },
+  "price_five_post_social_bundle": {
+    "name_five_post_social_bundle": "Five-Post Social Bundle",
+    "price_notes_five_static_graphics_for_one_brand_one_agreed_size": "Five static graphics for one brand, one agreed size per graphic and two consolidated revision rounds. Supply your copy, logo and images. Copywriting, extra sizes, animation and account management are quoted separately.",
+    "price_k1_200": "K1,200"
+  },
+  "price_company_profiles_document_design": {
+    "name_company_profiles_document_design": "Company Profiles & Document Design",
+    "price_notes_quoted_by_page_count_supplied_content_and_layout_c": "Quoted by page count, supplied content and layout complexity. Writing, editing, charts and additional formats are scoped in your quote.",
+    "price_custom_quote": "Custom quote"
+  },
+  "price_brand_manual": {
+    "name_brand_manual": "Brand Manual",
+    "price_k4_000": "K4,000",
+    "text_from": "From"
+  },
+  "price_illustration": {
+    "name_illustration": "Illustration",
+    "price_k800": "K800",
+    "text_from": "From"
+  },
+  "price_art_commission": {
+    "name_art_commission": "Art Commission",
+    "price_k1_500": "K1,500",
+    "text_from": "From"
+  },
+  "price_motion_graphic": {
+    "name_motion_graphic": "Motion Graphic",
+    "price_notes_text_image_based": "Text / image-based",
+    "price_k800": "K800",
+    "text_from": "From"
+  },
+  "price_logo_animation": {
+    "name_logo_animation": "Logo Animation",
+    "price_k1_200": "K1,200"
+  },
+  "price_3d_logo_animation": {
+    "name_3d_logo_animation": "3D Logo Animation",
+    "price_k2_000": "K2,000"
+  },
+  "price_video_editing": {
+    "name_video_editing": "Video Editing",
+    "price_k2_000": "K2,000",
+    "text_from": "From"
+  },
+  "price_3d_product_model": {
+    "name_3d_product_model": "3D Product Model",
+    "price_k7_000": "K7,000",
+    "text_from": "From"
+  },
+  "price_character_animation": {
+    "name_character_animation": "Character Animation",
+    "price_k7_000": "K7,000",
+    "text_from": "From"
+  },
+  "price_3d_animation": {
+    "name_3d_animation": "3D Animation",
+    "price_k7_000": "K7,000",
+    "text_from": "From"
+  },
+  "selected_logo_designs": {
+    "heading_selected_logo_designs": "Selected logo designs",
+    "copy_a_selection_from_jeremiah_s_design_portfolio_choose_a_log": "A selection from Jeremiah’s design portfolio. Choose a logo to explore the work."
+  },
+  "logo_axis_pro_services_logo_design": {
+    "text_axis_pro_services": "Axis Pro Services",
+    "axis_pro_services_link": "work/axis-pro.html",
+    "axis_pro_services_logo_design_replace_image": "",
+    "axis_pro_services_logo_design_image_description": "Axis Pro Services logo design"
+  },
+  "logo_lsk_clothing_logo_design": {
+    "text_lsk_clothing": "LSK Clothing",
+    "lsk_clothing_link": "work/lsk-clothing.html",
+    "lsk_clothing_logo_design_replace_image": "",
+    "lsk_clothing_logo_design_image_description": "LSK Clothing logo design"
+  },
+  "logo_richkay_innovations_services_logo_design": {
+    "text_richkay_innovations_services": "RichKay Innovations & Services",
+    "richkay_innovations_services_link": "work/richkay.html",
+    "richkay_innovations_services_logo_design_replace_image": "",
+    "richkay_innovations_services_logo_design_image_description": "RichKay Innovations & Services logo design"
+  },
+  "logo_line_linary_logo_design": {
+    "text_line_linary": "Line Linary",
+    "line_linary_link": "work/line-linary.html",
+    "line_linary_logo_design_replace_image": "",
+    "line_linary_logo_design_image_description": "Line Linary logo design"
+  },
+  "logo_euanna_s_pride_logo_design": {
+    "text_euanna_s_pride": "Euanna’s Pride",
+    "euanna_s_pride_link": "work/euannas-pride.html",
+    "euanna_s_pride_logo_design_replace_image": "",
+    "euanna_s_pride_logo_design_image_description": "Euanna’s Pride logo design"
+  },
+  "logo_glam_dynasty_logo_design": {
+    "text_glam_dynasty": "Glam Dynasty",
+    "glam_dynasty_link": "work/glam-dynasty.html",
+    "glam_dynasty_logo_design_replace_image": "",
+    "glam_dynasty_logo_design_image_description": "Glam Dynasty logo design"
+  },
+  "highlighted_work": {
+    "heading_highlighted_work": "Highlighted work",
+    "copy_client_projects_logo_design_and_selected_in_house_work_by": "Client projects, logo design and selected in-house work by Jeremiah Chiedza. Each project identifies its context. Open a project to view the artwork.",
+    "heading_axis_pro_services": "Axis Pro Services",
+    "copy_a_company_profile_visual_identity_and_coordinated_collate": "A company profile, visual identity and coordinated collateral. Explore three examples from the project.",
+    "text_branding_identity": "Branding & Identity",
+    "text_campaigns_print": "Campaigns & Print",
+    "text_social_advertising_campaigns": "Social & Advertising Campaigns",
+    "text_in_house_work_netone": "In-house Work · NetOne",
+    "explore_axis_pro_link": "work/axis-pro.html",
+    "link_label_explore_axis_pro": "Explore Axis Pro ↗"
+  },
+  "portfolio_card_axis_pro_services": {
+    "heading_axis_pro_services": "Axis Pro Services",
+    "copy_a_coordinated_visual_identity_company_profile_and_branded": "A coordinated visual identity, company profile and branded collateral for an integrated automotive solutions business.",
+    "text_company_profile_identity_and_collateral": "Company profile, identity and collateral",
+    "text_view_project": "View project ↗",
+    "axis_pro_services_link": "work/axis-pro.html",
+    "axis_pro_services_replace_image": ""
+  },
+  "portfolio_card_lsk_clothing": {
+    "heading_lsk_clothing": "LSK Clothing",
+    "copy_a_logo_and_visual_identity_for_a_lusaka_rooted_clothing_l": "A logo and visual identity for a Lusaka-rooted clothing label.",
+    "text_logo_and_brand_identity": "Logo and brand identity",
+    "text_view_project": "View project ↗",
+    "lsk_clothing_link": "work/lsk-clothing.html",
+    "lsk_clothing_replace_image": ""
+  },
+  "portfolio_card_richkay_innovations_services": {
+    "heading_richkay_innovations_services": "RichKay Innovations & Services",
+    "copy_a_logo_for_a_business_services_and_innovation_company": "A logo for a business services and innovation company.",
+    "text_logo_design": "Logo design",
+    "text_view_project": "View project ↗",
+    "richkay_innovations_services_link": "work/richkay.html",
+    "richkay_innovations_services_replace_image": ""
+  },
+  "portfolio_card_line_linary": {
+    "heading_line_linary": "Line Linary",
+    "copy_a_visual_identity_centred_on_a_monogram": "A visual identity centred on a monogram.",
+    "text_logo_design": "Logo design",
+    "text_view_project": "View project ↗",
+    "line_linary_link": "work/line-linary.html",
+    "line_linary_replace_image": ""
+  },
+  "portfolio_card_euanna_s_pride": {
+    "heading_euanna_s_pride": "Euanna’s Pride",
+    "copy_a_logo_combining_lettering_with_a_butterfly_motif": "A logo combining lettering with a butterfly motif.",
+    "text_logo_and_brand_identity": "Logo and brand identity",
+    "text_view_project": "View project ↗",
+    "euanna_s_pride_link": "work/euannas-pride.html",
+    "euanna_s_pride_replace_image": ""
+  },
+  "portfolio_card_glam_dynasty": {
+    "heading_glam_dynasty": "Glam Dynasty",
+    "copy_a_logo_for_a_beauty_and_fashion_retail_brand": "A logo for a beauty and fashion retail brand.",
+    "text_logo_design": "Logo design",
+    "text_view_project": "View project ↗",
+    "glam_dynasty_link": "work/glam-dynasty.html",
+    "glam_dynasty_replace_image": ""
+  },
+  "portfolio_card_muvi_satellite_decoder_campaign": {
+    "heading_muvi_satellite_decoder_campaign": "Muvi Satellite Decoder Campaign",
+    "copy_promotional_creative_for_a_satellite_decoder_campaign": "Promotional creative for a satellite decoder campaign.",
+    "text_print_and_campaign_design": "Print and campaign design",
+    "text_view_project": "View project ↗",
+    "muvi_satellite_decoder_campaign_link": "work/muvi-decoder.html",
+    "muvi_satellite_decoder_campaign_replace_image": ""
+  },
+  "portfolio_card_crispy_fresh_foods_smokes": {
+    "heading_crispy_fresh_foods_smokes": "Crispy Fresh Foods & Smokes",
+    "copy_food_led_promotional_design_for_a_fast_food_brand": "Food-led promotional design for a fast-food brand.",
+    "text_print_design": "Print design",
+    "text_view_project": "View project ↗",
+    "crispy_fresh_foods_smokes_link": "work/crispy-fresh.html",
+    "crispy_fresh_foods_smokes_replace_image": ""
+  },
+  "portfolio_card_mba_collateral_loans": {
+    "heading_mba_collateral_loans": "MBA Collateral Loans",
+    "copy_a_service_promotion_designed_for_print_and_digital_use": "A service promotion designed for print and digital use.",
+    "text_flyer_design": "Flyer design",
+    "text_view_project": "View project ↗",
+    "mba_collateral_loans_link": "work/mba-loans.html",
+    "mba_collateral_loans_replace_image": ""
+  },
+  "portfolio_card_seed_co_ku_farm": {
+    "heading_seed_co_ku_farm": "Seed Co — Ku Farm",
+    "copy_agricultural_campaign_creative_for_ku_farm": "Agricultural campaign creative for Ku Farm.",
+    "text_campaign_design": "Campaign design",
+    "text_view_project": "View project ↗",
+    "seed_co_ku_farm_link": "work/seed-co.html",
+    "seed_co_ku_farm_replace_image": ""
+  },
+  "portfolio_card_world_cup_countdown_campaign": {
+    "heading_world_cup_countdown_campaign": "World Cup Countdown Campaign",
+    "copy_selected_graphics_from_a_ten_day_countdown_campaign_for_t": "Selected graphics from a ten-day countdown campaign for the Qatar World Cup.",
+    "text_social_campaign_design": "Social campaign design",
+    "text_view_project": "View project ↗",
+    "world_cup_countdown_campaign_link": "work/world-cup.html",
+    "world_cup_countdown_campaign_replace_image": ""
+  },
+  "portfolio_card_covid_19_public_health_campaign": {
+    "heading_covid_19_public_health_campaign": "COVID-19 Public Health Campaign",
+    "copy_public_health_awareness_creative_for_social_and_print_use": "Public health awareness creative for social and print use.",
+    "text_awareness_campaign_design": "Awareness campaign design",
+    "text_view_project": "View project ↗",
+    "covid_19_public_health_campaign_link": "work/covid-awareness.html",
+    "covid_19_public_health_campaign_replace_image": ""
+  },
+  "portfolio_card_moonlight_social_ads": {
+    "heading_moonlight_social_ads": "Moonlight — Social Ads",
+    "copy_promotional_creative_for_emberline_s_own_comic_moonlight": "Promotional creative for Emberline’s own comic, Moonlight.",
+    "text_comic_promotion": "Comic promotion",
+    "text_view_project": "View project ↗",
+    "moonlight_social_ads_link": "work/moonlight-promotion.html",
+    "moonlight_social_ads_replace_image": ""
+  },
+  "portfolio_card_netone_monthly_newsletter": {
+    "heading_netone_monthly_newsletter": "NetOne Monthly Newsletter",
+    "copy_editorial_cover_design_for_netone_s_internal_newsletter_c": "Editorial cover design for NetOne’s internal newsletter. Created by Jeremiah in his in-house role at NetOne.",
+    "text_newsletter_and_document_design": "Newsletter and document design",
+    "text_view_project": "View project ↗",
+    "netone_monthly_newsletter_link": "work/netone-newsletter.html",
+    "netone_monthly_newsletter_replace_image": ""
+  },
+  "portfolio_card_netone_foundation_vehicle_branding": {
+    "heading_netone_foundation_vehicle_branding": "NetOne Foundation Vehicle Branding",
+    "copy_a_branded_vehicle_presentation_for_netone_foundation_crea": "A branded vehicle presentation for NetOne Foundation. Created by Jeremiah in his in-house role at NetOne.",
+    "text_vehicle_branding": "Vehicle branding",
+    "text_view_project": "View project ↗",
+    "netone_foundation_vehicle_branding_link": "work/netone-foundation.html",
+    "netone_foundation_vehicle_branding_replace_image": ""
+  },
+  "portfolio_card_netone_group_communications": {
+    "heading_netone_group_communications": "NetOne Group Communications",
+    "copy_corporate_and_occasion_based_graphics_created_by_jeremiah": "Corporate and occasion-based graphics. Created by Jeremiah in his in-house role at NetOne.",
+    "text_corporate_communication_design": "Corporate communication design",
+    "text_view_project": "View project ↗",
+    "netone_group_communications_link": "work/netone-group.html",
+    "netone_group_communications_replace_image": ""
+  },
+  "start_a_project": {
+    "heading_start_a_project": "Start a project",
+    "copy_tell_us_what_you_re_building_and_we_ll_get_back_to_you": "Tell us what you're building and we'll get back to you.",
+    "copy_260_963_091_467": "+260 963 091 467",
+    "whatsapp_us_link": "https://wa.me/260963091467",
+    "link_label_whatsapp_us": "WhatsApp us",
+    "email_us_link": "mailto:emberlinestudios929@gmail.com",
+    "link_label_email_us": "Email us"
+  },
+  "stories_built_in_zambia": {
+    "copy_creative_studio_lusaka_zambia": "Creative Studio · Lusaka, Zambia",
+    "heading_stories_built_in_zambia": "Stories Built in Zambia.",
+    "copy_emberline_studios_is_a_zambian_creative_studio_producing_": "Emberline Studios is a Zambian creative studio producing original comics, animation and film, alongside branding and design for businesses and organisations. From projects like Escaping Lusaka and Moonlight to commercial creative work, we build bold ideas with a distinctly Zambian voice."
+  },
+  "navigation_links": {
+    "link_label_emberline": "← Emberline",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "link_label_services": "Services",
+    "link_label_pricing": "Pricing",
+    "link_label_work": "Work",
+    "link_label_logos": "Logos",
+    "link_label_contact": "Contact",
+    "link_label_get_in_touch": "Get in touch"
+  },
+  "featured_release_or_work": {
+    "artwork_link": "work/axis-pro.html",
+    "axis_pro_branded_collateral_mockups_replace_image": "",
+    "axis_pro_branded_collateral_mockups_image_description": "Axis Pro branded collateral mockups"
+  },
+  "footer_and_social_links": {
+    "whatsapp_link": "https://wa.me/260963091467",
+    "link_label_whatsapp": "WhatsApp",
+    "instagram_link": "https://www.instagram.com/emberlinestudios_comics/",
+    "link_label_instagram": "Instagram"
+  }
+}

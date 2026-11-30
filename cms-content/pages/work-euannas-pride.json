@@ -1,0 +1,29 @@
+{
+  "page_copy": {
+    "copy_logo_design_portfolio": "Logo design portfolio",
+    "heading_euanna_s_pride": "Euanna’s Pride",
+    "copy_a_logo_combining_lettering_with_a_butterfly_motif": "A logo combining lettering with a butterfly motif.",
+    "copy_logo_and_brand_identity": "Logo and brand identity",
+    "emberline_creatives_link": "../creatives.html",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "all_work_link": "../creatives.html#work",
+    "link_label_all_work": "← All work"
+  },
+  "gallery_euanna_s_pride_logo": {
+    "text_euanna_s_pride_logo": "Euanna’s Pride logo",
+    "euanna_s_pride_euanna_s_pride_logo_replace_image": "",
+    "euanna_s_pride_euanna_s_pride_logo_image_description": "Euanna’s Pride: Euanna’s Pride logo"
+  },
+  "call_to_action": {
+    "heading_have_a_similar_project_in_mind": "Have a similar project in mind?",
+    "copy_tell_us_what_you_need_your_timeline_and_the_materials_you": "Tell us what you need, your timeline and the materials you already have.",
+    "discuss_your_project_link": "https://wa.me/260963091467",
+    "link_label_discuss_your_project": "Discuss your project",
+    "view_starting_rates_link": "../creatives.html#pricing",
+    "link_label_view_starting_rates": "View starting rates"
+  },
+  "footer_and_social_links": {
+    "contact_link": "../contact.html",
+    "link_label_contact": "Contact"
+  }
+}

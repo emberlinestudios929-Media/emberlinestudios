@@ -1,0 +1,34 @@
+{
+  "page_copy": {
+    "copy_design_portfolio": "Design portfolio",
+    "heading_world_cup_countdown_campaign": "World Cup Countdown Campaign",
+    "copy_selected_graphics_from_a_ten_day_countdown_campaign_for_t": "Selected graphics from a ten-day countdown campaign for the Qatar World Cup.",
+    "copy_social_campaign_design": "Social campaign design",
+    "emberline_creatives_link": "../creatives.html",
+    "link_label_emberline_creatives": "Emberline Creatives",
+    "all_work_link": "../creatives.html#work",
+    "link_label_all_work": "← All work"
+  },
+  "gallery_one_day_countdown_graphic": {
+    "text_one_day_countdown_graphic": "One-day countdown graphic",
+    "world_cup_countdown_campaign_one_day_countdown_graphic_replace": "",
+    "world_cup_countdown_campaign_one_day_countdown_graphic_image_d": "World Cup Countdown Campaign: One-day countdown graphic"
+  },
+  "gallery_two_day_countdown_graphic": {
+    "text_two_day_countdown_graphic": "Two-day countdown graphic",
+    "world_cup_countdown_campaign_two_day_countdown_graphic_replace": "",
+    "world_cup_countdown_campaign_two_day_countdown_graphic_image_d": "World Cup Countdown Campaign: Two-day countdown graphic"
+  },
+  "call_to_action": {
+    "heading_have_a_similar_project_in_mind": "Have a similar project in mind?",
+    "copy_tell_us_what_you_need_your_timeline_and_the_materials_you": "Tell us what you need, your timeline and the materials you already have.",
+    "discuss_your_project_link": "https://wa.me/260963091467",
+    "link_label_discuss_your_project": "Discuss your project",
+    "view_starting_rates_link": "../creatives.html#pricing",
+    "link_label_view_starting_rates": "View starting rates"
+  },
+  "footer_and_social_links": {
+    "contact_link": "../contact.html",
+    "link_label_contact": "Contact"
+  }
+}

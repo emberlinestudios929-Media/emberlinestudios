@@ -1,0 +1,25 @@
+{
+  "page_copy": {
+    "heading_emberline_studios": "Emberline Studios"
+  },
+  "studio": {
+    "text_original_worlds": "Original Worlds",
+    "heading_studio": "Studio",
+    "copy_comics_animation_film": "Comics · Animation · Film",
+    "text_enter_studio": "Enter Studio →",
+    "studio_link": "studio.html"
+  },
+  "creatives": {
+    "text_design_services": "Design Services",
+    "heading_creatives": "Creatives",
+    "copy_branding_design_print": "Branding · Design · Print",
+    "text_enter_creatives": "Enter Creatives →",
+    "creatives_link": "creatives.html"
+  },
+  "footer_and_social_links": {
+    "whatsapp_link": "https://wa.me/260963091467",
+    "link_label_whatsapp": "WhatsApp",
+    "instagram_link": "https://www.instagram.com/emberlinestudios_comics/",
+    "link_label_instagram": "Instagram"
+  }
+}
