@@ -23,3 +23,13 @@ content:
       - name: readerUrl
         label: Reader link (HTTPS, blank until ready)
         type: string
+      - name: pagesDrawn
+        label: Pages drawn (optional)
+        type: number
+        options:
+          min: 0
+      - name: totalPages
+        label: Final total pages (leave blank until locked)
+        type: number
+        options:
+          min: 1

@@ -19,8 +19,39 @@
       return url.protocol === 'https:' && !url.username && !url.password ? url.href : null;
     } catch { return null; }
   }
+  function count(raw, minimum) {
+    if (typeof raw !== 'number' && (typeof raw !== 'string' || !/^\d+$/.test(raw.trim()))) return null;
+    const n = Number(raw);
+    return Number.isSafeInteger(n) && n >= minimum ? n : null;
+  }
+  function paintProgress(model) {
+    const drawn = count(model.pagesDrawn, 0);
+    const total = count(model.totalPages, 1);
+    const validTotal = total !== null && (drawn === null || drawn <= total);
+    const percent = drawn !== null && validTotal ? Number(BigInt(drawn) * 100n / BigInt(total)) : null;
+    const show = (key, text) => {
+      const row = document.querySelector('[data-cms-' + key + '-row]');
+      const value = document.querySelector('[data-cms-' + key + ']');
+      if (row) row.hidden = text === null;
+      if (value) value.textContent = text ?? '';
+    };
+    show('total', validTotal ? String(total) : null);
+    show('drawn', drawn === null ? null : validTotal ? drawn + ' of ' + total : String(drawn));
+    const row = document.querySelector('[data-cms-progress-row]');
+    const label = document.querySelector('[data-cms-progress-label]');
+    const bar = document.querySelector('[data-cms-progress-bar]');
+    const fill = document.querySelector('[data-cms-progress-fill]');
+    if (row) row.hidden = percent === null;
+    if (label) label.textContent = percent === null ? '' : percent + '% of pages drawn';
+    if (fill) fill.style.width = percent === null ? '0%' : percent + '%';
+    if (bar) {
+      if (percent === null) bar.removeAttribute('aria-valuenow');
+      else bar.setAttribute('aria-valuenow', String(percent));
+    }
+  }
   function paint(model, localImage) {
     if (!model || typeof model !== 'object' || Array.isArray(model)) return;
+    paintProgress(model);
     const synopsis = clean(model.synopsis);
     if (story && synopsis && synopsis !== originalStory) {
       story.replaceChildren(...synopsis.split(/\n\s*\n/).map(text => {
