@@ -1,0 +1,25 @@
+media:
+  input: assets/cms/escaping-lusaka
+  output: /assets/cms/escaping-lusaka
+  extensions: [png, jpg, jpeg, webp, avif]
+  rename: safe
+content:
+  - name: escaping-lusaka
+    label: Escaping Lusaka
+    type: file
+    path: cms-content/escaping-lusaka.json
+    fields:
+      - name: cover
+        label: Cover image (optional override)
+        type: image
+      - name: synopsis
+        label: Public synopsis
+        type: text
+        required: true
+      - name: status
+        label: Public status
+        type: string
+        required: true
+      - name: readerUrl
+        label: Reader link (HTTPS, blank until ready)
+        type: string
