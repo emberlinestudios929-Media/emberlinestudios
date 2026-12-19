@@ -1,0 +1,92 @@
+{
+  "hook": "The city is falling. Maya is still recording.",
+  "commercial": "Identity, print, digital campaigns and motion design from Lusaka, Zambia.",
+  "service_0": "Logos, colour, typography and a practical guide for using the identity across print and digital.",
+  "service_1": "Campaign concepts, launch posters, social assets and large-format graphics for the street.",
+  "service_2": "Company profiles, annual reports, brochures and print-ready publications with a clear reading order.",
+  "service_3": "Logo animation, moving posters and short films for social feeds, presentations and events.",
+  "service_4": "Character development, cover artwork, visual storytelling and storyboards for your production.",
+  "service_5": "Responsive portfolio and campaign sites with interactive art direction and motion.",
+  "escaping-lusaka": {
+    "title": "Escaping Lusaka",
+    "featured": false,
+    "hidden": false
+  },
+  "fantasia": {
+    "title": "Fantasia",
+    "featured": false,
+    "hidden": false,
+    "description": "A knight kneels at a sealed door. On the other side lies a history that refuses to stay buried. Follow Dastan Hover into the world of the Bowery King.",
+    "cover": ""
+  },
+  "kuli-kuli": {
+    "title": "Kuli//Kuli",
+    "featured": false,
+    "hidden": false,
+    "description": "Two fighters. A live broadcast. Every move watched by a crowd hungry for the next round. Step into the Circuit through the first artwork for Kuli//Kuli.",
+    "cover": ""
+  },
+  "blazing-red": {
+    "title": "Blazing Red",
+    "featured": false,
+    "hidden": false,
+    "description": "High above San Francisco, the last light catches a flash of red. Meet Keith Jackson in the first volume of Blazing Red.",
+    "cover": ""
+  },
+  "adams-road-trip": {
+    "title": "Adam’s Road Trip",
+    "featured": false,
+    "hidden": false,
+    "description": "Windows down, a packed car and the whole road ahead. Ride along with Adam Mwale, then see how the character takes shape from every angle.",
+    "cover": ""
+  },
+  "great-expectations": {
+    "title": "Great Expectations",
+    "featured": false,
+    "hidden": false,
+    "description": "Mukuka chose a steady job and put his music aside. Now the silence at home is getting harder to ignore. A short film written and directed by Jeremiah Chiedza.",
+    "cover": ""
+  },
+  "lazarus": {
+    "title": "Lazarus Labyrinth",
+    "featured": false,
+    "hidden": false,
+    "description": "A special operations team enters a place where memory is unreliable and the rules of space begin to break. Inside the labyrinth, a familiar face could be the most dangerous thing of all.",
+    "cover": ""
+  },
+  "moonlight": {
+    "title": "Moonlight",
+    "featured": false,
+    "hidden": false,
+    "description": "Four unlikely allies rise against the Phantom God who rules their broken world. Start with Rebirth, the first issue of Jeremiah Chiedza’s debut manga series.",
+    "cover": ""
+  },
+  "axis-pro": {
+    "title": "Axis Pro Services",
+    "featured": false,
+    "hidden": false,
+    "description": "How do you put workshop repairs, vehicle sales and logistics in one document? We gave each service a clear place in the profile and carried the same navy, gold and white hierarchy from cover to closing page.",
+    "cover": ""
+  },
+  "in-motion": {
+    "title": "Emberline in Motion",
+    "featured": false,
+    "hidden": false,
+    "description": "An eight-second motion piece built around one portrait. The orange trail leads the eye across the frame, then clears space for the type to land on the beat.",
+    "cover": ""
+  },
+  "cinematic-editorial": {
+    "title": "Cinematic Editorial",
+    "featured": false,
+    "hidden": false,
+    "description": "A type specimen cast in amber. A flower caught in motion. Each poster starts with a single image. A fixed logo position, short headlines and a shared palette hold the series together.",
+    "cover": ""
+  },
+  "world-building": {
+    "title": "Behind the Worlds",
+    "featured": false,
+    "hidden": false,
+    "description": "Three covers with three different rhythms. The stillness of a temple, a rooftop leap and a pair of fighters in a broadcast arena. Compare the line work with the final colour passes.",
+    "cover": ""
+  }
+}

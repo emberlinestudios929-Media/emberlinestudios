@@ -10,3 +10,13 @@ Use [Pages CMS](https://app.pagescms.org/) with the Emberline repository. Check 
 - **Guardrails:** Blank website or image fields keep the original text or artwork. Layout, navigation structure, contact-form behaviour, SEO metadata, and the number of existing page sections and gallery slots remain in code. The News & Blog Posts list can grow without code.
 - **Links:** Website links accept HTTPS, existing same-site paths, local anchors, email and phone links. Reload an entry after a branch/config update to see new fields.
 - **Maintainers:** Shared CMS bindings are keyed to existing markup in `assets/cms/site-bindings.json`; structural changes to a page should update the corresponding bindings. News and RSS are rendered by the existing GitHub Pages Jekyll build; a plain static file server does not render Liquid.
+
+## Cinematic home and showcase
+
+The homepage now loads the two divisions at /#studios and /#creatives. Use **Showcase projects and services** for project descriptions, titles, service descriptions, hero lines, listing visibility, ordering and cover replacements. The separate **Escaping Lusaka** entry still controls the synopsis, status, reader, progress and optional project cover. The original and its pencil layer stay paired in the interactive hero. The poster product and entrance use the original. Replacement artwork is public.
+
+**Website pages → Home** still controls the two entrance titles, actions, destinations and social URLs. The original default values map to the new entrance labels and routes. Intro text fields for the old layout have been retired. The other Website pages entries continue to manage their respective standalone HTML pages. News and the portfolio remain linked in the menu. The pricing and full portfolio pages are linked from Creatives. Keep GitHub Pages on the main branch root with Jekyll enabled for news and RSS.
+
+The public forms use the contact page’s existing Formspree endpoint. The private preview database and Studio Desk are separate. Never put preview credentials or messages in this repository.
+
+For design changes use Node 24 in _portal, run npm install then npm run build and commit the source plus assets/emberline. Pages CMS updates read the JSON directly and require no JavaScript rebuild. The root index.html preserves the metadata and tag configuration. Static media is in a/ and font/. Keep node_modules out of Git.

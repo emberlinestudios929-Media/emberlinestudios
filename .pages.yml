@@ -34,6 +34,280 @@ media:
   - avif
   rename: random
 content:
+- name: showcase
+  type: file
+  path: cms-content/showcase.json
+  label: Showcase projects and services
+  operations: false
+  fields:
+  - name: hook
+    label: Studios hero line
+    type: string
+  - name: commercial
+    label: Creatives hero description
+    type: text
+  - name: service_0
+    label: Brand identity
+    type: text
+  - name: service_1
+    label: Graphic design
+    type: text
+  - name: service_2
+    label: Editorial design
+    type: text
+  - name: service_3
+    label: Motion design
+    type: text
+  - name: service_4
+    label: Illustration
+    type: text
+  - name: service_5
+    label: Web design
+    type: text
+  - name: escaping-lusaka
+    label: Escaping Lusaka
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+  - name: fantasia
+    label: Fantasia
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: kuli-kuli
+    label: Kuli//Kuli
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: blazing-red
+    label: Blazing Red
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: adams-road-trip
+    label: Adam’s Road Trip
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: great-expectations
+    label: Great Expectations
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: lazarus
+    label: Lazarus Labyrinth
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: moonlight
+    label: Moonlight
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: axis-pro
+    label: Axis Pro Services
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: in-motion
+    label: Emberline in Motion
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: cinematic-editorial
+    label: Cinematic Editorial
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
+  - name: world-building
+    label: Behind the Worlds
+    type: object
+    fields:
+    - name: title
+      label: Display title
+      type: string
+    - name: featured
+      label: Show first
+      type: boolean
+    - name: hidden
+      label: Hide from listings
+      type: boolean
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Replacement cover
+      type: image
+      options:
+        media: website
 - name: escaping-lusaka
   label: Escaping Lusaka
   type: file
