@@ -1,0 +1,26 @@
+{
+  "note": "Downloads and checkout are handled by Gumroad. Prices in US dollars.",
+  "products": [
+    {
+      "title": "Moonlight · Issue 1",
+      "price": "Free",
+      "cover": "/a/read-03.jpg",
+      "link": "https://emberlinestudios.gumroad.com/l/ihbpd",
+      "published": true
+    },
+    {
+      "title": "Moonlight · Issues 1–3",
+      "price": "US$7.99+",
+      "cover": "/a/moon.webp",
+      "link": "https://emberlinestudios.gumroad.com/l/Moonlight",
+      "published": true
+    },
+    {
+      "title": "Escaping Lusaka · Poster pair",
+      "price": "US$1+",
+      "cover": "/a/escaping-original.webp",
+      "link": "https://emberlinestudios.gumroad.com/l/abuxo",
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "projects": [
+    {
+      "title": "Axis Pro Services",
+      "slug": "axis-pro",
+      "published": true,
+      "featured": false,
+      "category": "Print",
+      "format": "Company profile",
+      "description": "How do you put workshop repairs, vehicle sales and logistics in one document? We gave each service a clear place in the profile and carried the same navy, gold and white hierarchy from cover to closing page.",
+      "cover": "/a/axis-01.jpg",
+      "coverAlt": "",
+      "gallery": [],
+      "pages": [
+        "/a/axis-02.jpg",
+        "/a/axis-03.jpg",
+        "/a/axis-04.jpg",
+        "/a/axis-05.jpg",
+        "/a/axis-06.jpg",
+        "/a/axis-07.jpg",
+        "/a/axis-08.jpg",
+        "/a/axis-09.jpg",
+        "/a/axis-10.jpg"
+      ],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "useReel": false
+    },
+    {
+      "title": "Emberline in Motion",
+      "slug": "in-motion",
+      "published": true,
+      "featured": false,
+      "category": "Motion",
+      "format": "Motion design",
+      "description": "An eight-second motion piece built around one portrait. The orange trail leads the eye across the frame, then clears space for the type to land on the beat.",
+      "cover": "/a/motion.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/post2.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "useReel": true
+    },
+    {
+      "title": "Cinematic Editorial",
+      "slug": "cinematic-editorial",
+      "published": true,
+      "featured": false,
+      "category": "Campaign",
+      "format": "Art direction & social design",
+      "description": "A type specimen cast in amber. A flower caught in motion. Each poster starts with a single image. A fixed logo position, short headlines and a shared palette hold the series together.",
+      "cover": "/a/identity.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/post4.webp",
+        "/a/post9.webp",
+        "/a/post12.webp",
+        "/a/post6.webp",
+        "/a/post14.webp",
+        "/a/post7.webp",
+        "/a/post15.webp",
+        "/a/post10.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "useReel": false
+    },
+    {
+      "title": "Behind the Worlds",
+      "slug": "world-building",
+      "published": true,
+      "featured": false,
+      "category": "Illustration",
+      "format": "Comic cover design",
+      "description": "Three covers with three different rhythms. The stillness of a temple, a rooftop leap and a pair of fighters in a broadcast arena. Compare the line work with the final colour passes.",
+      "cover": "/a/temple.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/fantasia-draw.webp",
+        "/a/fantasia.webp",
+        "/a/red-draw.webp",
+        "/a/red.webp",
+        "/a/kuli-draw.webp",
+        "/a/kuli.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "useReel": false
+    }
+  ]
+}

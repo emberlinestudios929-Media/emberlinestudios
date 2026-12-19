@@ -1,6 +1,5 @@
 'use client'
 import {useEffect,useRef,useState} from 'react'
-import {pic} from './catalog'
 export function Particles(){
  const ref=useRef<HTMLCanvasElement>(null)
  useEffect(()=>{
@@ -38,7 +37,7 @@ export function Sound(){
  }
  return <button className={'sound micro '+(on?'playing':'')} aria-pressed={on} aria-label={on?'Mute ambience':'Play ambience'} onClick={change}><span className="waves">{[0,1,2,3,4].map(i=><i key={i} style={{animationDelay:-i*.23+'s'}}/>)}</span><span>Sound {on?'on':'off'}</span></button>
 }
-export function Pencil({full}:{full:boolean}){
+export function Pencil({full,hero}:{full:boolean,hero:{art:string,alt:string,pencil:string}}){
  const art=useRef<HTMLDivElement>(null)
  useEffect(()=>{
   const node=art.current!,host=node.parentElement!
@@ -61,7 +60,7 @@ export function Pencil({full}:{full:boolean}){
   host.addEventListener('pointermove',move);host.addEventListener('pointerdown',move);host.addEventListener('pointerleave',hide)
   return()=>{clearTimeout(timer);cancelAnimationFrame(raf);host.removeEventListener('pointermove',move);host.removeEventListener('pointerdown',move);host.removeEventListener('pointerleave',hide)}
  },[])
- return <div className="clawArt" ref={art}><img src={pic('escaping-original')} alt="A giant claw grips the glass tower above Lusaka"/><div className={'pencils '+(full?'all':'')}><img src={pic('escaping-pencil')} alt="Graphite study of the tower"/></div></div>
+ return <div className="clawArt" ref={art}><img src={hero.art} alt={hero.alt}/>{hero.pencil&&<div className={"pencils "+(full?"all":"")}><img src={hero.pencil} alt="Pencil study"/></div>}</div>
 }
 export function Clock(){
  const [time,set]=useState('')

@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "title": "Brand identity",
+      "cover": "/a/identity.webp",
+      "description": "Logos, colour, typography and a practical guide for using the identity across print and digital."
+    },
+    {
+      "title": "Graphic design",
+      "cover": "/a/flower.webp",
+      "description": "Campaign concepts, launch posters, social assets and large-format graphics for the street."
+    },
+    {
+      "title": "Editorial design",
+      "cover": "/a/book.webp",
+      "description": "Company profiles, annual reports, brochures and print-ready publications with a clear reading order."
+    },
+    {
+      "title": "Motion design",
+      "cover": "/a/motion.webp",
+      "description": "Logo animation, moving posters and short films for social feeds, presentations and events."
+    },
+    {
+      "title": "Illustration",
+      "cover": "/a/pencil.webp",
+      "description": "Character development, cover artwork, visual storytelling and storyboards for your production."
+    },
+    {
+      "title": "Web design",
+      "cover": "/a/portal.webp",
+      "description": "Responsive portfolio and campaign sites with interactive art direction and motion."
+    }
+  ]
+}

@@ -154,8 +154,8 @@ header nav{gap:clamp(28px,3.4vw,72px)}
 .tile h3,.shop h3{font-size:clamp(21px,1.92vw,45px);margin:23px 0 8px;display:flex;justify-content:space-between;align-items:center}
 .tile h3 svg,.shop a p{color:var(--gold)}
 .tile span,.note,.workflow p,.info p,.svc p,.feature p,.behind p{color:#ccc6c0}
-.tile:has([src*='axis'])>div,.tile:has([src*='motion.webp'])>div,.tile:has([src*='identity.webp'])>div,.tile:has([src*='temple.webp'])>div{aspect-ratio:1.52}
-.tiles:has([src*='axis']),.tiles:has([src*='motion.webp']),.tiles:has([src*='identity.webp']),.tiles:has([src*='temple.webp']){grid-template-columns:repeat(2,minmax(0,1fr))}
+.clientTiles .tile>div{aspect-ratio:1.52}
+.tiles.clientTiles{grid-template-columns:repeat(2,minmax(0,1fr))}
 .tile img[src*='motion.webp']{object-position:center 14%}
 .shop a p{display:flex;gap:10px;align-items:center}
 .note{font-size:15px;margin-top:38px}
@@ -280,7 +280,7 @@ footer{background:#080707;padding-bottom:3vw;padding-top:6vw}
  .strip{height:86vw}.cut img{--bleed:9vw;transform:skewX(-11deg)}
  .strip small{transform:skew(-11deg);left:0;font-size:11px}.strip b{display:none}
  .dots{margin:52px 0 0}.slider .round{width:38px}
- .tiles,.tiles:has([src]){grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 13px}
+ .tiles,.tiles.clientTiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 13px}
  .tile h3,.shop h3{font-size:19px;letter-spacing:-.035em;margin:14px 0 4px}
  .tile span{font-size:14px;line-height:1.1;display:block}.tile h3 svg{width:15px}
  .filters{gap:14px;font-size:10px;letter-spacing:.03em;margin-bottom:30px}
@@ -333,3 +333,20 @@ footer{background:#080707;padding-bottom:3vw;padding-top:6vw}
 .socialLine{display:flex;gap:18px 32px;flex-wrap:wrap;margin-bottom:36px;color:#ffe4c6}
 .socialLine a:hover,.moreLink:hover{color:white}
 .info p{white-space:pre-line}
+
+/* CMS artwork and variable-length lists */
+.clawArt img{object-fit:cover}
+.heroText h1{white-space:pre-line}
+.heroText h1,.info h1,.shop h3,.tile h3,.nextProject h2,.svc button{overflow-wrap:anywhere}
+.strip small{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.dots{flex-wrap:wrap;padding-inline:5vw}
+.tiles.few{grid-template-columns:repeat(auto-fit,minmax(0,1fr));width:min(76%,760px);margin:0 auto 30px}
+.tiles.few>.tile:only-child{width:min(100%,410px);margin:auto}
+.tiles>.note{grid-column:1/-1;text-align:center}
+.info .cta+.cta{display:flex}
+
+/* Keep fallback links available if the entry bundle fails to start. */
+@media (scripting:enabled){
+ #emberline>nav:only-child{animation:showFallback 0s 2s backwards}
+ @keyframes showFallback{from{visibility:hidden}to{visibility:visible}}
+}

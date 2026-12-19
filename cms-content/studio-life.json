@@ -1,0 +1,22 @@
+{
+  "behindTitle": "Escaping Lusaka",
+  "teaser": "Follow an Escaping Lusaka page from a pencil sketch at the drawing board to digital line work.",
+  "sketchText": "Before the ink, Jeremiah blocks out each page in pencil. The space between two panels decides how long the reader waits for the next moment.",
+  "sketches": [
+    "/a/desk0.webp",
+    "/a/desk1.webp",
+    "/a/desk2.webp",
+    "/a/desk3.webp"
+  ],
+  "lineText": "The rough page moves onto the screen. Faces, buildings and movement come into focus, one panel at a time.",
+  "lines": [
+    "/a/page1.webp",
+    "/a/page2.webp",
+    "/a/wilson.webp"
+  ],
+  "portrait": "/a/jay.webp",
+  "aboutTitle": "We tell our own stories.",
+  "bio": "Emberline Studios is an independent Zambian studio founded by writer, illustrator and filmmaker Jeremiah Chiedza. Our first manga, Moonlight, began as a personal project. Today we tell stories through comics, film and animation.\n\nWe want African artists to keep their voice and their credit as their work travels.",
+  "camera": "/a/camera.webp",
+  "clientText": "Our design team brings the same attention to composition, rhythm and storytelling to identities, publications and motion work for clients."
+}

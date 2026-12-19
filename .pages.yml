@@ -33,281 +33,519 @@ media:
   - webp
   - avif
   rename: random
+- name: artwork
+  label: Showcase artwork and video
+  input: a
+  output: /a
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - avif
+  - gif
+  - mp4
+  - webm
+  rename: random
 content:
-- name: showcase
+- name: studios
+  label: Studios projects
   type: file
-  path: cms-content/showcase.json
-  label: Showcase projects and services
+  path: cms-content/studios.json
   operations: false
   fields:
+  - name: projects
+    label: Projects
+    type: object
+    description: Drag to reorder. Saved files and uploads are public on GitHub, even with publishing off. A published
+      project needs a unique slug, title, category and cover.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+      options:
+        maxlength: 100
+    - name: slug
+      label: Link slug
+      type: string
+      description: Unique across both lists, e.g. black-corvette. Keep this unchanged after sharing the link.
+      required: true
+      pattern: ^(?!(?:home|studios|worlds|comics|film|animation|behind|store|creatives|services|work|brief|about|contact|desk|news)$)[a-z0-9]+(?:-[a-z0-9]+)*$
+      options:
+        maxlength: 80
+    - name: published
+      label: Publish on website
+      type: boolean
+      description: Turn on to show this entry after saving.
+      default: false
+    - name: featured
+      label: Show first
+      type: boolean
+      description: Featured projects come first in list order.
+      default: false
+    - name: category
+      label: Category
+      type: select
+      required: true
+      options:
+        values:
+        - Comics
+        - Film
+        - Animation
+    - name: format
+      label: Short label
+      type: string
+      description: For example, Supernatural thriller
+    - name: description
+      label: Description
+      type: text
+      description: Leave blank for Escaping Lusaka to use its production synopsis.
+    - name: cover
+      label: Cover
+      type: image
+      description: The selected Studios project also supplies the hero. Escaping Lusaka uses its production override
+        when this is the original cover.
+      required: true
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+    - name: coverAlt
+      label: Cover description for screen readers
+      type: string
+    - name: gallery
+      label: Gallery images
+      type: image
+      description: The cover appears first. Add, remove or reorder the remaining artwork here.
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+      list: true
+    - name: pages
+      label: Free reader pages
+      type: image
+      description: Add each page in reading order to enable the free reader. All files are public.
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+      list: true
+    - name: readerLabel
+      label: Reader label
+      type: string
+      description: For example, Issue 1
+    - name: video
+      label: Trailer
+      type: file
+      description: Upload a short MP4 or WebM. Use the project link for a hosted film.
+      options:
+        media: artwork
+        extensions:
+        - mp4
+        - webm
+    - name: link
+      label: External link
+      type: string
+      description: Full HTTPS address.
+      pattern: ^(?:https://[^\s/]+(?:/[^\s]*)?)?$
+    - name: linkLabel
+      label: External link text
+      type: string
+- name: creatives
+  label: Creatives projects
+  type: file
+  path: cms-content/creatives.json
+  operations: false
+  fields:
+  - name: projects
+    label: Projects
+    type: object
+    description: Drag to reorder. Saved files and uploads are public on GitHub, even with publishing off. A published
+      project needs a unique slug, title, category and cover.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+      options:
+        maxlength: 100
+    - name: slug
+      label: Link slug
+      type: string
+      description: Unique across both lists, e.g. black-corvette. Keep this unchanged after sharing the link.
+      required: true
+      pattern: ^(?!(?:home|studios|worlds|comics|film|animation|behind|store|creatives|services|work|brief|about|contact|desk|news)$)[a-z0-9]+(?:-[a-z0-9]+)*$
+      options:
+        maxlength: 80
+    - name: published
+      label: Publish on website
+      type: boolean
+      description: Turn on to show this entry after saving.
+      default: false
+    - name: featured
+      label: Show first
+      type: boolean
+      description: Featured projects come first in list order.
+      default: false
+    - name: category
+      label: Category
+      type: select
+      required: true
+      options:
+        values:
+        - Print
+        - Motion
+        - Campaign
+        - Illustration
+        - Brand identity
+        - Digital
+        - Web design
+        - Photography
+        - Other
+    - name: format
+      label: Short label
+      type: string
+      description: For example, Company profile
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Cover
+      type: image
+      description: Choose or upload the main image.
+      required: true
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+    - name: coverAlt
+      label: Cover description for screen readers
+      type: string
+    - name: gallery
+      label: Gallery images
+      type: image
+      description: The cover appears first. Add, remove or reorder the remaining artwork here.
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+      list: true
+    - name: pages
+      label: Flipbook spreads
+      type: image
+      description: The cover is page one. Add interior spreads in order to enable a flipbook.
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+      list: true
+    - name: useReel
+      label: Use the Creatives reel when project video is empty
+      type: boolean
+      default: false
+    - name: video
+      label: Project video
+      type: file
+      description: Upload a short MP4 or WebM. Use the project link for a hosted film.
+      options:
+        media: artwork
+        extensions:
+        - mp4
+        - webm
+    - name: link
+      label: External link
+      type: string
+      description: Full HTTPS address.
+      pattern: ^(?:https://[^\s/]+(?:/[^\s]*)?)?$
+    - name: linkLabel
+      label: External link text
+      type: string
+- name: showcase
+  label: Heroes and reel
+  type: file
+  path: cms-content/showcase.json
+  operations: false
+  fields:
+  - name: heroSlug
+    label: Studios hero project
+    type: string
+    description: Paste the link slug of a published Studios project. Change the hook and replace or clear the pencil
+      layer when changing projects.
+    required: true
+    pattern: ^(?!(?:home|studios|worlds|comics|film|animation|behind|store|creatives|services|work|brief|about|contact|desk|news)$)[a-z0-9]+(?:-[a-z0-9]+)*$
   - name: hook
     label: Studios hero line
-    type: string
+    type: text
+  - name: studioArt
+    label: Studios artwork override
+    type: image
+    description: Leave empty to follow the selected cover. Also used on the split entrance.
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: pencil
+    label: Pencil reveal
+    type: image
+    description: Use the same size and composition as the finished artwork. Clear to disable the effect.
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: commercialTitle
+    label: Creatives headline
+    type: text
+    description: Use a line break to set the second line.
+    required: true
   - name: commercial
-    label: Creatives hero description
+    label: Creatives description
     type: text
-  - name: service_0
-    label: Brand identity
+  - name: creativeArt
+    label: Creatives hero and entrance
+    type: image
+    required: true
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: reel
+    label: Site reel
+    type: file
+    description: Choose MP4 or WebM. Clear to hide reel buttons.
+    options:
+      media: artwork
+      extensions:
+      - mp4
+      - webm
+  - name: reelTitle
+    label: Reel title
+    type: string
+- name: services
+  label: Creative services
+  type: file
+  path: cms-content/services.json
+  operations: false
+  fields:
+  - name: services
+    label: Services
+    type: object
+    description: Drag to reorder the carousel, services and enquiry options together.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+      options:
+        maxlength: 100
+    - name: cover
+      label: Artwork
+      type: image
+      required: true
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+    - name: description
+      label: Description
+      type: text
+      required: true
+- name: studio-life
+  label: Behind the panels and About
+  type: file
+  path: cms-content/studio-life.json
+  operations: false
+  fields:
+  - name: behindTitle
+    label: Behind the panels project
+    type: string
+  - name: teaser
+    label: Studios feature text
     type: text
-  - name: service_1
-    label: Graphic design
+  - name: sketchText
+    label: Drawing board introduction
     type: text
-  - name: service_2
-    label: Editorial design
+  - name: sketches
+    label: Drawing board
+    type: image
+    description: The first photo is also the Studios feature image.
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+    list: true
+  - name: lineText
+    label: Line work introduction
     type: text
-  - name: service_3
-    label: Motion design
+  - name: lines
+    label: Line work
+    type: image
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+    list: true
+  - name: portrait
+    label: Founder photo
+    type: image
+    required: true
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: aboutTitle
+    label: About headline
+    type: string
+  - name: bio
+    label: Studio biography
     type: text
-  - name: service_4
-    label: Illustration
+  - name: camera
+    label: Creative team photo
+    type: image
+    required: true
+    options:
+      media: artwork
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: clientText
+    label: Client work introduction
     type: text
-  - name: service_5
-    label: Web design
+- name: store
+  label: Store products
+  type: file
+  path: cms-content/store.json
+  operations: false
+  fields:
+  - name: products
+    label: Products
+    type: object
+    description: Drag to reorder. Saved files and uploads are public on GitHub, even with publishing off.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+      options:
+        maxlength: 100
+    - name: published
+      label: Publish on website
+      type: boolean
+      description: Turn on to show this entry after saving.
+      default: false
+    - name: price
+      label: Display price
+      type: string
+      description: For example, Free or US$7.99+. Update the checkout provider separately.
+      required: true
+    - name: cover
+      label: Product image
+      type: image
+      required: true
+      options:
+        media: artwork
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+    - name: link
+      label: Checkout link
+      type: string
+      description: Full HTTPS address.
+      required: true
+      pattern: ^https://[^\s/]+(?:/[^\s]*)?$
+  - name: note
+    label: Checkout note
     type: text
-  - name: escaping-lusaka
-    label: Escaping Lusaka
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-  - name: fantasia
-    label: Fantasia
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: kuli-kuli
-    label: Kuli//Kuli
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: blazing-red
-    label: Blazing Red
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: adams-road-trip
-    label: Adam’s Road Trip
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: great-expectations
-    label: Great Expectations
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: lazarus
-    label: Lazarus Labyrinth
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: moonlight
-    label: Moonlight
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: axis-pro
-    label: Axis Pro Services
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: in-motion
-    label: Emberline in Motion
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: cinematic-editorial
-    label: Cinematic Editorial
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
-  - name: world-building
-    label: Behind the Worlds
-    type: object
-    fields:
-    - name: title
-      label: Display title
-      type: string
-    - name: featured
-      label: Show first
-      type: boolean
-    - name: hidden
-      label: Hide from listings
-      type: boolean
-    - name: description
-      label: Description
-      type: text
-    - name: cover
-      label: Replacement cover
-      type: image
-      options:
-        media: website
 - name: escaping-lusaka
   label: Escaping Lusaka
   type: file

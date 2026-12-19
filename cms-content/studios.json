@@ -1,0 +1,193 @@
+{
+  "projects": [
+    {
+      "title": "Escaping Lusaka",
+      "slug": "escaping-lusaka",
+      "published": true,
+      "featured": false,
+      "category": "Comics",
+      "format": "Supernatural thriller",
+      "description": "",
+      "cover": "/a/escaping-original.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/group.webp",
+        "/a/escaping-pencil.webp",
+        "/a/wilson.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Fantasia",
+      "slug": "fantasia",
+      "published": true,
+      "featured": false,
+      "category": "Comics",
+      "format": "Epic fantasy · Vol. I",
+      "description": "A knight kneels at a sealed door. On the other side lies a history that refuses to stay buried. Follow Dastan Hover into the world of the Bowery King.",
+      "cover": "/a/fantasia.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/fantasia-draw.webp",
+        "/a/temple.webp"
+      ],
+      "pages": [],
+      "video": "/a/fantasia.mp4",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Kuli//Kuli",
+      "slug": "kuli-kuli",
+      "published": true,
+      "featured": false,
+      "category": "Film",
+      "format": "Action · In development",
+      "description": "Two fighters. A live broadcast. Every move watched by a crowd hungry for the next round. Step into the Circuit through the first artwork for Kuli//Kuli.",
+      "cover": "/a/kuli.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/kuli-draw.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Blazing Red",
+      "slug": "blazing-red",
+      "published": true,
+      "featured": false,
+      "category": "Comics",
+      "format": "Superhero · Vol. I",
+      "description": "High above San Francisco, the last light catches a flash of red. Meet Keith Jackson in the first volume of Blazing Red.",
+      "cover": "/a/red.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/red-draw.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Adam’s Road Trip",
+      "slug": "adams-road-trip",
+      "published": true,
+      "featured": false,
+      "category": "Animation",
+      "format": "Animated short",
+      "description": "Windows down, a packed car and the whole road ahead. Ride along with Adam Mwale, then see how the character takes shape from every angle.",
+      "cover": "/a/adam.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/adam-draw.webp",
+        "/a/turn.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Great Expectations",
+      "slug": "great-expectations",
+      "published": true,
+      "featured": false,
+      "category": "Film",
+      "format": "Short drama",
+      "description": "Mukuka chose a steady job and put his music aside. Now the silence at home is getting harder to ignore. A short film written and directed by Jeremiah Chiedza.",
+      "cover": "/a/great.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/board.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Lazarus Labyrinth",
+      "slug": "lazarus",
+      "published": true,
+      "featured": false,
+      "category": "Film",
+      "format": "Psychological science fiction",
+      "description": "A special operations team enters a place where memory is unreliable and the rules of space begin to break. Inside the labyrinth, a familiar face could be the most dangerous thing of all.",
+      "cover": "/a/lazarus.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/rift.webp"
+      ],
+      "pages": [],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": ""
+    },
+    {
+      "title": "Moonlight",
+      "slug": "moonlight",
+      "published": true,
+      "featured": false,
+      "category": "Comics",
+      "format": "Post-apocalyptic action",
+      "description": "Four unlikely allies rise against the Phantom God who rules their broken world. Start with Rebirth, the first issue of Jeremiah Chiedza’s debut manga series.",
+      "cover": "/a/moon.webp",
+      "coverAlt": "",
+      "gallery": [
+        "/a/read-03.jpg",
+        "/a/splash.webp",
+        "/a/evie.webp"
+      ],
+      "pages": [
+        "/a/read-03.jpg",
+        "/a/read-04.jpg",
+        "/a/read-05.jpg",
+        "/a/read-06.jpg",
+        "/a/read-07.jpg",
+        "/a/read-08.jpg",
+        "/a/read-09.jpg",
+        "/a/read-10.jpg",
+        "/a/read-11.jpg",
+        "/a/read-12.jpg",
+        "/a/read-13.jpg",
+        "/a/read-14.jpg",
+        "/a/read-15.jpg",
+        "/a/read-16.jpg",
+        "/a/read-17.jpg",
+        "/a/read-18.jpg",
+        "/a/read-19.jpg",
+        "/a/read-20.jpg",
+        "/a/read-21.jpg",
+        "/a/read-22.jpg",
+        "/a/read-23.jpg",
+        "/a/read-24.jpg",
+        "/a/read-25.jpg",
+        "/a/read-26.jpg",
+        "/a/read-27.jpg",
+        "/a/read-28.jpg",
+        "/a/read-29.jpg",
+        "/a/read-30.jpg",
+        "/a/read-31.jpg",
+        "/a/read-32.jpg"
+      ],
+      "video": "",
+      "link": "",
+      "linkLabel": "",
+      "readerLabel": "Issue 1"
+    }
+  ]
+}

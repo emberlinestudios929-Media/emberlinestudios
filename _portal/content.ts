@@ -1,12 +1,24 @@
-import {originals,cases,services} from './catalog'
-export const stories=[...originals,...cases]
-export const home={titles:['Studios','Creatives'],cta:['Enter our worlds','Explore our work'],links:['#studios','#creatives'],instagram:'/contact.html',whatsapp:'/contact.html',mail:'',hook:'The city is falling. Maya is still recording.',commercial:'Identity, print, digital campaigns and motion design from Lusaka, Zambia.'}
-const read=(file:string)=>fetch('/cms-content/'+file+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
-const str=(s:unknown,fallback:string)=>typeof s==='string'&&s.trim()?s.trim():fallback
-const url=(v:any,fallback:string)=>typeof v==='string'&&/^(https:\/\/[^/]|[a-z0-9-]+\.html|#[a-z0-9-]+|\/[a-z0-9])/i.test(v)?v:fallback
-const image=(v:any)=>typeof v==='string'&&/^\/assets\/cms\/(?:site-media|escaping-lusaka)\/[\w.-]+\.(png|jpe?g|webp|avif|gif)$/i.test(v)?v:''
+import {type Item,projects,hero,products,https,str,image,video,images,list} from './catalog.ts'
+export const home={
+ titles:['Studios','Creatives'],cta:['Enter our worlds','Explore our work'],links:['#studios','#creatives'],
+ instagram:'/contact.html',whatsapp:'/contact.html',mail:'',studio:hero([],{}),
+ commercial:'',commercialTitle:'',creativeArt:'',note:''
+}
+export const reel={title:'',video:'',images:[] as string[],at:0}
+export const services:string[][]=[],shop:string[][]=[],stories:Item[]=[]
+export const life={behindTitle:'',teaser:'',sketchText:'',sketches:[] as string[],lineText:'',lines:[] as string[],portrait:'',aboutTitle:'',bio:'',camera:'',clientText:''}
+async function read(file:string){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000)
+ try{
+  const r=await fetch('/cms-content/'+file+'.json',{cache:'no-cache',signal:controller.signal})
+  if(!r.ok)throw Error(file)
+  return (await r.json())||{}
+ }catch{return null}finally{clearTimeout(timer)}
+}
+const url=(v:any,fallback:string)=>https(v)||(/^(?:[a-z0-9-]+\.html|#[a-z0-9-]+|\/[a-z0-9])[\w./#-]*$/i.test(str(v))?str(v):fallback)
 export async function loadContent(){
- const [index,book,portal,contact]=await Promise.all([read('pages/index'),read('escaping-lusaka'),read('showcase'),read('pages/contact')])
+ const [index,book,portal,contact,studios,creatives,store,catalog,about]=await Promise.all(
+  ['pages/index','escaping-lusaka','showcase','pages/contact','studios','creatives','store','services','studio-life'].map(read))
  const mail=Object.values(contact?.page_copy||{}).find(value=>typeof value==='string'&&/^mailto:[^\s?@]+@[^\s?@]+$/i.test(value))
  if(typeof mail==='string')home.mail=mail
  const social=index?.footer_and_social_links
@@ -19,13 +31,22 @@ export async function loadContent(){
    if(cta!==['Enter Studio →','Enter Creatives →'][i])home.cta[i]=str(cta,home.cta[i])
    if(link!==key+'.html')home.links[i]=url(link,home.links[i])
  })
- home.hook=str(portal?.hook,home.hook)
- home.commercial=str(portal?.commercial,home.commercial)
- services.forEach((service,i)=>{service[2]=str(portal?.['service_'+i],service[2])})
- return stories.map(p=>{
-   const edit=portal?.[p.slug],el=p.slug==='escaping-lusaka'
-   const art=image(el?book?.cover:edit?.cover)||p.art
-   return {...p,title:str(edit?.title,p.title),description:str(el?book?.synopsis:edit?.description,p.description),art,
-    images:art===p.art?p.images:[art,...p.images.slice(1)],featured:edit?.featured===true?1:0,hidden:edit?.hidden===true?1:0}
+ reel.title=str(portal?.reelTitle,'Emberline in Motion')
+ reel.video=video(portal?.reel)
+ stories.push(...projects(studios,creatives,book,reel.video))
+ home.studio=hero(stories,portal)
+ home.commercialTitle=str(portal?.commercialTitle,'Emberline Creatives')
+ home.creativeArt=image(portal?.creativeArt)||'/a/motion.webp'
+ home.commercial=str(portal?.commercial)
+ home.note=str(store?.note)
+ shop.push(...products(store))
+ for(const s of list(catalog?.services)){
+  if(str(s?.title)&&image(s?.cover))services.push([str(s.title),image(s.cover),str(s.description)])
+ }
+ Object.assign(life,{
+  behindTitle:str(about?.behindTitle),teaser:str(about?.teaser),sketchText:str(about?.sketchText),
+  sketches:images(about?.sketches),lineText:str(about?.lineText),lines:images(about?.lines),
+  portrait:image(about?.portrait)||'/a/jay.webp',aboutTitle:str(about?.aboutTitle,'About Emberline'),
+  bio:str(about?.bio),camera:image(about?.camera)||'/a/camera.webp',clientText:str(about?.clientText)
  })
 }
